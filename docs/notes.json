@@ -286,5 +286,189 @@
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
   "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "Addressing Remote Access to Advanced Semiconductors",
+  "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+  "colour": "red",
+  "note": "F: Commerce interim final rule (19 Nov 2026) adds licence controls on exports to overseas data centres that 'remotely supply significant volumes of compute' to companies headquartered in Country Group D:5 (includes China) or Macau. Full text not read: federalregister.gov is blocked in this run's network, so this note rests only on the official abstract stored in data.json. Why it matters: it closes the cloud route by which Chinese firms rent US-designed AI chips abroad, so it can cut demand from some overseas neoclouds and adds checks on GPU and accelerator sales (NVDA, AMD, AVGO custom chips) and on cloud operators abroad. Real issue; no card change until the scope, thresholds and effective date are read in full.",
+  "real": true
+ },
+ {
+  "date": "2026-11-29",
+  "title": "Additions to the Entity List",
+  "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+  "colour": "red",
+  "note": "F: Commerce added 7 entities in Malaysia, Singapore and Thailand to the Entity List (25 Nov 2026), 'acting contrary to the national security or foreign policy interests of the United States'. Full text not read: federalregister.gov is blocked in this run's network, so this note rests only on the official abstract stored in data.json. The names and the stated reason (e.g. AI-chip diversion) are not yet confirmed. Southeast Asia is the usual route for diverted AI servers, so watch for exposure at server makers (SMCI, DELL) and their distributors. Real but small unless a tracked company's customer is named; no card change.",
+  "real": true
+ },
+ {
+  "date": "2026-11-29",
+  "title": "Extension of the Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities",
+  "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed",
+  "colour": "red",
+  "note": "F: Commerce extended the pause on the rule that would apply Entity List limits to affiliates of listed companies; the pause was due to end 9 Nov 2026 and now runs to 10 Jan 2027. Full text not read: federalregister.gov is blocked in this run's network, so this note rests only on the official abstract stored in data.json. Nothing changes for chip sellers today: the status quo holds for two more months. Noise for now; the date to watch is 10 Jan 2027, when the wider affiliate controls could start.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "SNDK: due 2026-11-15 — FQ1 FY27 revenue $10.30-10.80B",
+  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+  "colour": "amber",
+  "note": "F: The 10-Q for the quarter to 2 Oct 2026 reports revenue $11,031m, above the top of the $10.30-10.80B guide (C). Marked delivered. Growth is mainly NAND price, not volume (see reasons.yaml), so it says more about the memory cycle than about share gains. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-11-29",
+  "title": "SMCI: due 2026-11-15 — Q1 FY27 net sales $14.5-15.5B",
+  "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm",
+  "colour": "amber",
+  "note": "F: The 10-Q for the quarter to 30 Sep 2026 reports net sales $19,946m, far above the $14.5-15.5B guide (C). Marked delivered. Caution: the same quarter tripped the 'operating cash flow under 70% of profit' check and the IT-controls material weakness is still an open promise, so sales are strong but cash and controls are not yet proven. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-11-29",
+  "title": "QCOM: due 2026-11-15 — Q4 FY26 revenue $9.7-10.5B",
+  "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+  "colour": "amber",
+  "note": "F: The FY26 10-K implies Q4 revenue $10,322m (full year less the first nine months, computed by the tracker), inside the $9.7-10.5B guide (C). Marked delivered. Revenue is still down 8% on a year ago and the data-centre (AI200) promise is the one that matters for this tracker. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-11-29",
+  "title": "TER: due 2026-11-15 — Q3 2026 revenue $1,200-1,300M",
+  "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526441091/ter-20260927.htm",
+  "colour": "amber",
+  "note": "F: The 10-Q for the quarter to 27 Sep 2026 reports revenue $1,306.0m, just above the $1,200-1,300M guide (C). Marked delivered. Revenue was flat on the prior quarter ($1,329.0m), so AI test demand is holding rather than accelerating. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-11-29",
+  "title": "VRT: due 2026-11-15 — Q3 2026 net sales $3,650-3,850M",
+  "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/",
+  "colour": "amber",
+  "note": "F: The 10-Q for the quarter to 30 Sep 2026 reports net sales $4,312.8m, well above the $3,650-3,850M guide (C) and +61% on a year ago. Marked delivered. Strong evidence of data-centre power and cooling demand. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-11-29",
+  "title": "AMAT: share price -43% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Share price -43% from its 90-day high; the filed verdict is still Strong. Last quarter in the tracker (to 26 Jul 2026): revenue $9.1B, +25% on a year ago, gross margin 50% (was 49%) [F]. Nothing filed since changes that. Proves it: the FY26 10-K (quarter to late Oct) shows growth and margin holding. Disproves it: weaker orders or China sales hit by the new remote-access export rule. Candidate to price; price move only, so noise until a filing says otherwise.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "AVGO: share price -27% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Share price -27% from its 90-day high; the filed verdict is still Strong. Last quarter in the tracker (to 2 Aug 2026): revenue $29.6B, +86%, gross margin 69%, filed backlog $179.2B [F]. Proves it: Q4 FY26 AI revenue meets the $21.7B promise due 15 Dec. Disproves it: a miss on that promise or backlog shrinking. Candidate to price; price move only, so noise until a filing says otherwise.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "CRDO: share price -59% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Share price -59% from its 90-day high; the filed verdict is still Strong. Last quarter in the tracker (to 1 Aug 2026): revenue $479m, +115%, gross margin 65% (was 67%) [F]. The share price has more than halved with no filed change. Proves it: the next 10-Q (due early Dec) keeps growth above 100% and margin near 65%. Disproves it: customer concentration showing up as a sharp sequential drop. Candidate to price; price move only, so noise until a filing says otherwise.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "EME: share price -26% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Share price -26% from its 90-day high; the filed verdict is still Strong. Last quarter (to 30 Sep 2026): revenue $5.54B, +29%, backlog $18.6B, +47% [F]. Proves it: backlog keeps rising in the Q4 10-K. Disproves it: data-centre project delays or backlog falling. Candidate to price; price move only, so noise until a filing says otherwise.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "GOOGL: share price -27% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Share price -27% from its 90-day high; the filed verdict is still Strong. Last quarter (to 30 Sep 2026): revenue $127.6B, +25%, gross margin 60%, filed backlog $567.7B [F]. Remember true earnings strip big investment gains (see reasons.yaml). Proves it: cloud backlog converts to revenue. Disproves it: capex cut or backlog shrinking. Candidate to price; price move only, so noise until a filing says otherwise.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "KLAC: share price -36% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Share price -36% from its 90-day high; the filed verdict is still Strong. Last quarter (to 30 Sep 2026): revenue $4.14B, +29% [F]; gross margin not parsed by the tracker. Proves it: next quarter holds growth. Disproves it: China restrictions or a memory capex pause cutting shipments. Candidate to price; price move only, so noise until a filing says otherwise.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "NVDA: share price -37% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Share price -37% from its 90-day high; the filed verdict is still Strong. Latest quarter in the tracker is still to 26 Jul 2026: revenue $96.2B, +106%, gross margin 75% [F]. The Q3 FY27 filing is not yet in data.json, so the $108.0B +/-2% promise (due 30 Nov) is unchecked. Proves it: Q3 revenue lands in the $105.8-110.2B range. Disproves it: a miss or a guide cut tied to the new remote-access export rule. Candidate to price; price move only, so noise until a filing says otherwise.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "RMBS: share price -36% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Share price -36% from its 90-day high; the filed verdict is still Strong. Last quarter (to 30 Sep 2026): revenue $218m, +22%, gross margin 78% (was 80%) [F]. Proves it: memory-interface chip sales keep growing with DDR5/HBM servers. Disproves it: margin falling further or growth stalling. Candidate to price; price move only, so noise until a filing says otherwise.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "SNDK: share price -60% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Share price -60% from its 90-day high; the filed verdict is still Strong. Last quarter (to 2 Oct 2026): revenue $11.0B, up about 4.8x on a year ago, gross margin 85% (was 30%) [F]. This is a NAND price surge (see reasons.yaml), so the market is likely pricing a cycle peak. Proves it: prices hold next quarter. Disproves it: falling NAND prices or a margin drop in the next 10-Q. Candidate to price; price move only, so noise until a filing says otherwise.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "STRL: share price -62% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Share price -62% from its 90-day high; the filed verdict is still Strong. Last quarter (to 30 Sep 2026): revenue $1.56B, +127%, backlog $4.05B, +57%, gross margin 24% (was 25%) [F]. Proves it: backlog keeps growing. Disproves it: data-centre site work delayed or cancelled. Candidate to price; price move only, so noise until a filing says otherwise.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "BX: 2 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "2 insiders bought about $3.0M on the open market in 30 days (Form 4, F). Tracker verdict is Weak: revenue $3.06B last quarter, -1% on a year ago [F]. Insider buying shows confidence but does not change the filed traits. Proves it: fee revenue growth returns. Disproves it: falling fees or fund outflows. Candidate to price, not a business change.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "COHR: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "3 insiders bought about $4.3M on the open market in 30 days (Form 4, F). Verdict Watch: revenue $2.37B last quarter, +50%, gross margin 39% (was 37%) [F]; open warnings are inventory build-up and cash flow under 70% of profit. Proves it: inventory converts to sales and cash. Disproves it: inventory keeps rising. Candidate to price, not a business change.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "ETN: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "3 insiders bought about $0.3M on the open market in 30 days (Form 4, F). Verdict Watch: revenue $8.95B last quarter, +28%, but gross margin 35% (was 38%) [F]. Small purchases. Proves it: margin recovers as data-centre power orders ship. Disproves it: margin keeps falling. Candidate to price, not a business change.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "MP: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "Insiders bought about $2.9M on the open market in 30 days (Form 4, F). Verdict Watch: revenue $148m last quarter, +176%, filed backlog $179.5m [F]. Proves it: magnet plant output and take-or-pay contracts turn into steady revenue. Disproves it: delays to magnet production. Candidate to price, not a business change.",
+  "real": false
+ },
+ {
+  "date": "2026-11-29",
+  "title": "TSM: 32 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "Insiders bought about $1.1M in 30 days, per the tracker (Form 4, F). TSM is not scored by the tracker and, as a foreign filer, its insiders do not normally file Form 4, so this reading needs a hand check of the source. Proves it: the purchase is confirmed in a filing. Disproves it: the match is a different filer. Candidate to price, not a business change.",
+  "real": false
  }
 ]
