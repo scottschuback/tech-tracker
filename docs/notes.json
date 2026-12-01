@@ -286,5 +286,165 @@
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
   "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Madison Air Solutions Corp  (MAIR)  (CIK 0002098430): 'liquid cooling' in a S-1",
+  "url": "https://www.sec.gov/Archives/edgar/data/2098430/000162828026076277/mair-20261130.htm",
+  "colour": "amber",
+  "note": "F: Madison Air Solutions filed an S-1 to list; the filing uses the phrase 'liquid cooling'. This run could not open sec.gov or company sites (blocked by the session's network settings), so the source was not read. Business, revenue and how much is data-centre cooling are unchecked. Not scored until added; read the S-1 before deciding. Undecided, so marked not real for now.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "AZIO AI HOLDINGS, INC.  (AZIO)  (CIK 0001563568): 'GPU cluster' in a S-1",
+  "url": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926038469/adom20261124_s1.htm",
+  "colour": "amber",
+  "note": "F: AZIO AI Holdings filed an S-1 that mentions a 'GPU cluster'. This run could not open sec.gov or company sites (blocked by the session's network settings), so the source was not read. The size of the business and whether it owns GPUs or only plans to are unchecked. Not scored until added; read the S-1 first. Marked not real until read.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
+  "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc",
+  "colour": "amber",
+  "note": "F: Commerce (BIS, Office of ICTS) issued a Final Determination in case ICTS-2025-006 on transactions involving RETN US LLC and all its affiliates, under the order on securing the ICT supply chain (Federal Register abstract). RETN is a network carrier, not a company on the watchlist. It shows Commerce is using its ICT supply-chain powers against network operators. No tracker card changes. Noise for the watchlist.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "NVDA: due 2026-11-30 — Q3 FY27 revenue $108.0B +/-2%",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+  "colour": "amber",
+  "note": "F: NVIDIA filed 8-Ks on 2026-11-12 and 2026-11-23 under item 5.02 (an officer leaving or being appointed). This run could not open sec.gov or company sites (blocked by the session's network settings), so the source was not read. R: press reports Q3 FY27 revenue of $115.8B, above the $108.0B +/-2% guide, and a CEO change; neither is confirmed from the filing here. Promise left open until the 10-Q or results 8-K is read. The two 5.02 8-Ks may be a real issue (leadership), so read them first.",
+  "real": true
+ },
+ {
+  "date": "2026-12-01",
+  "title": "DELL: due 2026-11-30 — Q3 FY27 revenue $49.0B",
+  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm",
+  "colour": "amber",
+  "note": "F: Dell filed a results 8-K (items 2.02, 9.01) on 2026-11-24. This run could not open sec.gov or company sites (blocked by the session's network settings), so the source was not read. The Q3 FY27 revenue figure is therefore unchecked against the $49.0B promise. Left open; mark it once the 8-K or 10-Q is read. Last filed quarter (to 2026-07-31) revenue was $47.0B.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "AMAT: share price -40% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 2026-07-26): revenue 25% up on a year ago, gross margin 50% vs 49% a year ago. Most of the AI chip and equipment names fell 22-62% from their 90-day highs at the same time, which points to a sector-wide price move, not news about this one company. Noise unless the next filing changes the numbers. Equipment makers are cyclical; the risk is a pause in fab spending. Would prove the drop right: lower guidance or falling orders in the next results. Would disprove it: next quarter revenue still growing at a similar pace.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "AVGO: share price -24% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 2026-08-02): revenue 86% up on a year ago, gross margin 69% vs 67% a year ago, backlog 552% up. Most of the AI chip and equipment names fell 22-62% from their 90-day highs at the same time, which points to a sector-wide price move, not news about this one company. Noise unless the next filing changes the numbers. The next test is the Q4 FY26 AI revenue promise of $21.7B (due 2026-12-15, Q3 FY26 release). Would prove the drop right: AI revenue below $21.7B or a cut to the outlook. Would disprove it: AI revenue at or above $21.7B.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "CRDO: share price -57% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 2026-08-01): revenue 115% up on a year ago, gross margin 65% vs 67% a year ago. Most of the AI chip and equipment names fell 22-62% from their 90-day highs at the same time, which points to a sector-wide price move, not news about this one company. Noise unless the next filing changes the numbers. The card already notes growth slowing sharply from very high levels. Would prove the drop right: a sequential revenue fall or a lost hyperscale customer named in a filing. Would disprove it: growth holding and the capacity-deposit payments going ahead as filed.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "EME: share price -25% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 2026-09-30): revenue 29% up on a year ago, gross margin 20% vs 19% a year ago, backlog 47% up. Most of the AI chip and equipment names fell 22-62% from their 90-day highs at the same time, which points to a sector-wide price move, not news about this one company. Noise unless the next filing changes the numbers. A contractor whose backlog is a filed number, so it is easy to check. Would prove the drop right: backlog falling or margin dropping on data-centre jobs. Would disprove it: backlog still rising in the next 10-Q.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "GOOGL: share price -22% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 2026-09-30): revenue 25% up on a year ago, gross margin 60% vs 60% a year ago, backlog 260% up. Most of the AI chip and equipment names fell 22-62% from their 90-day highs at the same time, which points to a sector-wide price move, not news about this one company. Noise unless the next filing changes the numbers. Reported net profit includes large paper gains on equity stakes (see data/reasons.yaml); true earnings strip them. Would prove the drop right: cloud growth or backlog slowing in the next 10-Q. Would disprove it: cloud backlog still rising.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "KLAC: share price -31% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 2026-09-30): revenue 29% up on a year ago. Most of the AI chip and equipment names fell 22-62% from their 90-day highs at the same time, which points to a sector-wide price move, not news about this one company. Noise unless the next filing changes the numbers. Equipment makers are cyclical; KLA is the inspection step, usually steadier than deposition tools. Would prove the drop right: lower guidance or falling orders. Would disprove it: next quarter revenue still growing.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "NVDA: share price -36% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 2026-07-26): revenue 106% up on a year ago, gross margin 75% vs 72% a year ago, backlog 68% up. Most of the AI chip and equipment names fell 22-62% from their 90-day highs at the same time, which points to a sector-wide price move, not news about this one company. Noise unless the next filing changes the numbers. One possible real issue: two 8-Ks under item 5.02 (officer change) filed 2026-11-12 and 2026-11-23, not read this run. Would prove the drop right: the 5.02 filings show a disorderly leadership change, or Q4 guidance falls short. Would disprove it: Q3 results at or above the $108.0B guide and steady leadership in the filings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "RMBS: share price -33% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 2026-09-30): revenue 22% up on a year ago, gross margin 78% vs 80% a year ago, backlog 79% up. Most of the AI chip and equipment names fell 22-62% from their 90-day highs at the same time, which points to a sector-wide price move, not news about this one company. Noise unless the next filing changes the numbers. Card shows one health warning; margin slightly lower than a year ago. Would prove the drop right: memory-interface chip sales falling with the memory cycle. Would disprove it: backlog and revenue still growing.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "SNDK: share price -62% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 2026-10-02): revenue 378% up on a year ago, gross margin 85% vs 30% a year ago. Most of the AI chip and equipment names fell 22-62% from their 90-day highs at the same time, which points to a sector-wide price move, not news about this one company. Noise unless the next filing changes the numbers. Revenue rose on NAND price, not volume (see data/reasons.yaml), so this name swings hardest when memory prices turn. The FQ1 FY27 revenue promise ($10.30-10.80B, due 2026-11-15) is still unmarked. Would prove the drop right: lower NAND prices or guidance in the next release. Would disprove it: FQ1 FY27 revenue inside or above $10.30-10.80B.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "STRL: share price -57% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 2026-09-30): revenue 127% up on a year ago, gross margin 24% vs 25% a year ago, backlog 57% up. Most of the AI chip and equipment names fell 22-62% from their 90-day highs at the same time, which points to a sector-wide price move, not news about this one company. Noise unless the next filing changes the numbers. Site-preparation contractor; backlog is a filed number. Would prove the drop right: backlog falling or data-centre work being cancelled. Would disprove it: backlog still rising in the next 10-Q.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "BX: 2 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4): 2 insiders bought shares in the last 30 days; about 3.0M bought on the open market. Card is Weak (revenue -1% on a year ago); BX is on the list as a data-centre landlord, not a tech maker. Insiders buying after a fall is a sign of confidence, not proof. Would prove it: further buying or a better next quarter. Would disprove it: insider selling or a weaker filing.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "COHR: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4): 3 insiders bought shares in the last 30 days; about 4.3M bought on the open market. Card is Watch with 2 health warnings; revenue up 50% on a year ago. Buying by 3 insiders is worth reading the Form 4s for who bought. Would prove it: further buying or a better next quarter. Would disprove it: insider selling or a weaker filing.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "ETN: 4 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4): 4 insiders bought shares in the last 30 days; about 0.8M bought on the open market. Card is Watch; revenue up 28% but gross margin 35% vs 38% a year ago. Small purchase amount. Would prove it: further buying or a better next quarter. Would disprove it: insider selling or a weaker filing.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "MP: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4): 3 insiders bought shares in the last 30 days; about 2.9M bought on the open market. Card is Watch/Unproven; true earnings still a loss ($-20.7M). Rare-earth supply, linked to China export controls. Would prove it: further buying or a better next quarter. Would disprove it: insider selling or a weaker filing.",
+  "real": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "TSM: 32 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "Probably a data error, not a signal. TSMC is a foreign filer and does not file US Form 4s, so '32 insiders bought' should be checked by hand in the movers code before it is trusted. Not changed, because the code is off-limits without Scott asking.",
+  "real": false
  }
 ]
