@@ -286,5 +286,165 @@
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
   "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Guerrilla RF, Inc.  (GUER)  (CIK 0001832487): 'advanced packaging' in a S-1",
+  "url": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926038575/guer20261118_s1.htm",
+  "colour": "amber",
+  "note": "F: Guerrilla RF filed an S-1 (a registration to sell shares) that uses the phrase 'advanced packaging'. This run could not open sec.gov or company sites (blocked by the session's network settings), so the passage was not read. Size of the business, what the packaging work is, and how much is AI-related are unknown. Changes no card; not on the watchlist. Noise until the S-1 is read.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Marvell Technology, Inc.  (MRVL)  (CIK 0001835632): 'capacity reservation' in 10-Q",
+  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+  "colour": "amber",
+  "note": "F: Marvell's 10-Q uses 'capacity reservation' (paying a supplier to hold factory or packaging space). This run could not open sec.gov or company sites (blocked by the session's network settings), so the passage was not read. Amount and supplier unknown. F (XBRL from this 10-Q, quarter to 31 Oct 2026): revenue $3,155.2m, up 52% on a year ago and 15% on the quarter before ($2,739.3m); gross margin 52.8% vs 51.6%; operating profit $643.9m. Net profit $693.1m includes $116.4m of investment gains, so true earnings are about $601.1m. If the reservation is new or larger, it signals Marvell expects custom-chip demand to keep rising; read the commitments note. Card stays Watch. Real.",
+  "real": true
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Marvell Technology, Inc.  (MRVL)  (CIK 0001835632): 'prepayment' in 10-Q",
+  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+  "colour": "amber",
+  "note": "F: Marvell's 10-Q uses 'prepayment'. This run could not open sec.gov or company sites (blocked by the session's network settings), so the passage was not read. Unknown whether Marvell paid a supplier in advance (supply lock) or a customer paid Marvell (demand lock); by the house rule either way it stays out of earnings. Inventory is $1,640.7m, 62% up on a year ago, and days of inventory rose to 100 from 92 [F, data.json], which fits building ahead of shipments. Card unchanged. Real, pending the passage.",
+  "real": true
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Marvell Technology, Inc.  (MRVL)  (CIK 0001835632): 'warrant to purchase' in 10-Q",
+  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+  "colour": "amber",
+  "note": "F: Marvell's 10-Q uses 'warrant to purchase'. This run could not open sec.gov or company sites (blocked by the session's network settings), so the passage was not read. Earlier Marvell 10-Qs show stock issued on vesting of a 'customer warrant' (R: search summary of the May 2026 10-Q, https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf), so this is likely the same customer deal: shares granted to a big buyer as it hits purchase milestones. That ties a hyperscaler to Marvell's custom chips but dilutes holders. Card unchanged. Real.",
+  "real": true
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Vertical Data Inc.  (VDTA)  (CIK 0002033264): 'GPU cluster' in a S-1",
+  "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/forms-1.htm",
+  "colour": "amber",
+  "note": "F: Vertical Data filed an S-1 to list that mentions a 'GPU cluster'. This run could not open sec.gov or company sites (blocked by the session's network settings), so the passage was not read. Probably a small GPU rental or hosting business; size, customers and chip supply unknown. Changes no card; not on the watchlist. Noise until read.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "AMAT: share price -39% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 26 Jul 2026): revenue +25% on a year ago, gross margin 50.3% vs 48.8%. Next 10-Q (to late Oct) not yet pulled by the tracker. R (price): -39% from the 90-day high, was -40% yesterday. Most AI chip, equipment and build-out names are 20-63% off their highs together, so this looks like a sector price move (noise), not a business change. Would prove a real issue: next filing with falling revenue, shrinking backlog or margin, or guidance cut. Would disprove: next quarter in line with the trend above. Card stays Strong.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "AVGO: share price -21% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 2 Aug 2026): revenue +86%, gross margin 69.1% vs 67.1%, backlog $179.2bn (+552%). Results for the quarter to early Nov are due soon; promise 'Q4 FY26 AI revenue $21.7B' is due 15 Dec. R (price): -21% from the 90-day high, was -24% yesterday. Most AI chip, equipment and build-out names are 20-63% off their highs together, so this looks like a sector price move (noise), not a business change. Would prove a real issue: next filing with falling revenue, shrinking backlog or margin, or guidance cut. Would disprove: next quarter in line with the trend above. Card stays Strong.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "CRDO: share price -61% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 1 Aug 2026): revenue +115%, gross margin 64.5% vs 67.4%, days of inventory 168 vs 146. Credo filed a results 8-K on 1 Dec (green item, not read: site blocked); its 10-Q will show whether margin kept slipping. R (price): -61% from the 90-day high, was -57% yesterday. Most AI chip, equipment and build-out names are 20-63% off their highs together, so this looks like a sector price move (noise), not a business change. Would prove a real issue: next filing with falling revenue, shrinking backlog or margin, or guidance cut. Would disprove: next quarter in line with the trend above. Card stays Strong.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "EME: share price -20% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 30 Sep 2026): revenue +29%, gross margin 20.0% vs 19.4%, backlog $18.6bn (+47%). R (price): -20% from the 90-day high, was -25% yesterday. Most AI chip, equipment and build-out names are 20-63% off their highs together, so this looks like a sector price move (noise), not a business change. Would prove a real issue: next filing with falling revenue, shrinking backlog or margin, or guidance cut. Would disprove: next quarter in line with the trend above. Card stays Strong.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "GOOGL: share price -22% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 30 Sep 2026): revenue +25%, gross margin 59.7% vs 59.6%, backlog $567.7bn (+260%). Net profit $26.5bn is below true earnings of $33.6bn [data.json], so no paper gains are flattering this quarter. R (price): -22% from the 90-day high, was -22% yesterday. Most AI chip, equipment and build-out names are 20-63% off their highs together, so this looks like a sector price move (noise), not a business change. Would prove a real issue: next filing with falling revenue, shrinking backlog or margin, or guidance cut. Would disprove: next quarter in line with the trend above. Card stays Strong.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "KLAC: share price -29% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 30 Sep 2026): revenue +29%, net profit $1,548.6m. R (price): -29% from the 90-day high, was -31% yesterday. Most AI chip, equipment and build-out names are 20-63% off their highs together, so this looks like a sector price move (noise), not a business change. Would prove a real issue: next filing with falling revenue, shrinking backlog or margin, or guidance cut. Would disprove: next quarter in line with the trend above. Card stays Strong.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "NVDA: share price -37% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 26 Jul 2026): revenue +106%, gross margin 75.0% vs 72.4%, days of inventory 119 vs 106. The Q3 FY27 10-Q (to late Oct) is not yet in the tracker; the $108.0bn +/-2% guidance promise stays open until it is. R (price): -37% from the 90-day high, was -36% yesterday. Most AI chip, equipment and build-out names are 20-63% off their highs together, so this looks like a sector price move (noise), not a business change. Would prove a real issue: next filing with falling revenue, shrinking backlog or margin, or guidance cut. Would disprove: next quarter in line with the trend above. Card stays Strong.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "RMBS: share price -32% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 30 Sep 2026): revenue +22%, gross margin 78.3% vs 79.5%, days of inventory 168 vs 111. Rising inventory is the one thing to watch. R (price): -32% from the 90-day high, was -33% yesterday. Most AI chip, equipment and build-out names are 20-63% off their highs together, so this looks like a sector price move (noise), not a business change. Would prove a real issue: next filing with falling revenue, shrinking backlog or margin, or guidance cut. Would disprove: next quarter in line with the trend above. Card stays Strong.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "SNDK: share price -63% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 2 Oct 2026): revenue $11,031m (+378%), gross margin 85.0% vs 29.8%. This is NAND pricing at a peak; a cyclical maker usually falls first on fears of price cuts. Days of inventory 166 vs 107. R (price): -63% from the 90-day high, was -62% yesterday. Most AI chip, equipment and build-out names are 20-63% off their highs together, so this looks like a sector price move (noise), not a business change. Would prove a real issue: next filing with falling revenue, shrinking backlog or margin, or guidance cut. Would disprove: next quarter in line with the trend above. Card stays Strong.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "STRL: share price -48% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F: last filed quarter (to 30 Sep 2026): revenue +127%, gross margin 24.1% vs 24.7%, backlog $4,048.8m (+57%). R (price): -48% from the 90-day high, was -57% yesterday. Most AI chip, equipment and build-out names are 20-63% off their highs together, so this looks like a sector price move (noise), not a business change. Would prove a real issue: next filing with falling revenue, shrinking backlog or margin, or guidance cut. Would disprove: next quarter in line with the trend above. Card stays Strong.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "BX: 2 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, tracker database): about $3.0M of the total is one Form 4 by 'Blackstone Holdings IV L.P.' on 23 Nov for 114,679 shares at $26.16 (accn 0001213900-26-123195), while a director bought 126.5 shares at $119.92 on 12 Nov. The $26.16 price is far from the other BX trade, so the big line is probably Blackstone buying another company's shares, wrongly counted as BX insider buying. Likely a data error; Scott may want the movers code checked. Not a signal. Card stays Weak.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "COHR: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, tracker database): director Stephen Pagliuca bought 16,286 shares for about $3.1M across 24, 25 and 30 Nov ($183.70-$213.55); James Anderson bought 5,000 at $199.48 and Enrico Digirolomo 1,000 at $222.89 on 12 Nov. Real open-market money after a price fall. Card is Watch: revenue +50%, gross margin 39.1% vs 36.6%, but days of inventory 211 vs 148. Would prove: inventory falls back as optics shipments catch up.",
+  "real": true
+ },
+ {
+  "date": "2026-12-02",
+  "title": "ETN: 4 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, tracker database): five small buys, the largest 1,650 shares for about $0.5M by Andrea Trabacchin on 30 Nov at $305.61. Small relative to the company. Card is Watch: revenue +28%, gross margin 34.7% vs 38.3%. Would prove the margin dip is temporary: margin back near 38% in the next 10-Q.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "MP: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, tracker database): Randall Weisenburger bought 55,000 shares at $36.00 ($1.98M), Michael Rosenthal 17,000 at $36.27, Ryan Corbett 8,827 over 12-17 Nov. Card is Watch/Unproven: revenue $147.7m (+176%) but still a loss of $20.7M. Rare-earth magnets matter to motors and power gear; would prove: a quarter with positive true earnings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "TSM: 32 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, tracker database): correction to yesterday's note: TSMC does file Form 4s. But 30 of the rows on 10 Nov are tiny same-day buys at the same price ($70.50, 1,649 shares in all, about $0.12M), which looks like an automatic employee plan, not a choice to buy. Only two look like real buys: 840 ADS at $357.00 on 9 Nov (about $0.30M) and 1,375 ADS at $363.67 on 18 Nov (about $0.50M). Mostly noise; the movers count should exclude plan buys. Card not scored.",
+  "real": false
  }
 ]
