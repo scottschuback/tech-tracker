@@ -286,5 +286,133 @@
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
   "real": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Credo Technology Group Holding Ltd: Gross margin down: 68% to 64%",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm",
+  "colour": "amber",
+  "note": "F: In the quarter to 31 Oct 2026 Credo's gross margin was 63.9% against 67.5% a year earlier, on revenue of $540.2m (+102%). Operating margin also slipped, from 29.4% to 26.7%, while R&D rose 121%. Real but mild: margin is still above the 60% trait line, so the card does not change. Source not read this run: sec.gov is blocked from the analyst session, so this note uses only tracker figures (docs/data.json). The 10-Q's explanation (product mix, new products or pricing) still needs reading before this is settled.",
+  "real": true
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Credo Technology Group Holding Ltd (CRDO): 'capacity reservation' in 10-Q",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm",
+  "colour": "amber",
+  "note": "F: The new 10-Q again uses the phrase 'capacity reservation'. The ledger already holds the earlier filed promise to pay $102.4m more in refundable deposits to lock manufacturing capacity by 1 May 2027. Paying to reserve wafer and packaging capacity means Credo expects demand to outgrow supply. Real: it supports the supply position. Source not read this run: sec.gov is blocked from the analyst session, so this note uses only tracker figures (docs/data.json). Whether the amount or the schedule changed is not yet checked, so the ledger entry is left as it is.",
+  "real": true
+ },
+ {
+  "date": "2026-12-03",
+  "title": "CORNING INC /NY: 8-K 5.02,9.01 (CURRENT REPORT)",
+  "url": "https://www.sec.gov/Archives/edgar/data/24741/000120677426000621/glw4723971-8k.htm",
+  "colour": "amber",
+  "note": "F: Corning filed an 8-K on 2 Dec 2026 under Item 5.02, which covers a director or senior officer joining, leaving, or a pay change. Source not read this run: sec.gov is blocked from the analyst session, so this note uses only tracker figures (docs/data.json). So who changed, and why, is unknown. Noise unless the 8-K shows the CEO, CFO or the head of Optical Communications leaving; the Corning card (Watch, fibre revenue +17% [F]) stays as it is until the filing is read.",
+  "real": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "AMAT: share price -37% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R (price) / F (business): Price -37% from its 90-day high; rating Strong. Latest filed quarter (to 26 Jul 2026): revenue $9.1B, +25%; gross margin 50% (was 49%); operating margin 34% (was 31%); customers have paid $3.3B in advance [F]. Nothing filed since the July quarter shows the business weakening, so the fall looks like a price move ahead of the next report. It would be proved real by a lower outlook, falling customer advances, or China export limits in the next 10-K; disproved if revenue and advances keep rising.",
+  "real": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "CRDO: share price -60% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R (price) / F (business): Price -60% from its 90-day high; rating Strong. Quarter to 31 Oct 2026 (10-Q filed 2 Dec): revenue $540M, +102%, but growth is slowing sharply (it was +272% a year ago) and gross margin fell from 68% to 64% [F]. The fall partly matches a real change: growth is slowing fast and margins are slipping. Proved real if growth keeps falling or deposits for capacity are cut; disproved if revenue keeps rising each quarter and margin holds above 60%.",
+  "real": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "GOOGL: share price -23% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R (price) / F (business): Price -23% from its 90-day high; rating Strong. Quarter to 30 Sep 2026: revenue $127.6B, +25%; contracted backlog $567.7B, +260% [F]; true earnings $33.6B after stripping investment gains. Nothing filed points to a weaker business; backlog tripled. Noise so far. Proved real if the backlog jump turns out to be one customer that later shrinks, or spending on chips outruns cash flow; disproved if backlog turns into revenue on schedule.",
+  "real": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "KLAC: share price -27% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R (price) / F (business): Price -27% from its 90-day high; rating Strong. Quarter to 30 Sep 2026: revenue $4.1B, +29%; operating margin 44% (was 41%); customers have paid $1.5B in advance [F]. Filed numbers are improving, so the fall looks like a move with the chip-equipment group. Proved real by lower guidance or falling customer advances; disproved by continued growth in the next 10-Q.",
+  "real": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "NVDA: share price -37% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R (price) / F (business): Price -37% from its 90-day high; rating Strong. Quarter to 26 Jul 2026: revenue $96.2B, +106%; gross margin 75% (was 72%) [F]; company guided about $108.0B for Q3 FY27 [F]. Nothing in the filings explains the fall; the business is still speeding up. Proved real if the Q3 FY27 result misses the $108.0B guide, or the Rubin CPX promise (due 31 Dec 2026) slips; disproved if both land.",
+  "real": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "RMBS: share price -26% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R (price) / F (business): Price -26% from its 90-day high; rating Strong. Quarter to 30 Sep 2026: revenue $218M, +22%; gross margin 78% (was 80%); inventory up from 111 to 168 days of stock [F]. Mostly price, but the inventory build is a real warning to watch. Proved real if stock keeps piling up while sales slow; disproved if inventory falls back as memory-interface chip shipments rise.",
+  "real": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "SNDK: share price -57% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R (price) / F (business): Price -57% from its 90-day high; rating Strong. Quarter to 2 Oct 2026: revenue $11.0B, +378%; gross margin 85% (was 30%); inventory up from 107 to 166 days [F]. Growth is from flash prices, not volume. This is a cyclical memory business at a price peak, so the fall may be the market pricing in lower flash prices before they show up. Proved real if the next quarter shows falling prices or margins and more inventory; disproved if the $88.9B contracted backlog [F] keeps prices up.",
+  "real": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "STRL: share price -46% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R (price) / F (business): Price -46% from its 90-day high; rating Strong. Quarter to 30 Sep 2026: revenue $1.6B, +127%; contracted backlog $4.0B, +57%; customers have paid $917M in advance [F]. Filed numbers are strong; the fall looks tied to worry over data-centre building, not to Sterling's own book. Proved real if backlog or customer advances fall; disproved if backlog keeps growing.",
+  "real": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "BX: 2 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: Form 4s show Blackstone Holdings IV L.P. bought about $3.0m on 23 Nov and director Ruth Porat about $15k on 12 Nov [F]. The large buy is a Blackstone affiliate, not a personal bet. BX is rated Weak and is a financier, not a technology company, so this does not change the card. Proved meaningful only if senior officers buy with their own money.",
+  "real": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "COHR: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: Form 4s show three insiders bought between 12 and 30 Nov, the largest Stephen Pagliuca with about $3.1m over three days [F]. This matters more than usual because inventory has risen from 148 to 211 days and cash flow was under 70% of profit [F]. Insiders buying suggests they see the stock build as orders, not unsold product. Proved if the next 10-Q shows stock turning into sales; disproved if inventory keeps rising.",
+  "real": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "ETN: 4 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: Form 4s show four insiders bought between 17 and 30 Nov, about $0.8m in total, the largest about $0.5m on 30 Nov [F]. Gross margin fell from 38% to 35% [F], which is the real issue to watch. Small buys; a mild sign of confidence. Proved if margin recovers as 800V DC products ship; disproved if it falls again.",
+  "real": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "MP: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: Form 4s show three insiders bought between 12 and 17 Nov, about $2.9m in total, the largest about $2.0m [F]. MP is still loss-making (operating margin -15%) but revenue rose 176% [F]. Proved if the $180M contracted backlog turns into profit; disproved if losses widen.",
+  "real": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "TSM: 32 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: The tracker counts 32 Form 4 buys [F], but almost all fall on 10 Nov at the same price of $70.50 and are worth about $3-11k each. That pattern looks like a regular employee or officer share plan, not separate personal decisions, and the $70.50 price differs from the ADR prices in other entries. Noise. The only buy that looks discretionary is director Ursula Burns at about $0.5m on 18 Nov.",
+  "real": false
  }
 ]
