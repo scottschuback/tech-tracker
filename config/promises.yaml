@@ -18,7 +18,7 @@
 - {ticker: ASML, promise: "2026 sales EUR 43-45B", due: 2027-01-31, source: "Q2 2026 release", tag: F, status: open}
 - {ticker: ASML, promise: "Q3 2026 sales EUR 11.0-12.0B", due: 2026-10-20, source: "Q2 2026 release", tag: F, status: open, note: "2026-12-04: kept open. ASML files no quarterly numbers the tracker reads, and sources were blocked from this run; needs the Q3 release read by hand"}
 - {ticker: AVGO, promise: "Q4 FY26 AI revenue $21.7B", due: 2026-12-15, source: "Q3 FY26 release", tag: F, status: open}
-- {ticker: NVDA, promise: "Q3 FY27 revenue $108.0B +/-2%", due: 2026-11-30, source: "Q2 FY27 release", tag: F, status: open, note: "2026-12-04: kept open. data.json still holds the Q2 FY27 10-Q (period to 26 Jul 2026); the Q3 10-Q has not reached the tracker and sources were blocked from this run"}
+- {ticker: NVDA, promise: "Q3 FY27 revenue $108.0B +/-2%", due: 2026-11-30, source: "Q2 FY27 release", tag: F, status: open, note: "2026-12-04: kept open. data.json still holds the Q2 FY27 10-Q (period to 26 Jul 2026); the Q3 10-Q has not reached the tracker and sources were blocked from this run. 2026-12-05: [F] NVIDIA filed an NT 10-Q on 4 Dec 2026 (late-filing notice; accn 0001045810-26-000095), so the Q3 figure is still not on file. Kept open until the 10-Q arrives"}
 - {ticker: CBRS, promise: "OpenAI commitment over $20B delivered over time", due: 2028-12-31, source: "press", tag: R, status: open}
 # Added 2026-10-03 from results releases, 10-Ks and 10-Qs
 - {ticker: MU, promise: "FQ1 FY27 revenue $61.5B +/- $1.5B", due: 2026-12-31, source: "FQ4 FY26 results release 30 Sep 2026", tag: C, status: open}
