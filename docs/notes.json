@@ -286,5 +286,277 @@
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
   "real": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Credo Technology Group Holding Ltd: Gross margin down: 68% to 64%",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1807794&type=10-Q",
+  "colour": "amber",
+  "note": "F (data.json, 10-Q filed 2 Dec 2026): gross margin 63.9% for the quarter to 31 Oct 2026, down from 67.5% a year ago, as cost of revenue rose 124% against revenue up 102% (to $540.2m). Inventory rose 164% and days of inventory went from 157 to 185. Margin is a business number, so this is real, but the cause (product mix, the capacity-reservation deposits, or pricing) is not confirmed. Source not read: sec.gov and company sites were blocked from this run. No card change yet; recheck the MD&A margin passage.",
+  "real": true
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Credo Technology Group Holding Ltd  (CRDO)  (CIK 0001807794): 'capacity reservation' in 10-Q",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm",
+  "colour": "amber",
+  "note": "F (ledger, from the Q1 FY27 10-Q): Credo has a manufacturing capacity reservation agreement and still owes $102.4m more refundable deposits by 1 May 2027. The phrase is back in the Q2 10-Q. Source not read: sec.gov and company sites were blocked from this run. Not judged yet whether the terms changed (amount, supplier, timing); treat as a supply lock until read. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-04",
+  "title": "CORNING INC /NY: 8-K 5.02,9.01 (CURRENT REPORT)",
+  "url": "https://www.sec.gov/Archives/edgar/data/24741/000120677426000621/glw4723971-8k.htm",
+  "colour": "amber",
+  "note": "F: Corning filed an 8-K on 2 Dec 2026 with Item 5.02, a director or senior officer change. Source not read: sec.gov and company sites were blocked from this run. Who changed and why is unknown. A board or officer change usually moves sentiment, not the fibre business, so provisionally noise; upgrade to real if it is the CEO, CFO or the Optical Communications head.",
+  "real": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "AMAT: share price -37% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F (data.json): nothing in the filings changed the Strong verdict; latest filed Q3 FY26 (to 26 Jul 2026) revenue +25% on a year ago, gross margin 50.3% vs 48.8%. The price fall is noise until a filing says otherwise. Proof it is real: a guidance cut, falling backlog or margin, or a customer loss in the next filing. Proof it is noise: the next quarter meets or beats guidance. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "CRDO: share price -60% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F (data.json): nothing in the filings changed the Strong verdict; latest filed Q2 FY27 revenue +102% but gross margin down from 67.5% to 63.9% and growth slowing sharply. The price fall is noise until a filing says otherwise. Proof it is real: a guidance cut, falling backlog or margin, or a customer loss in the next filing. Proof it is noise: the next quarter meets or beats guidance. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "GOOGL: share price -23% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F (data.json): nothing in the filings changed the Strong verdict; latest filed Q3 2026 revenue +25%, gross margin flat at 59.7%. The price fall is noise until a filing says otherwise. Proof it is real: a guidance cut, falling backlog or margin, or a customer loss in the next filing. Proof it is noise: the next quarter meets or beats guidance. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "KLAC: share price -27% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F (data.json): nothing in the filings changed the Strong verdict; latest filed quarter to 30 Sep 2026 revenue +29%. The price fall is noise until a filing says otherwise. Proof it is real: a guidance cut, falling backlog or margin, or a customer loss in the next filing. Proof it is noise: the next quarter meets or beats guidance. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "NVDA: share price -37% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F (data.json): nothing in the filings changed the Strong verdict; latest filed Q2 FY27 (to 26 Jul 2026) revenue +106%, gross margin 75.0% vs 72.4%; Q3 FY27 10-Q not yet in the tracker. The price fall is noise until a filing says otherwise. Proof it is real: a guidance cut, falling backlog or margin, or a customer loss in the next filing. Proof it is noise: the next quarter meets or beats guidance. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "RMBS: share price -26% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F (data.json): nothing in the filings changed the Strong verdict; latest filed Q3 2026 revenue +22%, gross margin 78.3% vs 79.5%. The price fall is noise until a filing says otherwise. Proof it is real: a guidance cut, falling backlog or margin, or a customer loss in the next filing. Proof it is noise: the next quarter meets or beats guidance. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "SNDK: share price -57% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F (data.json): nothing in the filings changed the Strong verdict; latest filed FQ1 FY27 revenue $11,031m, +278% on a year ago and above its own guide; gross margin 85.0% vs 29.8%, a NAND price surge. The price fall is noise until a filing says otherwise. The risk: much of this is memory pricing, which can reverse; the next quarter's price-versus-volume split proves or disproves it. Proof it is real: a guidance cut, falling backlog or margin, or a customer loss in the next filing. Proof it is noise: the next quarter meets or beats guidance. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "STRL: share price -46% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "F (data.json): nothing in the filings changed the Strong verdict; latest filed Q3 2026 revenue +127%, gross margin 24.1% vs 24.7%. The price fall is noise until a filing says otherwise. Proof it is real: a guidance cut, falling backlog or margin, or a customer loss in the next filing. Proof it is noise: the next quarter meets or beats guidance. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "BX: 2 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 2 insiders bought about 3.0M on the open market in the last 30 days; latest filed Q3 2026 revenue -1% on a year ago. Insider buying is a signal about the price, not a change in the business, so noise for the tracker cards. It would matter if followed by a raised guide or new orders in the next filing. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "COHR: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 3 insiders bought about 4.3M on the open market in the last 30 days; latest filed quarter to 30 Sep 2026 revenue +50%, gross margin 39.1% vs 36.6%. Insider buying is a signal about the price, not a change in the business, so noise for the tracker cards. It would matter if followed by a raised guide or new orders in the next filing. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "ETN: 4 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 4 insiders bought about 0.8M on the open market in the last 30 days; latest filed Q3 2026 revenue +28%, gross margin 34.7% vs 38.3%. Insider buying is a signal about the price, not a change in the business, so noise for the tracker cards. It would matter if followed by a raised guide or new orders in the next filing. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "MP: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 3 insiders bought about 2.9M on the open market in the last 30 days; latest filed Q3 2026 revenue +176%, still a net loss of $20.7m. Insider buying is a signal about the price, not a change in the business, so noise for the tracker cards. It would matter if followed by a raised guide or new orders in the next filing. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "TSM: 32 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 32 insiders bought about 1.1M on the open market in the last 30 days; latest filed no quarterly numbers filed with the SEC. Insider buying is a signal about the price, not a change in the business, so noise for the tracker cards. It would matter if followed by a raised guide or new orders in the next filing. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "NVIDIA CORP: NT 10-Q (NT 10-Q)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+  "colour": "red",
+  "note": "F: NVIDIA filed an NT 10-Q on 4 Dec 2026: it could not file its Q3 FY27 10-Q (quarter to about 25 Oct) by the deadline and takes the 5-day grace period. sec.gov was blocked from this run, so the filing text could not be opened; the reason it gives is NOT yet read from the filing. R (press and search results, unverified): the board opened an independent investigation on 8 Nov; Jensen Huang stepped down on 12 Nov with CFO Colette Kress as interim CEO; an 8-K dated 23 Nov reportedly reinstated Huang and says the investigation continues; analysts say the 10-Q was held back to decide on new risk factors. Real issue, not just noise: a late 10-Q while an investigation is open is a governance and disclosure risk. Card change: the NVDA card still uses Q2 FY27 numbers (to 26 Jul 2026) and stays Strong, but the Q3 guidance promise ($108.0B +/-2%) cannot be checked until the 10-Q arrives. Watch for: the 10-Q by about 9-11 Dec, any 8-K item 4.02 (restatement) or 4.01 (auditor change), and new risk factors.",
+  "real": true
+ },
+ {
+  "date": "2026-12-05",
+  "title": "Palomino Laboratories Inc.  (PALX)  (CIK 0001938569): 'co-packaged optics' in a S-1",
+  "url": "https://www.sec.gov/Archives/edgar/data/1938569/000149315226055394/forms-1.htm",
+  "colour": "amber",
+  "note": "F: Palomino Laboratories filed an S-1 (plan to list shares) that uses the words 'co-packaged optics'. sec.gov was blocked from this run, so the filing text could not be opened; what the company makes, its revenue and whether optics is core to it are not yet read. Not on the watchlist and changes no tracker card. Noise for now; worth reading the business section before any add.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "Guerrilla RF, Inc.  (GUER)  (CIK 0001832487): 'advanced packaging' in a 424B4",
+  "url": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926038931/guer20261203_424b4.htm",
+  "colour": "amber",
+  "note": "F: Guerrilla RF filed a 424B4 (final prospectus for a share sale) that mentions 'advanced packaging'. sec.gov was blocked from this run, so the filing text could not be opened; the size and use of the raise are not yet read. Guerrilla RF makes radio-frequency chips for wireless gear; 'advanced packaging' is likely a passing mention, not an AI data-centre business. Changes no card. Noise.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "Quantinuum Inc.  (QNT)  (CIK 0002110105): 'advanced packaging' in a S-1",
+  "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/qnt-20261204.htm",
+  "colour": "amber",
+  "note": "F: Quantinuum filed an S-1 to list its shares, with 'advanced packaging' in the text. sec.gov was blocked from this run, so the filing text could not be opened; its revenue, losses, ownership and backlog are not yet read. Quantinuum is a trapped-ion quantum computer maker; the tracker already follows quantum names (IONQ, RGTI, QBTS), so this is a peer to watch, not a chip-supply item. Changes no card today; read the S-1 risk factors and customer list before any add.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "Order Renewing Temporary Denial of Export Privileges; Siberian Airlines d/b/a S7 Airlines, 633104, Russia, Novosibirskaya obl., g. Ob. prospekt Mozzherina, d. 10 ofis 201",
+  "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24588/order-renewing-temporary-denial-of-export-privileges-siberian-airlines-dba-s7-airlines-633104-russia",
+  "colour": "amber",
+  "note": "F: Commerce renewed a temporary denial of export privileges for S7 Airlines (Siberian Airlines), a Russian airline. It matched only on the words 'export administration regulations'. Nothing about chips, AI hardware or any tracked company. Noise.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "AMAT: share price -37% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -37% from its 90-day high while rated Strong (price data in data.json). F (data.json): Latest filed quarter (to 26 Jul 2026): revenue $9.1B, +25% on a year ago; gross margin 50%; customers prepaid $3.3B (kept out of earnings). Nothing in the filings changed the verdict. Proof it is real: the next results show orders or guidance falling, or China export rules cutting sales. Proof it is noise: the next quarter holds growth. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "CRDO: share price -60% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -60% from its 90-day high while rated Strong (price data in data.json). F (data.json): Latest filed quarter (to 31 Oct 2026): revenue $540M, +102% on a year ago, but growth is slowing sharply and gross margin fell from 68% to 64%. Nothing in the filings changed the verdict. This one may be real: the card already shows sharp slowing and a lower margin. Proof it is real: next guidance below the last quarter or a big customer cut. Proof it is noise: revenue keeps rising quarter on quarter. Candidate to price.",
+  "real": true
+ },
+ {
+  "date": "2026-12-05",
+  "title": "GOOGL: share price -23% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -23% from its 90-day high while rated Strong (price data in data.json). F (data.json): Latest filed quarter (to 30 Sep 2026): revenue $127.6B, +25%; contracted backlog $567.7B, +260%. Nothing in the filings changed the verdict. As a buyer, a fall can mean the market doubts AI spending pays back. Proof it is real: lower capital spending guidance or backlog falling. Proof it is noise: backlog keeps rising. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "KLAC: share price -26% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -26% from its 90-day high while rated Strong (price data in data.json). F (data.json): Latest filed quarter (to 30 Sep 2026): revenue $4.1B, +29%; operating margin 44% (was 41%). Nothing in the filings changed the verdict. Proof it is real: lower guidance or wafer-fab spending cuts named by customers. Proof it is noise: the next quarter holds growth. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "NVDA: share price -37% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -37% from its 90-day high while rated Strong (price data in data.json). F (data.json): Latest filed quarter in the tracker is still Q2 FY27 (to 26 Jul 2026): revenue $96.2B, +106%, gross margin 75%. The Q3 10-Q is late (NT 10-Q filed 4 Dec, see the red note), so the filings behind the Strong verdict are now four months old. Nothing in the filings changed the verdict. Part of this fall is linked to the investigation and late 10-Q (a real governance issue) rather than demand. Proof it is real for the business: the 10-Q shows revenue below $108.0B -2%, restated numbers, or customers pausing orders. Proof it is noise for the business: the 10-Q confirms Q3 at or above guidance with no restatement. Candidate to price.",
+  "real": true
+ },
+ {
+  "date": "2026-12-05",
+  "title": "RMBS: share price -26% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -26% from its 90-day high while rated Strong (price data in data.json). F (data.json): Latest filed quarter (to 30 Sep 2026): revenue $218M, +22%; gross margin 78%; inventory up from 111 to 168 days of stock. Nothing in the filings changed the verdict. Proof it is real: memory-module chip orders fall with the memory cycle, or inventory keeps building. Proof it is noise: next quarter holds growth and inventory comes down. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "SNDK: share price -57% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -57% from its 90-day high while rated Strong (price data in data.json). F (data.json): Latest filed quarter (to 2 Oct 2026): revenue $11.0B, +378%, gross margin 85% (was 30%); growth is flash prices, and inventory is up from 107 to 166 days. Nothing in the filings changed the verdict. Flash prices drive this business both ways, so a 57% fall likely prices in a turn in the cycle. Proof it is real: lower prices or guidance in the next release. Proof it is noise: next quarter's prices hold. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "STRL: share price -47% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -47% from its 90-day high while rated Strong (price data in data.json). F (data.json): Latest filed quarter (to 30 Sep 2026): revenue $1.6B, +127%; contracted backlog $4.0B, +57%. Nothing in the filings changed the verdict. Proof it is real: backlog shrinks or data-centre customers delay sites. Proof it is noise: backlog keeps growing in the next 10-Q. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "BX: 2 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 2 insiders bought shares in the last 30 days; Insider buying of about 3.0M on the open market (units as data.json shows them). sec.gov was blocked from this run, so the filing text could not be opened; the names, prices and whether any buys were planned (10b5-1) are not yet read. BX is rated Weak and is a financier of data centres, not a technology company. Insider buying changes no card. Proof it matters: senior officers buying with their own money after a price fall, followed by steady filings. Proof it is noise: small or routine buys. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "COHR: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 3 insiders bought shares in the last 30 days; Insider buying of about 4.3M on the open market (units as data.json shows them). sec.gov was blocked from this run, so the filing text could not be opened; the names, prices and whether any buys were planned (10b5-1) are not yet read. COHR is rated Watch: revenue $2.4B, +50%, but inventory up from 148 to 211 days and cash flow under 70% of profit. Insider buying changes no card. Proof it matters: senior officers buying with their own money after a price fall, followed by steady filings. Proof it is noise: small or routine buys. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "ETN: 4 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 4 insiders bought shares in the last 30 days; Insider buying of about 0.8M on the open market (units as data.json shows them). sec.gov was blocked from this run, so the filing text could not be opened; the names, prices and whether any buys were planned (10b5-1) are not yet read. ETN is rated Watch: revenue $8.9B, +28%, gross margin down from 38% to 35%. Insider buying changes no card. Proof it matters: senior officers buying with their own money after a price fall, followed by steady filings. Proof it is noise: small or routine buys. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "MP: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 3 insiders bought shares in the last 30 days; Insider buying of about 2.9M on the open market (units as data.json shows them). sec.gov was blocked from this run, so the filing text could not be opened; the names, prices and whether any buys were planned (10b5-1) are not yet read. MP is rated Watch and is still loss-making. Insider buying changes no card. Proof it matters: senior officers buying with their own money after a price fall, followed by steady filings. Proof it is noise: small or routine buys. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-05",
+  "title": "TSM: 32 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 32 insiders bought shares in the last 30 days; 32 insiders bought about 1.0M in total on the open market (units as data.json shows them). sec.gov was blocked from this run, so the filing text could not be opened; the names, prices and whether any buys were planned (10b5-1) are not yet read. TSM is not scored (foreign filer). Insider buying changes no card. Proof it matters: senior officers buying with their own money after a price fall, followed by steady filings. Proof it is noise: small or routine buys. Candidate to price.",
+  "real": false
  }
 ]
