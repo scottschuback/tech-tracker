@@ -558,5 +558,149 @@
   "colour": "green",
   "note": "F (Form 4, via data.json): 32 insiders bought shares in the last 30 days; 32 insiders bought about 1.0M in total on the open market (units as data.json shows them). sec.gov was blocked from this run, so the filing text could not be opened; the names, prices and whether any buys were planned (10b5-1) are not yet read. TSM is not scored (foreign filer). Insider buying changes no card. Proof it matters: senior officers buying with their own money after a price fall, followed by steady filings. Proof it is noise: small or routine buys. Candidate to price.",
   "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
+  "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
+  "colour": "amber",
+  "note": "F (Federal Register abstract in data.json; sec.gov and federalregister.gov were blocked from this run, so the source text could not be opened; tariff rates and new heading numbers not read): Commerce adds and clarifies tariff headings to put Proclamation 11052 of 6 Aug 2026 (tariffs on imported polysilicon and its derivatives) into effect, and clarifies when the polysilicon tariffs may be modified for importers. Polysilicon is the raw material for silicon wafers, so this touches the chip supply chain, but the tariff itself was set in August; this is paperwork to apply it. Changes no tracker card today. Real but small: watch whether 'derivatives' reaches semiconductor-grade wafers, which would raise wafer costs for US fabs.",
+  "real": true
+ },
+ {
+  "date": "2026-12-06",
+  "title": "Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia; Order Renewing Temporary Denial of Export Privileges",
+  "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order",
+  "colour": "amber",
+  "note": "F: Commerce renewed a temporary denial of export privileges for Nordwind Airlines, a Russian airline. It matched only on the words 'export administration regulations'; sec.gov and federalregister.gov were blocked from this run, so the source text could not be opened; but the title shows the subject. Nothing about chips, AI hardware or any tracked company. Noise.",
+  "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "AMAT: share price -41% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -41% from its 90-day high while rated Strong (price data in data.json). F (data.json): latest filed quarter (to 26 Jul 2026): revenue $9.1B, +25% on a year ago; gross margin 50% (was 49%). Nothing in the filings changed the verdict; the card still uses the July quarter. Proof it is real: the next 10-K or results show orders or revenue falling, or new China export rules cut sales. Proof it is noise: the next quarter holds growth. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "AVGO: share price -26% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -26% from its 90-day high while rated Strong (price data in data.json). F (data.json): quarter to 2 Aug 2026: revenue $29.6B, +86%; contracted backlog $179.2B; company expects about $34.8B in Q4 FY26 with AI revenue $21.7B (promise due 15 Dec). Nothing filed changed the verdict. Proof it is real: Q4 FY26 results (due by mid-Dec) miss the $34.8B or $21.7B AI figure. Proof it is noise: Q4 meets the guide and backlog keeps rising. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "CRDO: share price -64% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -64% from its 90-day high while rated Strong (price data in data.json). F (data.json): quarter to 31 Oct 2026: revenue $540M, +102%, but growth is slowing sharply and gross margin fell from 68% to 64%. This one may be real: the card already shows slowing and a lower margin. Proof it is real: next guidance below the last quarter or a big customer cut. Proof it is noise: revenue keeps rising quarter on quarter. Candidate to price.",
+  "real": true
+ },
+ {
+  "date": "2026-12-06",
+  "title": "EME: share price -22% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -22% from its 90-day high while rated Strong (price data in data.json). F (data.json): quarter to 30 Sep 2026: revenue $5.5B, +29%; contracted backlog $18.6B, +47%. Nothing filed changed the verdict. Proof it is real: backlog falls in the next 10-Q or 10-K, or data-centre projects are cancelled. Proof it is noise: backlog keeps growing. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "GOOGL: share price -24% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -24% from its 90-day high while rated Strong (price data in data.json). F (data.json): quarter to 30 Sep 2026: revenue $127.6B, +25%; contracted backlog $567.7B, +260%. Nothing filed changed the verdict. Proof it is real: the next 10-K shows backlog or cloud growth falling, or capital spending cut. Proof it is noise: backlog and cloud revenue keep rising. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "KLAC: share price -30% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -30% from its 90-day high while rated Strong (price data in data.json). F (data.json): quarter to 30 Sep 2026: revenue $4.1B, +29%; operating margin 44% (was 41%). Nothing filed changed the verdict. Proof it is real: next results show falling orders or China sales cut by export rules. Proof it is noise: growth holds next quarter. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "NVDA: share price -42% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -42% from its 90-day high while rated Strong (price data in data.json). F (data.json): the card still uses the quarter to 26 Jul 2026: revenue $96.2B, +106%; gross margin 75%. F: NVIDIA filed an NT 10-Q on 4 Dec 2026 (see yesterday's red note), so the Q3 FY27 10-Q is late; R: press reports an open board investigation. The drop may be partly real: a governance and disclosure issue, not yet a business change. Proof it is real: the 10-Q shows revenue below the $105.8B bottom of the guide ($108.0B -2%), new risk factors, or an 8-K item 4.02 (restatement) or 4.01 (auditor change). Proof it is noise: the 10-Q arrives in the grace period with revenue inside the guide and a clean auditor position. Candidate to price.",
+  "real": true
+ },
+ {
+  "date": "2026-12-06",
+  "title": "RMBS: share price -32% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -32% from its 90-day high while rated Strong (price data in data.json). F (data.json): quarter to 30 Sep 2026: revenue $218M, +22%; gross margin 78% (was 80%). Nothing filed changed the verdict. Proof it is real: memory-module demand falls in the next results. Proof it is noise: growth holds. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "SNDK: share price -57% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -57% from its 90-day high while rated Strong (price data in data.json). F (data.json): quarter to 2 Oct 2026: revenue $11.0B, +378%; gross margin 85% (was 30%); contracted backlog $88.9B. Growth is driven by NAND flash prices, which swing with the memory cycle. Proof it is real: next results or guidance show NAND prices falling or backlog shrinking. Proof it is noise: prices and backlog hold next quarter. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "SNPS: share price -20% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -20% from its 90-day high while rated Strong (price data in data.json). F (data.json): quarter to 31 Jul 2026: revenue $2.5B, +42% but slowing; gross margin 73% (was 78%); backlog $10.9B, +8%. Nothing filed changed the verdict. Proof it is real: the FY26 10-K shows backlog falling or China sales cut. Proof it is noise: backlog keeps rising. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "STRL: share price -51% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -51% from its 90-day high while rated Strong (price data in data.json). F (data.json): quarter to 30 Sep 2026: revenue $1.6B, +127%; contracted backlog $4.0B, +57%. Nothing filed changed the verdict. Proof it is real: backlog falls or data-centre site projects are delayed in the next filing. Proof it is noise: backlog keeps growing. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "BX: 2 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 2 insiders bought shares in the last 30 days; about 3.0m bought on the open market (Form 4). Card is Weak: revenue $3.1B in the quarter to 30 Sep 2026, -1% on a year ago. Insider buying is a signal about the price, not a change in the business, so noise for the tracker cards. It would matter if followed by raised guidance or new orders in the next filing. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "COHR: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 3 insiders bought shares in the last 30 days; about 4.3m bought on the open market (Form 4). Card is Watch: revenue $2.4B in the quarter to 30 Sep 2026, +50%. Insider buying is a signal about the price, not a change in the business, so noise for the tracker cards. It would matter if followed by raised guidance or new orders in the next filing. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "ETN: 4 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 4 insiders bought shares in the last 30 days; about 0.8m bought on the open market (Form 4). Card is Watch: revenue $8.9B in the quarter to 30 Sep 2026, +28%, but gross margin fell from 38% to 35%. Insider buying is a signal about the price, not a change in the business, so noise for the tracker cards. It would matter if followed by raised guidance or new orders in the next filing. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "MP: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 3 insiders bought shares in the last 30 days; about 2.9m bought on the open market (Form 4). Card is Watch: revenue $148M in the quarter to 30 Sep 2026, +176%, still loss-making (operating margin -15%). Insider buying is a signal about the price, not a change in the business, so noise for the tracker cards. It would matter if followed by raised guidance or new orders in the next filing. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "TSM: 32 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, via data.json): 32 insiders bought shares in the last 30 days; about 1.0m bought on the open market (Form 4). TSMC files no quarterly numbers the tracker reads, so the card is not scored; a count of 32 for a foreign issuer is unusual and may be a data quirk worth checking. Insider buying is a signal about the price, not a change in the business, so noise for the tracker cards. It would matter if followed by raised guidance or new orders in the next filing. Candidate to price.",
+  "real": false
  }
 ]
