@@ -18,22 +18,22 @@
 - {ticker: ASML, promise: "2026 sales EUR 43-45B", due: 2027-01-31, source: "Q2 2026 release", tag: F, status: open}
 - {ticker: ASML, promise: "Q3 2026 sales EUR 11.0-12.0B", due: 2026-10-20, source: "Q2 2026 release", tag: F, status: open}
 - {ticker: AVGO, promise: "Q4 FY26 AI revenue $21.7B", due: 2026-12-15, source: "Q3 FY26 release", tag: F, status: open}
-- {ticker: NVDA, promise: "Q3 FY27 revenue $108.0B +/-2%", due: 2026-11-30, source: "Q2 FY27 release", tag: F, status: open}
+- {ticker: NVDA, promise: "Q3 FY27 revenue $108.0B +/-2%", due: 2026-11-30, source: "Q2 FY27 release", tag: F, status: open, note: "2026-12-07: 10-Q not filed; NT 10-Q filed 4 Dec 2026 (late filing). Kept open until the 10-Q is on file. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"}
 - {ticker: CBRS, promise: "OpenAI commitment over $20B delivered over time", due: 2028-12-31, source: "press", tag: R, status: open}
 # Added 2026-10-03 from results releases, 10-Ks and 10-Qs
 - {ticker: MU, promise: "FQ1 FY27 revenue $61.5B +/- $1.5B", due: 2026-12-31, source: "FQ4 FY26 results release 30 Sep 2026", tag: C, status: open}
-- {ticker: SNDK, promise: "FQ1 FY27 revenue $10.30-10.80B", due: 2026-11-15, source: "Q4 FY26 results release", tag: C, status: open}
-- {ticker: DELL, promise: "Q3 FY27 revenue $49.0B", due: 2026-11-30, source: "Q2 FY27 results release", tag: C, status: open}
+- {ticker: SNDK, promise: "FQ1 FY27 revenue $10.30-10.80B", due: 2026-11-15, source: "Q4 FY26 results release", tag: C, status: delivered, note: "2026-12-07: F 10-Q filed 30 Oct 2026, quarter to 2 Oct 2026 revenue $11,031m, above the top of the range. https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/"}
+- {ticker: DELL, promise: "Q3 FY27 revenue $49.0B", due: 2026-11-30, source: "Q2 FY27 results release", tag: C, status: open, note: "2026-12-07: quarter to about 31 Oct 2026 not yet in data.json (latest filed quarter ends 31 Jul 2026); kept open until the 10-Q or results release is read."}
 - {ticker: DELL, promise: "FY27 revenue $192.0B, AI-optimized server revenue $74.0B", due: 2027-02-28, source: "Q2 FY27 results release", tag: C, status: open}
 - {ticker: CRDO, promise: "Pay $102.4M more refundable deposits under a manufacturing capacity reservation agreement", due: 2027-05-01, source: "Q1 FY27 10-Q", tag: F, status: open}
-- {ticker: SMCI, promise: "Q1 FY27 net sales $14.5-15.5B", due: 2026-11-15, source: "Q4 FY26 results release 11 Aug 2026", tag: C, status: open}
+- {ticker: SMCI, promise: "Q1 FY27 net sales $14.5-15.5B", due: 2026-11-15, source: "Q4 FY26 results release 11 Aug 2026", tag: C, status: delivered, note: "2026-12-07: F 10-Q filed 6 Nov 2026, quarter to 30 Sep 2026 revenue $19,945.8m, far above the range (the number check flags the +79% quarter jump; reason not yet written). https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/"}
 - {ticker: SMCI, promise: "FY27 net sales $65.0-72.0B", due: 2027-06-30, source: "Q4 FY26 results release 11 Aug 2026", tag: C, status: open}
 - {ticker: SMCI, promise: "Fix the IT-controls material weakness", due: 2027-06-30, source: "FY26 10-K Item 9A", tag: F, status: open}
-- {ticker: QCOM, promise: "Q4 FY26 revenue $9.7-10.5B", due: 2026-11-15, source: "Q3 FY26 results release 29 Jul 2026", tag: C, status: open}
+- {ticker: QCOM, promise: "Q4 FY26 revenue $9.7-10.5B", due: 2026-11-15, source: "Q3 FY26 results release 29 Jul 2026", tag: C, status: delivered, note: "2026-12-07: F 10-K filed 4 Nov 2026; quarter to 27 Sep 2026 revenue $10,322m (full year less first nine months), inside the range. https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/"}
 - {ticker: QCOM, promise: "Non-handset revenue growth (incl. Data Center) above 60% in FY27", due: 2027-11-15, source: "Q3 FY26 results release", tag: C, status: open}
 - {ticker: QCOM, promise: "Non-handset revenues of $40B by FY29", due: 2029-11-15, source: "Q3 FY26 results release (Investor Day)", tag: C, status: open}
-- {ticker: TER, promise: "Q3 2026 revenue $1,200-1,300M", due: 2026-11-15, source: "Q2 2026 results release 28 Jul 2026", tag: C, status: open}
-- {ticker: VRT, promise: "Q3 2026 net sales $3,650-3,850M", due: 2026-11-15, source: "Q2 2026 results release 29 Jul 2026", tag: C, status: open}
+- {ticker: TER, promise: "Q3 2026 revenue $1,200-1,300M", due: 2026-11-15, source: "Q2 2026 results release 28 Jul 2026", tag: C, status: delivered, note: "2026-12-07: F 10-Q filed 30 Oct 2026, quarter to 27 Sep 2026 revenue $1,305.95m, just above the range. https://www.sec.gov/Archives/edgar/data/97210/000119312526441091/"}
+- {ticker: VRT, promise: "Q3 2026 net sales $3,650-3,850M", due: 2026-11-15, source: "Q2 2026 results release 29 Jul 2026", tag: C, status: delivered, note: "2026-12-07: F 10-Q filed 28 Oct 2026, quarter to 30 Sep 2026 revenue $4,312.8m, above the range; not yet checked how much came from acquisitions. https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/"}
 - {ticker: VRT, promise: "FY2026 net sales about $14,000M at the midpoint", due: 2027-02-28, source: "Q2 2026 results release", tag: C, status: open}
 - {ticker: VRT, promise: "UtilityInnovation Group acquisition closes", due: 2026-12-31, source: "8-K 2 Sep 2026", tag: C, status: open}
 - {ticker: RGTI, promise: "108-qubit C-DAC system deployed", due: 2026-12-31, source: "Q2 2026 10-Q", tag: F, status: open}

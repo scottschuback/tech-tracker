@@ -286,5 +286,141 @@
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
   "real": false
+ },
+ {
+  "date": "2026-12-07",
+  "title": "NVIDIA CORP: NT 10-Q (late Q3 FY27 report), first seen 2026-12-05",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+  "colour": "red",
+  "note": "F: NVIDIA filed a late-filing notice (NT 10-Q) for the quarter after 26 Jul 2026; the filed 10-Q is not yet in data.json. R (press, filing text not opened here because sec.gov was blocked): the notice ties the delay to material weaknesses in internal controls linked to a board investigation opened 8 Nov into the CEO's dealings with a former Megaspeed International executive, says earlier control conclusions and PwC's controls opinion should no longer be relied on, and points to filing by 9 Dec. Two 8-K item 5.02 (officer/director change) filings on 12 and 23 Nov sit in the same window. Real issue: a governance and controls problem, not a technology or supply one, but it can change the card. Proposal (not made): hold NVDA at 'Watch' rather than 'Strong' until the 10-Q, the auditor's view and the weakness are read in full.",
+  "real": true
+ },
+ {
+  "date": "2026-12-07",
+  "title": "AMAT: share price -41% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/",
+  "colour": "green",
+  "note": "F: last filed quarter (to 26 Jul 2026) revenue $9,115m, up 25% on a year ago, gross margin 50.3% vs 48.8%; customer advances $3,271m (left out of earnings). Nothing filed changes the card; a results 8-K (item 2.02) on 12 Nov is not yet in the numbers. Noise for now. Proves it: the FQ4 10-K shows growth holding and advances not falling. Disproves it: falling advances or a cut outlook.",
+  "real": false
+ },
+ {
+  "date": "2026-12-07",
+  "title": "AVGO: share price -26% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/",
+  "colour": "green",
+  "note": "F: quarter to 2 Aug 2026 revenue $29,591m, up 86% on a year ago; gross margin 69.1% vs 67.1%; backlog $179.2bn, flagged as more than tripled (often one very large contract). Noise unless the backlog shrinks. Proves it: the Q4 FY26 release (due by 15 Dec) meets the $21.7bn AI-revenue promise. Disproves it: a miss, or backlog falling.",
+  "real": false
+ },
+ {
+  "date": "2026-12-07",
+  "title": "CRDO: share price -64% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
+  "colour": "green",
+  "note": "F: quarter to 31 Oct 2026 revenue $540.2m, up 102% on a year ago, but growth has slowed four quarters running (201%, 157%, 115%, 102%) and gross margin fell from 67.5% to 63.9%. The 10-Q also mentions a capacity-reservation agreement (deposits paid to secure supply). Partly real: slowing growth and lower margin are business facts, though growth is still fast. Proves it: margin steadies and growth stays above 50%. Disproves it: another margin step down or a customer loss.",
+  "real": true
+ },
+ {
+  "date": "2026-12-07",
+  "title": "EME: share price -22% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000130/",
+  "colour": "green",
+  "note": "F: quarter to 30 Sep 2026 revenue $5,541.5m, up 29% on a year ago; backlog $18,572.6m, up 47%. Customer advances $2,968.7m are left out of earnings. Noise: the filings show a growing order book. Disproves it: backlog falling in the 10-K.",
+  "real": false
+ },
+ {
+  "date": "2026-12-07",
+  "title": "GOOGL: share price -24% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/",
+  "colour": "green",
+  "note": "F: quarter to 30 Sep 2026 revenue $127,577m, up 25%; reported profit $26,468m includes an $8,664m pre-tax investment LOSS, so true earnings are higher at about $33.6bn. Backlog $567.7bn, flagged as more than tripled. Noise. Proves it: backlog turns into cloud revenue. Disproves it: backlog cut or capex plan reduced.",
+  "real": false
+ },
+ {
+  "date": "2026-12-07",
+  "title": "KLAC: share price -30% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
+  "colour": "green",
+  "note": "F: quarter to 30 Sep 2026 revenue $4,136.0m, up 29% on a year ago; net profit $1,548.6m with no one-offs stripped; customer advances $1,477.2m left out. Noise. Proves it: next 10-Q shows advances holding. Disproves it: advances falling, which usually comes before lower orders.",
+  "real": false
+ },
+ {
+  "date": "2026-12-07",
+  "title": "NVDA: share price -42% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/",
+  "colour": "green",
+  "note": "The 'filings strong' label is out of date: the Strong rating rests on the quarter to 26 Jul 2026 (F: revenue $96,221m, up 106%, gross margin 75.0%), and the next 10-Q is late with reported control weaknesses (see the NT 10-Q note). Real: the drop follows a filed governance problem, not just market mood. Proves it is temporary: a 10-Q filed by 9 Dec with revenue near the $108.0bn +/-2% guide and a clear fix plan. Disproves it: further delay, a restatement (8-K item 4.02) or an auditor change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-07",
+  "title": "RMBS: share price -32% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/",
+  "colour": "green",
+  "note": "F: quarter to 30 Sep 2026 revenue $218.3m, up 22%; gross margin 78.3% vs 79.5%. One warning: inventory up from 111 to 168 days of stock. Mostly noise. Disproves it: inventory keeps building while sales slow.",
+  "real": false
+ },
+ {
+  "date": "2026-12-07",
+  "title": "SNDK: share price -57% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
+  "colour": "green",
+  "note": "F: quarter to 2 Oct 2026 revenue $11,031m, up 378%, gross margin 85.0% vs 29.8% a year ago; this beat the $10.30-10.80bn guide. The company has said earlier growth came mostly from price (C, see reasons.yaml), and inventory rose from 107 to 166 days. Partly real: the market is pricing a NAND price peak. Proves strength: margin holds next quarter. Disproves it: falling prices or inventory still rising.",
+  "real": true
+ },
+ {
+  "date": "2026-12-07",
+  "title": "SNPS: share price -20% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/",
+  "colour": "green",
+  "note": "F: quarter to 31 Jul 2026 revenue $2,476.8m, up 42%; reported profit $545.8m includes a $425.4m pre-tax gain on selling a business, so true earnings are about $206.4m. Gross margin fell from 78.1% to 72.6%. Real but small: profit quality is lower than the headline. Watch the 10-K for margin.",
+  "real": true
+ },
+ {
+  "date": "2026-12-07",
+  "title": "STRL: share price -51% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
+  "colour": "green",
+  "note": "F: quarter to 30 Sep 2026 revenue $1,563.9m, up 127%; backlog $4,048.8m, up 57%; customer advances $917.4m left out of earnings. Noise in the filings. Proves it: backlog keeps growing in the 10-K. Disproves it: a big data-centre project cancelled or backlog falling.",
+  "real": false
+ },
+ {
+  "date": "2026-12-07",
+  "title": "BX: 2 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/Archives/edgar/data/1393818/000121390026123195/",
+  "colour": "green",
+  "note": "F (Form 4 data in tracker.db): the $3.0m is one filing by 'Blackstone Holdings IV L.P.' at $26.16 a share, and the other is $15k by Ruth Porat. The $26.16 price is far below other BX filings in the tracker (about $120), so this is likely a Blackstone vehicle buying a different security, not a manager betting on BX. Noise; the insider signal is probably a false match. Not technology.",
+  "real": false
+ },
+ {
+  "date": "2026-12-07",
+  "title": "COHR: 3 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001411/",
+  "colour": "green",
+  "note": "F (Form 4 data): director buys of about $1.0m (J. Anderson), $0.2m (E. Digirolomo) and about $3.1m over three filings (S. Pagliuca), at $183-223 a share. Real open-market buying is a modest positive. Filed business: revenue $2,370.3m to 30 Sep 2026, up 50%, but inventory up from 148 to 211 days and cash flow under 70% of profit. Proves it: inventory falls and cash catches up next quarter.",
+  "real": false
+ },
+ {
+  "date": "2026-12-07",
+  "title": "ETN: 4 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926132815/",
+  "colour": "green",
+  "note": "F (Form 4 data): five small buys of $0.05-0.50m between $305 and $346 a share, about $0.8m in all. Small but spread over four people. Filed: revenue $8,947m to 30 Sep 2026, up 28%, gross margin 34.7% vs 38.3%. Noise on its own; watch whether margin recovers.",
+  "real": false
+ },
+ {
+  "date": "2026-12-07",
+  "title": "MP: 3 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/",
+  "colour": "green",
+  "note": "F (Form 4 data): buys at about $35-37 a share, largest $1.98m (R. Weisenburger) and $0.62m (M. Rosenthal), plus several small buys by R. Corbett; about $2.9m in all. Filed: revenue $147.7m to 30 Sep 2026, up 176%, still a $20.7m loss; backlog $179.5m. Real buying into an unproven business. Proves it: losses narrow as output ramps.",
+  "real": false
+ },
+ {
+  "date": "2026-12-07",
+  "title": "TSM: 32 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000794/",
+  "colour": "green",
+  "note": "F (Form 4 data): most entries are many small buys of 41-65 shares on the same day (10 Nov) at the same price ($70.50 per ordinary share, about $4k each), plus one buy by M. Splinter of 840 shares at $357 ($0.3m). Same-day, same-price, tiny lots look like a staff share plan, not a vote of confidence; could not open the forms to confirm the transaction code. Noise; the 32-insider count overstates the signal.",
+  "real": false
  }
 ]
