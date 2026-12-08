@@ -286,5 +286,141 @@
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
   "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "COHERENT CORP.: 8-K 5.02 (chief accounting officer leaves)",
+  "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/d196243d8k.htm",
+  "colour": "amber",
+  "note": "F (filing text as quoted by search results; sec.gov was blocked in this session, so the filing itself was not opened): Chief Accounting Officer and Corporate Controller Ilaria Mocciaro gave notice on 1 Dec and leaves those roles on 11 Dec 2026, staying as a non-executive adviser to 1 Mar 2027; the company says the exit did not come from any disagreement on operations, policies or practices. CFO Sherri Luther becomes principal accounting officer with no pay change. Noise for the technology and supply position; it would turn real only if followed by a late 10-Q, a restatement or an auditor change. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "AMAT: share price -43% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/",
+  "colour": "green",
+  "note": "R: share price -43% from its 90-day high while rated Strong (tracker prices: high 542.28 on 2026-10-05, last 312.06 on 2026-12-07). F: last filed quarter to 2026-07-26 (10-Q filed 2026-08-20) had revenue $9.1B, +25% on a year, gross margin 50%. Nothing filed since changed the verdict (Growth speeding up; 0 health warnings, 0 good signs), and most AI-chain names on the watchlist fell together, so this reads as noise (price, not business). Proved real by: a guidance cut, falling backlog or orders, or customer-concentration or inventory warnings in the next filing; disproved by the next quarter's revenue and backlog holding up.",
+  "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "AVGO: share price -27% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/",
+  "colour": "green",
+  "note": "R: share price -27% from its 90-day high while rated Strong (tracker prices: high 376.51 on 2026-10-07, last 310.22 on 2026-12-07). F: last filed quarter to 2026-08-02 (10-Q filed 2026-09-10) had revenue $29.6B, +86% on a year, gross margin 69%. Backlog $179.2B at 2026-08-02 (+552% on a year). Nothing filed since changed the verdict (Growth speeding up; 0 health warnings, 2 good signs), and most AI-chain names on the watchlist fell together, so this reads as noise (price, not business). Proved real by: a guidance cut, falling backlog or orders, or customer-concentration or inventory warnings in the next filing; disproved by the next quarter's revenue and backlog holding up.",
+  "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "CRDO: share price -66% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
+  "colour": "green",
+  "note": "R: share price -66% from its 90-day high while rated Strong (tracker prices: high 220.83 on 2026-10-06, last 94.99 on 2026-12-07). F: last filed quarter to 2026-10-31 (10-Q filed 2026-12-02) had revenue $540.2m, +102% on a year, gross margin 64%. Nothing filed since changed the verdict (Growth slowing sharply; 1 health warning, 1 good sign), and most AI-chain names on the watchlist fell together, so this reads as noise (price, not business). Proved real by: a guidance cut, falling backlog or orders, or customer-concentration or inventory warnings in the next filing; disproved by the next quarter's revenue and backlog holding up. The card also flags growth slowing sharply; F: the latest 10-Q is new (filed 2026-12-02).",
+  "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "EME: share price -24% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000130/",
+  "colour": "green",
+  "note": "R: share price -24% from its 90-day high while rated Strong (tracker prices: high 824.78 on 2026-10-06, last 651.76 on 2026-12-07). F: last filed quarter to 2026-09-30 (10-Q filed 2026-10-29) had revenue $5.5B, +29% on a year, gross margin 20%. Backlog $18.6B at 2026-09-30 (+47% on a year). Nothing filed since changed the verdict (Growth speeding up; 0 health warnings, 1 good sign), and most AI-chain names on the watchlist fell together, so this reads as noise (price, not business). Proved real by: a guidance cut, falling backlog or orders, or customer-concentration or inventory warnings in the next filing; disproved by the next quarter's revenue and backlog holding up.",
+  "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "GOOGL: share price -24% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/",
+  "colour": "green",
+  "note": "R: share price -24% from its 90-day high while rated Strong (tracker prices: high 353.78 on 2026-10-13, last 287.75 on 2026-12-07). F: last filed quarter to 2026-09-30 (10-Q filed 2026-10-29) had revenue $127.6B, +25% on a year, gross margin 60%. Backlog $567.7B at 2026-09-30 (+260% on a year). Nothing filed since changed the verdict (Growth steady; 0 health warnings, 1 good sign), and most AI-chain names on the watchlist fell together, so this reads as noise (price, not business). Proved real by: a guidance cut, falling backlog or orders, or customer-concentration or inventory warnings in the next filing; disproved by the next quarter's revenue and backlog holding up.",
+  "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "KLAC: share price -33% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
+  "colour": "green",
+  "note": "R: share price -33% from its 90-day high while rated Strong (tracker prices: high 206.89 on 2026-10-02, last 140.18 on 2026-12-07). F: last filed quarter to 2026-09-30 (10-Q filed 2026-10-29) had revenue $4.1B, +29% on a year. Nothing filed since changed the verdict (Growth speeding up; 0 health warnings, 0 good signs), and most AI-chain names on the watchlist fell together, so this reads as noise (price, not business). Proved real by: a guidance cut, falling backlog or orders, or customer-concentration or inventory warnings in the next filing; disproved by the next quarter's revenue and backlog holding up.",
+  "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "NVDA: share price -45% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/",
+  "colour": "green",
+  "note": "R: share price -45% from its 90-day high while rated Strong (tracker prices: high 239.24 on 2026-10-06, last 130.87 on 2026-12-07). F: last filed quarter to 2026-07-26 (10-Q filed 2026-08-26) had revenue $96.2B, +106% on a year, gross margin 75%. Backlog $3.2B at 2026-07-26 (+68% on a year). Nothing filed since changed the verdict (Growth speeding up; 0 health warnings, 1 good sign), and most AI-chain names on the watchlist fell together, so this reads as noise (price, not business). Proved real by: a guidance cut, falling backlog or orders, or customer-concentration or inventory warnings in the next filing; disproved by the next quarter's revenue and backlog holding up.",
+  "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "RMBS: share price -31% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/",
+  "colour": "green",
+  "note": "R: share price -31% from its 90-day high while rated Strong (tracker prices: high 114.09 on 2026-10-06, last 78.47 on 2026-12-07). F: last filed quarter to 2026-09-30 (10-Q filed 2026-10-26) had revenue $218.3m, +22% on a year, gross margin 78%. Backlog $42.9m at 2026-09-30 (+79% on a year). Nothing filed since changed the verdict (Growth speeding up; 1 health warning, 0 good signs), and most AI-chain names on the watchlist fell together, so this reads as noise (price, not business). Proved real by: a guidance cut, falling backlog or orders, or customer-concentration or inventory warnings in the next filing; disproved by the next quarter's revenue and backlog holding up.",
+  "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "SNDK: share price -61% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
+  "colour": "green",
+  "note": "R: share price -61% from its 90-day high while rated Strong (tracker prices: high 1,787.69 on 2026-10-01, last 90.83 on 2026-12-07). F: last filed quarter to 2026-10-02 (10-Q filed 2026-10-30) had revenue $11.0B, +378% on a year, gross margin 85%. Backlog $88.9B at 2026-10-02. Nothing filed since changed the verdict (Growth speeding up; 1 health warning, 1 good sign), and most AI-chain names on the watchlist fell together, so this reads as noise (price, not business). Proved real by: a guidance cut, falling backlog or orders, or customer-concentration or inventory warnings in the next filing; disproved by the next quarter's revenue and backlog holding up. Data warning: the stored SNDK price drops from 776.22 on 2026-11-18 to 94.39 on 2026-11-19 in one day, and the alert says -61% while the stored series implies far more. That looks like a price-data break (a split or a changed series), not a business event; check before pricing.",
+  "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "SNPS: share price -22% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/",
+  "colour": "green",
+  "note": "R: share price -22% from its 90-day high while rated Strong (tracker prices: high 509.99 on 2026-10-09, last 399.90 on 2026-12-07). F: last filed quarter to 2026-07-31 (10-Q filed 2026-08-26) had revenue $2.5B, +42% on a year, gross margin 73%. Backlog $10.9B at 2026-07-31 (+8% on a year). Nothing filed since changed the verdict (Growth slowing; 1 health warning, 2 good signs), and most AI-chain names on the watchlist fell together, so this reads as noise (price, not business). Proved real by: a guidance cut, falling backlog or orders, or customer-concentration or inventory warnings in the next filing; disproved by the next quarter's revenue and backlog holding up.",
+  "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "STRL: share price -54% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
+  "colour": "green",
+  "note": "R: share price -54% from its 90-day high while rated Strong (tracker prices: high 563.69 on 2026-10-06, last 282.42 on 2026-12-07). F: last filed quarter to 2026-09-30 (10-Q filed 2026-10-29) had revenue $1.6B, +127% on a year, gross margin 24%. Backlog $4.0B at 2026-09-30 (+57% on a year). Nothing filed since changed the verdict (Growth speeding up; 0 health warnings, 1 good sign), and most AI-chain names on the watchlist fell together, so this reads as noise (price, not business). Proved real by: a guidance cut, falling backlog or orders, or customer-concentration or inventory warnings in the next filing; disproved by the next quarter's revenue and backlog holding up.",
+  "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "BX: 2 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4s): Ruth Porat bought 126.507 shares at about $119.92 ($15.2k) on 2026-11-12. The other 'buyer', Blackstone Holdings IV L.P., reported $3.0m at $26.16 a share on 2026-11-23, far below BX's own price that month, so it is very likely a Blackstone entity buying a different security filed under the BX code. Treat the cluster as a false alarm: real insider buying at BX is about $15k. Would turn real only with more open-market buys of BX itself by officers or directors.",
+  "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "COHR: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4s): CEO James Anderson bought 5,000 shares at $199.48 ($1.0m) on 2026-11-12; director Stephen Pagliuca bought 16,286 shares over 24-30 Nov (about $3.1m); Enrico Digirolomo bought 1,000 at $222.89. A CEO and a director buying with their own money is a real signal of confidence, not proof. Proved by the next quarter's datacom-optics revenue and margin; the chief accounting officer's resignation the same fortnight (see amber note) is noise on its own.",
+  "real": true
+ },
+ {
+  "date": "2026-12-08",
+  "title": "ETN: 4 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4s): four insiders bought about $0.8m between 17 and 30 Nov; the largest is Andrea Trabacchin, 1,650 shares at $305.61 ($0.50m); the rest are $49k-$102k each. Small sums for a company of this size, so a weak signal. Proved by data-centre power orders and backlog in the next 10-Q; disproved if backlog growth stalls.",
+  "real": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "MP: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4s): three insiders bought about $2.9m on 12-17 Nov at $34.86-$36.84, led by Randall Weisenburger (55,000 shares, $1.98m) and Michael Rosenthal ($0.62m). Sizeable and clustered, a real signal of insider confidence. Proved by the backlog of $179.5m at 30 Sep (F, 10-Q) growing and magnet output rising; disproved by magnet-plant delays or weaker rare-earth prices.",
+  "real": true
+ },
+ {
+  "date": "2026-12-08",
+  "title": "TSM: 32 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4s): 32 'insiders', but 30 of them bought tiny lots (30-155 shares each) at the same $70.50 on 10 Nov, which looks like a scheduled employee or director plan, not open-market buying. The real open-market buys are directors Ursula Burns (1,375 at $363.67, $0.50m, 18 Nov) and Michael Splinter (840 at $357.00, $0.30m, 9 Nov). A modest signal. TSM is not scored on the cards, so no card change.",
+  "real": false
  }
 ]
