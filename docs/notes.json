@@ -286,5 +286,37 @@
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
   "real": false
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Dell Technologies Inc.: Inventory building up: 30 days of stock a year ago, 62 now",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1571996&type=10-Q",
+  "colour": "amber",
+  "note": "F (filed numbers in data.json, 10-Q accn 0001571996-26-000054, quarter to 30 Oct 2026): inventory $29,444m, about 62 days of stock vs 30 a year ago; contracted backlog $174.0B, +241%; customer prepayments $16.6B (kept out of earnings). C: AI server backlog $95B, orders $60.9B in the quarter. Same pattern as the July quarter (52 days then): Dell is buying GPUs and memory ahead of a large order book. Source not read today: www.sec.gov is blocked by this session's network settings. The 10-Q's own reason for the inventory build and what drove the backlog jump is not yet confirmed. Real; no card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
+  "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
+  "colour": "amber",
+  "note": "F (Federal Register abstract): Commerce sets out how polysilicon makers can apply for company-specific agreements to onshore US manufacturing; 'Companies with approved onshoring agreements are eligible for zero percent duty rate for imports of their Polysilicon Products.' This is the relief route for the Section 232 polysilicon measures that started 4 December (see 3 October note). Full notice not read today: www.federalregister.gov is blocked by this session's network settings, so deadlines and which tariff codes cover chip wafers are unconfirmed. Real but small for the watchlist (US fabs importing wafers: INTC, TSM Arizona, MU); no card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Meta Platforms, Inc.: 8-K 5.02 (8-K)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+  "colour": "amber",
+  "note": "F: Meta filed an 8-K under Item 5.02 (director or senior officer change), dated 3 December 2026. Source not read today: www.sec.gov is blocked by this session's network settings. Who changed and why is not yet confirmed. A 5.02 is usually noise for the business unless it is the CEO, CFO or the head of AI infrastructure; recheck tomorrow. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-09",
+  "title": "ADVANCED MICRO DEVICES INC: 8-K 5.02 (8-K)",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+  "colour": "amber",
+  "note": "F: AMD filed an 8-K under Item 5.02 (director or senior officer change), dated 2 December 2026. Source not read today: www.sec.gov is blocked by this session's network settings. Who changed and why is not yet confirmed. Treat as noise until read, unless it touches the CEO, CFO or the data-center GPU lead; recheck tomorrow. No card change.",
+  "real": false
  }
 ]
