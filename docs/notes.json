@@ -286,5 +286,133 @@
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
   "real": false
+ },
+ {
+  "date": "2026-12-11",
+  "title": "AMAT: share price -46% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 46% below its 90-day high. F: The latest 10-Q in the tracker still shows revenue $9.1B, +25% on a year ago, gross margin 50% (was 49%) and $3.3B of customer prepayments (kept out of earnings). Noise so far: nothing filed has changed the business. Would prove the drop right: a results release with lower guidance or falling prepayments; would disprove it: the next 10-Q keeping growth and margins. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-11",
+  "title": "AVGO: share price -25% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 25% below its 90-day high. F: Company guided Q4 FY26 revenue of about $34.8B with AI semiconductor revenue $21.7B; backlog $179.2B, +552% on a year ago. Noise so far. The test is near: Q4 FY26 results (promise due 2026-12-15). AI revenue at or above $21.7B disproves the drop; a miss or a backlog cut proves it. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-11",
+  "title": "CRDO: share price -69% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 69% below its 90-day high, the biggest fall in the list. F: Revenue $540M, +102% on a year ago, but growth is slowing sharply and gross margin fell from 68% to 64%. Partly real: slowing growth and lower margin show in the filed numbers, though the verdict stays Strong. Would prove the drop: another quarter of falling margin or sequential revenue; would disprove: margin back near 68% with growth holding. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": true
+ },
+ {
+  "date": "2026-12-11",
+  "title": "EME: share price -27% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 27% below its 90-day high. F: Backlog $18.6B, +47% on a year ago; revenue $5.5B, +29%; $3.0B of customer prepayments (kept out of earnings). Noise so far. Would prove the drop: backlog falling or data-centre orders cancelled in the next 10-Q; would disprove: backlog still growing. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-11",
+  "title": "GOOGL: share price -25% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 25% below its 90-day high. F: Revenue $127.6B, +25%; backlog $567.7B, +260% on a year ago; reported net income $26.5B vs true earnings in the tracker of about $33.6B. Noise so far. The backlog jump needs a check of what was added (often one very large contract). Would prove the drop: backlog shrinking or capex not converting to cloud revenue; would disprove: cloud revenue keeping pace with backlog. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-11",
+  "title": "KLAC: share price -35% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 35% below its 90-day high. F: Revenue $4.1B, +29%; operating margin 44% (was 41%); $1.5B prepaid by customers. No guidance on file yet. Noise so far. Would prove the drop: lower guidance at the next release or falling prepayments; would disprove: margins and prepayments holding. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-11",
+  "title": "MSFT: share price -21% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 21% below its 90-day high. F: Revenue $92.3B, +19%; backlog $683.0B, +72%; customer prepayments $66.9B (kept out of earnings). Noise so far. Would prove the drop: backlog growth stalling or margin falling as AI capex is depreciated; would disprove: next 10-Q backlog still rising with operating margin near 50%. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-11",
+  "title": "NVDA: share price -48% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 48% below its 90-day high. F: Revenue $115.8B, +103%; gross margin 75%. But F: the company itself guided Q3 FY27 revenue of about $108.0B, -7% on the last quarter, with no China data-centre compute assumed. Partly real: a guided sequential decline is a business signal, not only price. Would prove the drop: the actual quarter at or below $108.0B and margin falling; would disprove: a beat and a return to sequential growth. Rubin CPX promise is due 2026-12-31. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": true
+ },
+ {
+  "date": "2026-12-11",
+  "title": "RMBS: share price -32% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 32% below its 90-day high. F: Revenue $218M, +22%; inventory up from 111 to 168 days of stock. Inventory build is a real item to watch: it can mean chips made ahead of demand. Would prove the drop: inventory still rising and revenue slowing next quarter; would disprove: inventory days falling back. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": true
+ },
+ {
+  "date": "2026-12-11",
+  "title": "SNDK: share price -64% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 64% below its 90-day high. F: Revenue $11.0B, +378%, gross margin 85% (was 30%), driven by flash prices; backlog $88.9B; inventory up from 107 to 166 days. Cyclical: profits rest on NAND prices, so the drop may be the market pricing a peak. Would prove it: lower flash prices or inventory rising further in the next 10-Q; would disprove it: prices and margins holding. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-11",
+  "title": "STRL: share price -55% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 55% below its 90-day high. F: Revenue $1.6B, +127%; backlog $4.0B, +57%; $917M of customer prepayments (kept out of earnings). Noise so far. Would prove the drop: backlog falling or data-centre site work being cancelled; would disprove: backlog still growing in the next 10-Q. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-11",
+  "title": "BX: 2 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: Two insiders bought about $3.0M of shares on the open market in the last 30 days (Form 4). F: Revenue $3.1B, -1% on a year ago; verdict Weak. BX is a data-centre financier, not a technology company. Insider buying is a signal, not a business change. Proves the insiders right: fund-raising and fee revenue turning up; disproves: revenue still shrinking. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-11",
+  "title": "COHR: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: Three insiders bought about $4.3M on the open market in the last 30 days (Form 4). F: Revenue $2.4B, +50%; gross margin 39% (was 37%); but inventory rose from 148 to 211 days. Signal, not a business change. Proves the buying right: 1.6T optics sales lifting margins further; disproves: inventory still building next quarter. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-11",
+  "title": "ETN: 4 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: Four insiders bought about $0.8M on the open market in the last 30 days (Form 4). F: Revenue $8.9B, +28%, but gross margin fell from 38% to 35% and operating margin from 18% to 15%. The margin fall is the real issue to watch. Proves the buying right: margins recovering next quarter; disproves: margins falling again. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": true
+ },
+ {
+  "date": "2026-12-11",
+  "title": "MP: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: Three insiders bought about $2.9M on the open market in the last 30 days (Form 4). F: Revenue $148M, +176%; still loss-making (operating margin -15%, was -125%); backlog $180M. Signal, not a business change. Proves it: a path to operating profit; disproves: losses widening again. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-11",
+  "title": "TSM: 31 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: The tracker counts 31 insiders buying about $0.7M in the last 30 days (Form 4). TSM files as a foreign company, so the tracker has no quarterly numbers to compare. Treat as a weak signal until checked: many small purchases can be a staff share plan rather than open-market buying. Cannot confirm today because sec.gov was blocked. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures below are from docs/data.json only.",
+  "real": false
  }
 ]
