@@ -286,5 +286,157 @@
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
   "real": false
+ },
+ {
+  "date": "2026-12-12",
+  "title": "CIENA CORP  (CIEN)  (CIK 0000936395): 'co-packaged optics' in 10-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm",
+  "colour": "amber",
+  "note": "F: Ciena's FY2026 10-K (year to 31 Oct 2026) uses the phrase 'co-packaged optics' (optics built into the switch chip package, which could replace some plug-in transceivers). The passage could not be read today: sec.gov was blocked, so it is not yet known whether this is a new product, a risk factor or a market description. F (docs/data.json): last-quarter revenue $1.8B, +33%; backlog $4.1B, +95%; gross margin 40% (was 43%). No card change until the passage is read; it matters for the Networking and optics layer either way (opportunity or threat to pluggables). Auditor's report (opinion, critical audit matters, internal controls, auditor change) is still outstanding for this 10-K and must be read on the next run with sec.gov access. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": true
+ },
+ {
+  "date": "2026-12-12",
+  "title": "CIENA CORP  (CIEN)  (CIK 0000936395): 'prepayment' in 10-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm",
+  "colour": "amber",
+  "note": "F (docs/data.json): the 10-K shows $195M of customer advances, kept out of earnings on the card. The 'prepayment' passage itself was not read (sec.gov blocked), so it is not known whether it is customer prepayments, prepayments Ciena made to lock supply, or debt prepayment language. A supplier prepayment would be a real supply-lock signal; standard debt language would be noise. No card change until read. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": true
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Constellation Energy Corp: 8-K 5.02,9.01 (8-K/A)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/ceg-20261207.htm",
+  "colour": "amber",
+  "note": "F: An amended 8-K under item 5.02 (a director or senior officer change). The filing could not be opened today (sec.gov blocked), so who changed and what the amendment adds is unconfirmed. R (search result, unverified): an original 8-K of 9 Dec 2026 is reported to name Daniel Eggers as President and COO from 1 Jan 2027, with Joseph Dominguez staying CEO and Chair; an 8-K/A of this kind usually adds pay or committee details. Noise for the business unless the filing says otherwise: a leadership reshuffle does not change the nuclear fleet or contracts. No card change. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-12",
+  "title": "AMAT: share price -43% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 43% below its 90-day high. F: the latest filing (quarter to 25 Oct 2026) shows revenue $10.4B, +53%, gross margin 50% (was 48%), operating margin 35% (was 25%) and $3.6B of customer prepayments (kept out of earnings). Noise so far: the filed business got stronger. Would prove the drop right: lower guidance or falling prepayments at the next release; would disprove it: the next 10-Q keeping growth and margins. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-12",
+  "title": "CIEN: filed backlog up +95% on a year ago",
+  "url": "",
+  "colour": "green",
+  "note": "F: Backlog $4.1B at 31 Oct 2026, +95% on a year ago; revenue $1.8B, +33%; operating margin 13% (was 1%); inventory down from 97 to 71 days. Real: a near-doubling order book changes the business. But gross margin fell from 43% to 40%; R (press, unverified) links this to inventory charges, which needs the 10-K to confirm. Would prove it: backlog turning into revenue with margin back above 42%; would disprove it: order cancellations or backlog falling. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": true
+ },
+ {
+  "date": "2026-12-12",
+  "title": "CRDO: share price -69% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 69% below its 90-day high, the biggest fall in the list. F: revenue $540M, +102%, but growth is slowing sharply and gross margin fell from 68% to 64%; F: it still owes $102.4M more refundable deposits under a capacity reservation by 2027-05-01. Partly real: slowing growth and lower margin are in the filed numbers. Would prove the drop: another quarter of falling margin or flat revenue; would disprove: margin back near 68% with growth holding. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": true
+ },
+ {
+  "date": "2026-12-12",
+  "title": "EME: share price -26% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 26% below its 90-day high. F: backlog $18.6B, +47%; revenue $5.5B, +29%; $3.0B of customer prepayments (kept out of earnings). Noise so far. Would prove the drop: backlog falling or data-centre jobs cancelled in the next 10-Q; would disprove: backlog still growing. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-12",
+  "title": "GOOGL: share price -25% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 25% below its 90-day high. F: revenue $127.6B, +25%; backlog $567.7B, +260%; true earnings $33.6B vs reported $26.5B. Noise so far, but the backlog jump needs a check of what was added (often one very large contract). Would prove the drop: backlog shrinking or capex not turning into cloud revenue; would disprove: cloud revenue keeping pace with backlog. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-12",
+  "title": "KLAC: share price -32% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 32% below its 90-day high. F: revenue $4.1B, +29%; operating margin 44% (was 41%); $1.5B prepaid by customers. No guidance on file. Noise so far. Would prove the drop: lower guidance or falling prepayments; would disprove: margins and prepayments holding. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-12",
+  "title": "MSFT: share price -21% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 21% below its 90-day high. F: revenue $92.3B, +19%; backlog $683.0B, +72%; customer prepayments $66.9B (kept out of earnings); operating margin 50%. Noise so far. Would prove the drop: backlog growth stalling or margin falling as AI capex is depreciated; would disprove: backlog still rising with margin near 50%. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-12",
+  "title": "NVDA: share price -47% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 47% below its 90-day high. F: revenue $115.8B, +103%; gross margin 75%. F: the company guided Q3 FY27 revenue of about $108.0B, -7% on the last quarter, with no China data-centre compute assumed. Partly real: a guided decline is a business signal. Would prove the drop: the quarter at or below $108.0B with margin falling; would disprove: a beat and renewed growth. Rubin CPX promise due 2026-12-31. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": true
+ },
+ {
+  "date": "2026-12-12",
+  "title": "RMBS: share price -28% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 28% below its 90-day high. F: revenue $218M, +22%; but inventory rose from 111 to 168 days of stock. The inventory build is real to watch: chips may be made ahead of demand. Would prove the drop: inventory still rising and revenue slowing; would disprove: inventory days falling back. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": true
+ },
+ {
+  "date": "2026-12-12",
+  "title": "SNDK: share price -64% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 64% below its 90-day high. F: revenue $11.0B, +378%, gross margin 85% (was 30%) on flash prices; backlog $88.9B; inventory up from 107 to 166 days. Cyclical: profits rest on NAND prices, so the drop may price a peak. Would prove it: lower flash prices or inventory rising again; would disprove: prices and margins holding. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-12",
+  "title": "STRL: share price -53% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: Price is 53% below its 90-day high. F: revenue $1.6B, +127%; backlog $4.0B, +57%; $917M of customer prepayments (kept out of earnings). Noise so far. Would prove the drop: backlog falling or data-centre site work cancelled; would disprove: backlog still growing in the next 10-Q. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-12",
+  "title": "BX: 2 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: Two insiders bought about $3.0M on the open market in 30 days (Form 4). F: revenue $3.1B, -1%; verdict Weak. BX finances data centres; it is not a technology company. A signal, not a business change. Proves it: fee revenue turning up; disproves: revenue still shrinking. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-12",
+  "title": "COHR: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: Three insiders bought about $4.3M on the open market in 30 days (Form 4). F: revenue $2.4B, +50%; gross margin 39% (was 37%); but inventory rose from 148 to 211 days and operating cash flow was under 70% of profit. Signal, not a business change. Proves it: 1.6T optics sales lifting margins; disproves: inventory still building. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-12",
+  "title": "ETN: 4 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: Four insiders bought about $0.8M on the open market in 30 days (Form 4). F: revenue $8.9B, +28%, but gross margin fell from 38% to 35% and operating margin from 18% to 15%. The margin fall is the real issue. Proves the buying right: margins recovering; disproves: margins falling again. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": true
+ },
+ {
+  "date": "2026-12-12",
+  "title": "MP: 3 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: Three insiders bought about $2.9M on the open market in 30 days (Form 4). F: revenue $148M, +176%; still loss-making (operating margin -15%, was -125%); backlog $180M. Signal, not a business change. Proves it: a path to operating profit; disproves: losses widening. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": false
+ },
+ {
+  "date": "2026-12-12",
+  "title": "TSM: 31 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: The tracker counts 31 insiders buying about $0.7M in 30 days (Form 4). TSM files as a foreign company, so there are no quarterly numbers to compare. Weak signal until checked: many small buys can be a staff share plan rather than open-market buying. Cannot confirm today. Candidate to price, not a buy or sell call. Source pages (sec.gov, company sites) were blocked by this session's network settings, so no filing was re-read today; figures are from docs/data.json only.",
+  "real": false
  }
 ]
