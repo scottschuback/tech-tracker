@@ -286,5 +286,117 @@
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
   "real": false
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Import, End-User, Delivery Verification Certificates and Firearms Entry Clearance Requirements",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25325/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+  "colour": "amber",
+  "note": "F: Commerce's Bureau of Industry and Security is asking for 60 days of public comment on renewing a paperwork form. The form covers import, end-user and delivery verification certificates and firearms entry clearance. The filed abstract describes routine Paperwork Reduction Act renewal only. No new export rule, no Entity List additions and no chip controls. Noise; no tracker card changes. (The full page could not be opened today because federalregister.gov is blocked from this session. This note uses the abstract stored in data.json.)",
+  "real": false
+ },
+ {
+  "date": "2026-12-13",
+  "title": "AMAT: share price -43% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -43% from its 90-day high while rated Strong. Filed numbers have not changed the verdict (Strong, 'Gaining ground'). So far this is noise: the price moved, not the business. It would become real if the next 10-Q or results release shows guidance cut, a lower backlog, or customers delaying orders. A filed quarter at or above guide would show the price fall is not about the business.",
+  "real": false
+ },
+ {
+  "date": "2026-12-13",
+  "title": "CRDO: share price -69% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -69% from its 90-day high while rated Strong. Filed numbers have not changed the verdict (Strong, 'Gaining ground'). Card shows growth slowing sharply and gross margin down from 68% to 64% (F). A 'capacity reservation' phrase showed up in a 2 Dec filing that has not been read yet. So far this is noise: the price moved, not the business. It would become real if the next 10-Q or results release shows guidance cut, a lower backlog, or customers delaying orders. A filed quarter at or above guide would show the price fall is not about the business.",
+  "real": false
+ },
+ {
+  "date": "2026-12-13",
+  "title": "EME: share price -26% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -26% from its 90-day high while rated Strong. Filed numbers have not changed the verdict (Strong, 'Gaining ground'). So far this is noise: the price moved, not the business. It would become real if the next 10-Q or results release shows guidance cut, a lower backlog, or customers delaying orders. A filed quarter at or above guide would show the price fall is not about the business.",
+  "real": false
+ },
+ {
+  "date": "2026-12-13",
+  "title": "GOOGL: share price -25% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -25% from its 90-day high while rated Strong. Filed numbers have not changed the verdict (Strong, 'Leads its layer'). So far this is noise: the price moved, not the business. It would become real if the next 10-Q or results release shows guidance cut, a lower backlog, or customers delaying orders. A filed quarter at or above guide would show the price fall is not about the business.",
+  "real": false
+ },
+ {
+  "date": "2026-12-13",
+  "title": "KLAC: share price -32% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -32% from its 90-day high while rated Strong. Filed numbers have not changed the verdict (Strong, 'Holding position'). So far this is noise: the price moved, not the business. It would become real if the next 10-Q or results release shows guidance cut, a lower backlog, or customers delaying orders. A filed quarter at or above guide would show the price fall is not about the business.",
+  "real": false
+ },
+ {
+  "date": "2026-12-13",
+  "title": "MSFT: share price -21% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -21% from its 90-day high while rated Strong. Filed numbers have not changed the verdict (Strong, 'Leads its layer'). So far this is noise: the price moved, not the business. It would become real if the next 10-Q or results release shows guidance cut, a lower backlog, or customers delaying orders. A filed quarter at or above guide would show the price fall is not about the business.",
+  "real": false
+ },
+ {
+  "date": "2026-12-13",
+  "title": "NVDA: share price -47% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -47% from its 90-day high while rated Strong. Filed numbers have not changed the verdict (Strong, 'Leads its layer'). F: NVIDIA filed an NT 10-Q late notice on 4 Dec. It then filed the 10-Q on 9 Dec, showing quarterly revenue of $115,844M against its $108.0B +/-2% guide. The late notice was settled within days. Its cause should be read in the NT 10-Q before the filing is treated as clean. So far this is noise: the price moved, not the business. It would become real if the next 10-Q or results release shows guidance cut, a lower backlog, or customers delaying orders. A filed quarter at or above guide would show the price fall is not about the business.",
+  "real": false
+ },
+ {
+  "date": "2026-12-13",
+  "title": "RMBS: share price -28% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -28% from its 90-day high while rated Strong. Filed numbers have not changed the verdict (Strong, 'Holding position'). So far this is noise: the price moved, not the business. It would become real if the next 10-Q or results release shows guidance cut, a lower backlog, or customers delaying orders. A filed quarter at or above guide would show the price fall is not about the business.",
+  "real": false
+ },
+ {
+  "date": "2026-12-13",
+  "title": "SNDK: share price -64% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -64% from its 90-day high while rated Strong. Filed numbers have not changed the verdict (Strong, 'Holding position'). F: The last filed quarter (to 2 Oct) was $11,031M, above the company's $10.30-10.80B guide. So far this is noise: the price moved, not the business. It would become real if the next 10-Q or results release shows guidance cut, a lower backlog, or customers delaying orders. A filed quarter at or above guide would show the price fall is not about the business.",
+  "real": false
+ },
+ {
+  "date": "2026-12-13",
+  "title": "STRL: share price -53% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "R: share price -53% from its 90-day high while rated Strong. Filed numbers have not changed the verdict (Strong, 'Gaining ground'). So far this is noise: the price moved, not the business. It would become real if the next 10-Q or results release shows guidance cut, a lower backlog, or customers delaying orders. A filed quarter at or above guide would show the price fall is not about the business.",
+  "real": false
+ },
+ {
+  "date": "2026-12-13",
+  "title": "ETN: 4 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: 4 insiders bought shares in the last 30 days; the run says 'About 0.8M bought on the open market (Form 4).'. Small open-market buys tell us what insiders believe, not what the business is doing. They would matter if larger buys followed or a filing confirmed better orders. Noise for the technology card.",
+  "real": false
+ },
+ {
+  "date": "2026-12-13",
+  "title": "TSM: 31 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F: 31 insiders bought shares in the last 30 days; the run says 'About 0.7M bought on the open market (Form 4).'. Treat this with suspicion. TSMC is a foreign filer that reports on 6-K and 20-F. A cluster of 31 Form 4 buyers is unusual and may be a mix-up in the data. The Form 4s need checking by hand before this counts. Not a business change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Analyst run blocked: SEC and Federal Register not reachable",
+  "url": "",
+  "colour": "amber",
+  "note": "This session's network blocks sec.gov and federalregister.gov, so no filing could be opened today. Still waiting on: written reasons for BX revenue (-39% in a quarter), CBRS net profit, IONQ revenue (+117%) and net profit, RGTI revenue (-73%) and net profit, and SMCI revenue (+79%). Also waiting: overdue checks on AMD Helios, TSM and ASML Q3 guidance. None of these was guessed.",
+  "real": false
  }
 ]
