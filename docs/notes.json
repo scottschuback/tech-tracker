@@ -286,5 +286,101 @@
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
   "real": false
+ },
+ {
+  "date": "2026-12-14",
+  "title": "AMAT: share price -43% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price move from data.json. F (data.json): last quarter revenue $10.4B, +53% on a year ago; gross margin 50% (was 48%); customers have prepaid $3.6B (kept out of earnings). No new filing changed the card. Noise so far. Proves it wrong: next 10-Q shows revenue growth slowing or prepayments shrinking. Proves it right: growth and margin hold at the next 10-Q. Could not open the filings themselves today: sec.gov is blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-14",
+  "title": "CRDO: share price -69% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price move from data.json. F (data.json): revenue $540M, +102% on a year ago, but growth is slowing sharply and gross margin fell 68% to 64%; 10-Q (period to 31 Oct) mentions a manufacturing capacity reservation with $102.4M more refundable deposits due by 2027-05-01. The slowdown is real and already on the card (growing = red); the size of the price fall is noise on top. Watch: next quarter's growth rate and whether the deposit is paid on time. Could not open the filings themselves today: sec.gov is blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-14",
+  "title": "EME: share price -26% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price move from data.json. F (data.json): contracted backlog $18.6B, +47% on a year ago; revenue $5.5B, +29%; customers prepaid $3.0B. Nothing filed changed. Noise. Disproves: backlog falls in the next 10-Q or data-centre orders cancelled. Could not open the filings themselves today: sec.gov is blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-14",
+  "title": "GOOGL: share price -25% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price move from data.json. F (data.json): contracted backlog $567.7B, +260% on a year ago; revenue $127.6B, +25%; true earnings $33.6B vs reported $26.5B after stripping investment gains. One 8-K item 8.01 on 2026-11-24 (green). Noise so far; the backlog jump still needs checking for one very large contract. Disproves: backlog shrinks or a large contract is cancelled. Could not open the filings themselves today: sec.gov is blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-14",
+  "title": "KLAC: share price -32% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price move from data.json. F (data.json): revenue $4.1B, +29%; operating margin 44% (was 41%); customers prepaid $1.5B. No guidance on file. Noise. Disproves: a guidance cut or China/export-rule filing hitting tool sales. Could not open the filings themselves today: sec.gov is blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-14",
+  "title": "MSFT: share price -21% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price move from data.json. F (data.json): contracted backlog $683.0B, +72% on a year ago; revenue $92.3B, +19%; customers prepaid $66.9B. Only new filing is an 8-K 5.07 (shareholder vote) on 2026-12-09. Noise. Disproves: backlog growth stalls or capex plans cut in a filing. Could not open the filings themselves today: sec.gov is blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-14",
+  "title": "NVDA: share price -47% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price move from data.json. Not just noise. F (data.json): an NT 10-Q (late filing notice) on 2026-12-04, flagged red, and two 8-K 5.02 officer/director changes (2026-11-23, 2026-12-09); the 10-Q itself was then filed 2026-12-09. R (press, unverified): the notice cites a board probe begun 2026-11-08 into the CEO's ties to a former Megaspeed executive and possible export-control breaches, plus a material weakness in internal controls. Business figures are still strong (revenue $115.8B, +103%; company guided about $108.0B next quarter, -7%) [F], so the card stays Strong on numbers, but governance and export risk are real. Proves/disproves: read the filed 10-Q's controls section and the probe outcome; any 8-K 4.02 (restatement) or export penalty would change the card. Could not open the filings themselves today: sec.gov is blocked by this session's network settings.",
+  "real": true
+ },
+ {
+  "date": "2026-12-14",
+  "title": "RMBS: share price -28% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price move from data.json. F (data.json): revenue $218M, +22%; gross margin 78% (was 80%); inventory days rose from 111 to 168. Price fall looks like noise, but the stock build-up is a small real warning already on the card (demand = amber). Disproves: inventory keeps rising while growth slows. Could not open the filings themselves today: sec.gov is blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-14",
+  "title": "SNDK: share price -64% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price move from data.json. Data warning: SNDK did an 8-for-1 stock split. F: an 8-K item 5.03 (charter change) was filed 2026-11-19; R: press says it took effect 19 Nov and split-adjusted trading began 20 Nov. The tracker's stored price table (data/tracker.db) is NOT adjusted (776 on 18 Nov, 94 on 19 Nov), though the mover figure uses Yahoo's adjusted series, so -64% is the adjusted fall. F (data.json): revenue $11.0B, +378%; gross margin 85% (was 30%) on flash prices; inventory 107 to 166 days. The fall is mainly a bet on memory prices peaking: noise for the business until a filing shows prices or margins turning. Disproves: margin or price fall in the next 10-Q. Could not open the filings themselves today: sec.gov is blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-14",
+  "title": "STRL: share price -53% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price move from data.json. F (data.json): contracted backlog $4.0B, +57%; revenue $1.6B, +127%; customers prepaid $917M. No new filing. Noise. Disproves: backlog falls or a big data-centre customer pauses work. Could not open the filings themselves today: sec.gov is blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-14",
+  "title": "ETN: 4 insiders bought shares in the last 30 days (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "F (tracker Form 4 data): open-market buys by Johnson, Foster (twice), Ruiz Sternadt and Trabacchin, 17-30 Nov, about $0.8M in total; the largest is Trabacchin at about $0.50M. Small amounts, but several directors buying after a price fall is a mild real sign of confidence. F (data.json): revenue $8.9B, +28%, but gross margin down 38% to 35%. Disproves: margin keeps falling in the next 10-Q. Could not open the filings themselves today: sec.gov is blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-14",
+  "title": "TSM: '31 insiders bought' looks like a false signal (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "F (tracker Form 4 data): 29 of the filings are dated 2026-12-09, all at the same price (70.14) and tiny sizes (30-156 shares, about $2k-$11k each). That pattern fits a company employee share plan, not insiders choosing to buy on the market. Only one real-sized buy: director Ursula Burns, about $0.50M on 2026-11-18. Treat as noise; proposal for Scott: the insider-buying mover should ignore same-day, same-price batches. Could not confirm the transaction codes. Could not open the filings themselves today: sec.gov is blocked by this session's network settings.",
+  "real": false
  }
 ]
