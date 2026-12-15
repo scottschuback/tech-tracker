@@ -281,10 +281,178 @@
  },
  {
   "date": "2026-10-03",
-  "title": "AMD: due 2026-09-30 — Helios racks ship to customers",
+  "title": "AMD: due 2026-09-30 \u2014 Helios racks ship to customers",
   "url": "https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era",
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+  "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+  "colour": "red",
+  "note": "F (Federal Register abstract in data.json): Commerce (BIS) interim final rule puts a worldwide export licence on four items: large-scale helium refrigeration systems, cryogenic chip-design (Cryo-ECAD) software, ultra-stable resonator cavities, and backside power delivery (BSPD) software and technology. It adds four new export classification numbers (ECCNs). R (press, unverified): effective on publication 15 Dec, licences reviewed case by case, comments to 13 Feb 2027, BSPD covers design software and production know-how (not finished chips), and the four become 'critical technologies' for CFIUS foreign-investment reviews. Why it matters: backside power is a leading-edge foundry step and helium refrigeration is the cold plant for superconducting quantum computers, so it touches chip design tools (SNPS, CDNS), foundry know-how sharing (TSM, INTC) and quantum names (RGTI, QBTS, IONQ). Real, but a licence requirement, not a ban; no tracker card changes until a company files an impact. Read the rule text when the site is reachable. Could not open the source today: sec.gov and federalregister.gov are blocked by this session's network settings.",
+  "real": true
+ },
+ {
+  "date": "2026-12-15",
+  "title": "CoreWeave, Inc.  (CRWV)  (CIK 0001769628): 'take-or-pay' in 8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex101ca.htm",
+  "colour": "amber",
+  "note": "F: CoreWeave filed an 8-K on 14 Dec with an exhibit 10.1 that contains 'take-or-pay' and 'prepayment'. Not read: the counterparty, size and term are unknown. R (search): no press coverage of this filing found yet; earlier CRWV take-or-pay deals were customer order forms (Meta, OpenAI) and an NVIDIA capacity backstop. Why it matters: a new take-or-pay contract would add to the $132.3B contracted backlog on the card [F, data.json]; a prepayment would be kept out of earnings. Possibly real; card unchanged until the exhibit is read. Could not open the source today: sec.gov and federalregister.gov are blocked by this session's network settings.",
+  "real": true
+ },
+ {
+  "date": "2026-12-15",
+  "title": "CoreWeave, Inc.  (CRWV)  (CIK 0001769628): 'prepayment' in 8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex101ca.htm",
+  "colour": "amber",
+  "note": "F: Same CoreWeave 8-K exhibit 10.1 (14 Dec) as the take-or-pay hit. Not read, so it is unknown whether CoreWeave receives a customer prepayment or pays one to a supplier or lender. Either way it stays out of earnings. See the take-or-pay note; one item, not two. Could not open the source today: sec.gov and federalregister.gov are blocked by this session's network settings.",
+  "real": true
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Hewlett Packard Enterprise Co  (HPE, HPE-PC)  (CIK 0001645590): 'prepayment' in 10-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/ex-19xinsidertradingpolicy.htm",
+  "colour": "amber",
+  "note": "F: The hit is in exhibit 19 of HPE's 10-K, which is the insider trading policy. 'Prepayment' in an insider trading policy almost always refers to prepaid share contracts or hedging rules for staff, not customers or suppliers. Noise for the business. Could not open the source today: sec.gov and federalregister.gov are blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "EQUINIX INC  (EQIX)  (CIK 0001101239): 'prepayment' in 8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_ex4-2.htm",
+  "colour": "amber",
+  "note": "F: The hit is in exhibit 4.2 of an Equinix 8-K, which is a bond or note document. 'Prepayment' there means EQIX's right to repay the debt early, a standard clause. It is new debt financing, not a supply lock. Noise for the technology picture; the card already shows Equinix as a landlord, not the bottleneck. Could not open the source today: sec.gov and federalregister.gov are blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "SYNOPSYS INC: 8-K 5.02 (8-K)",
+  "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/d240584d8k.htm",
+  "colour": "amber",
+  "note": "F: Synopsys filed an 8-K item 5.02 (director or senior officer change) on 14 Dec. Not read, so who left or joined is unknown. A CEO or CFO exit would be real; a board seat change is usually noise. Note the timing: the new BIS rule above controls cryogenic chip-design software, which is Synopsys's field. Card (Strong, leads its layer) unchanged until the filing is read. Could not open the source today: sec.gov and federalregister.gov are blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for UAS Under Proclamation 11055",
+  "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25491/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-uas",
+  "colour": "amber",
+  "note": "F (Federal Register abstract in data.json): Commerce sets out how drone (UAS) makers can apply for company-specific onshoring agreements to cut Section 232 tariffs on imported drones and parts. Drones are outside the AI hardware stack the tracker follows; it matched on 'Entity List'. Noise for the tracker.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Hewlett Packard Enterprise Co: 10-K (10-K)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
+  "colour": "green",
+  "note": "F: HPE filed its 10-K for the year to 31 Oct 2026 on 14 Dec. The tracker's number checks pass (fourth quarter worked out as full year minus three quarters). The auditor's report (opinion, critical audit matters, internal controls, any auditor change) still has to be read; it was blocked today and is carried to the next run. Card stays Watch: backlog $11.4B, +11% [F, data.json]. Could not open the source today: sec.gov and federalregister.gov are blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "ORACLE CORP: 8-K 2.02,8.01,9.01 (8-K)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+  "colour": "green",
+  "note": "F: Oracle filed its results 8-K (items 2.02 and 8.01) on 14 Dec. Not read today, so new guidance and promises are not yet in the ledger; add them next run. Card: backlog $664.0B, +46%, funded with heavy debt [F, data.json]. Could not open the source today: sec.gov and federalregister.gov are blocked by this session's network settings.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "AMAT: share price -46% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price/insider move from data.json (share price -46% from its 90-day high while rated Strong). F (data.json card): Filed backlog is small ($1.2B, under 10% of a year's sales), so it is not a real order book for this company [F]; Revenue $10.4B last quarter, +53% on a year ago; growth is speeding up; Gross margin 50% (was 48%); Operating margin 35% (was 25%). A new 10-K was filed 11 Dec; its auditor's report has not been read yet (blocked). Proves it right: the next 10-Q keeps growth, margin and backlog; proves it wrong: backlog or margins fall, or guidance is cut. Candidate to price, not a buy or sell call.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "CRDO: share price -69% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price/insider move from data.json (share price -69% from its 90-day high while rated Strong). F (data.json card): Next promise: Pay $102.4M more refundable deposits under a manufacturing capacity reservation agreement by 2027-05-01; Revenue $540M last quarter, +102% on a year ago; growth is slowing sharply; Gross margin 64% (was 68%); Operating margin 27% (was 29%). Growth slowing sharply is already a real red light on the card; the size of the fall is noise on top. Watch the $102.4M deposit due 2027-05-01 [F]. Proves it right: the next 10-Q keeps growth, margin and backlog; proves it wrong: backlog or margins fall, or guidance is cut. Candidate to price, not a buy or sell call.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "EME: share price -25% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price/insider move from data.json (share price -25% from its 90-day high while rated Strong). F (data.json card): Contracted backlog $18.6B, +47% on a year ago [F]; Revenue $5.5B last quarter, +29% on a year ago; growth is speeding up; Gross margin 20% (was 19%); Operating margin 10% (was 9%). Nothing filed changed; the price fall is noise for the business. Proves it right: the next 10-Q keeps growth, margin and backlog; proves it wrong: backlog or margins fall, or guidance is cut. Candidate to price, not a buy or sell call.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "GOOGL: share price -25% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price/insider move from data.json (share price -25% from its 90-day high while rated Strong). F (data.json card): Contracted backlog $567.7B, +260% on a year ago [F]; Revenue $127.6B last quarter, +25% on a year ago; growth is steady; Gross margin 60% (was 60%); Operating margin 32% (was 31%). Nothing filed changed; the price fall is noise for the business. Proves it right: the next 10-Q keeps growth, margin and backlog; proves it wrong: backlog or margins fall, or guidance is cut. Candidate to price, not a buy or sell call.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "KLAC: share price -35% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price/insider move from data.json (share price -35% from its 90-day high while rated Strong). F (data.json card): No guidance or backlog on file yet. The morning routine adds guidance from results releases.; Revenue $4.1B last quarter, +29% on a year ago; growth is speeding up; Operating margin 44% (was 41%); Holding position: Inspection leader, return on capital 30%+ every year [F]. Nothing filed changed; the price fall is noise for the business. Proves it right: the next 10-Q keeps growth, margin and backlog; proves it wrong: backlog or margins fall, or guidance is cut. Candidate to price, not a buy or sell call.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "MSFT: share price -22% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price/insider move from data.json (share price -22% from its 90-day high while rated Strong). F (data.json card): Contracted backlog $683.0B, +72% on a year ago [F]; Revenue $92.3B last quarter, +19% on a year ago; growth is steady; Gross margin 68% (was 69%); Operating margin 50% (was 49%). Nothing filed changed; the price fall is noise for the business. Proves it right: the next 10-Q keeps growth, margin and backlog; proves it wrong: backlog or margins fall, or guidance is cut. Candidate to price, not a buy or sell call.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "NVDA: share price -49% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price/insider move from data.json (share price -49% from its 90-day high while rated Strong). F (data.json card): Company expects about $108.0B revenue in Q3 FY27, -7% on the last reported quarter [F]. plus or minus 2%; no China data-centre compute assumed; Filed backlog is small ($3.9B, under 10% of a year's sales), so it is not a real order book for this company [F]; Promise record: 1 delivered, 1 late or missed; Next promise: Rubin CPX available end of 2026 by 2026-12-31. Not just noise: the card shows a red NT 10-Q (late filing notice, 4 Dec) and two 8-K 5.02 officer changes; guidance is $108.0B, -7% on the last quarter [F]. Disproves: an 8-K 4.02 restatement or export penalty. Proves it right: the next 10-Q keeps growth, margin and backlog; proves it wrong: backlog or margins fall, or guidance is cut. Candidate to price, not a buy or sell call.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "RMBS: share price -29% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price/insider move from data.json (share price -29% from its 90-day high while rated Strong). F (data.json card): Filed backlog is small ($43M, under 10% of a year's sales), so it is not a real order book for this company [F]; Revenue $218M last quarter, +22% on a year ago; growth is speeding up; Gross margin 78% (was 80%); Operating margin 38% (was 35%). Inventory build-up is a small real warning already on the card. Proves it right: the next 10-Q keeps growth, margin and backlog; proves it wrong: backlog or margins fall, or guidance is cut. Candidate to price, not a buy or sell call.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "SNDK: share price -64% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price/insider move from data.json (share price -64% from its 90-day high while rated Strong). F (data.json card): Contracted backlog $88.9B [F]; Promise record: 0 delivered, 1 late or missed; Revenue $11.0B last quarter, +378% on a year ago; growth is speeding up; Gross margin 85% (was 30%). The 8-for-1 split (8-K 5.03, 19 Nov) means the tracker's own price table is unadjusted; the mover figure uses adjusted prices. Fall is a bet on flash prices peaking. Disproves: margin falls in the next 10-Q. Proves it right: the next 10-Q keeps growth, margin and backlog; proves it wrong: backlog or margins fall, or guidance is cut. Candidate to price, not a buy or sell call.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "STRL: share price -51% from its 90-day high while rated Strong (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price/insider move from data.json (share price -51% from its 90-day high while rated Strong). F (data.json card): Contracted backlog $4.0B, +57% on a year ago [F]; Revenue $1.6B last quarter, +127% on a year ago; growth is speeding up; Gross margin 24% (was 25%); Operating margin 20% (was 18%). Nothing filed changed; the price fall is noise for the business. Proves it right: the next 10-Q keeps growth, margin and backlog; proves it wrong: backlog or margins fall, or guidance is cut. Candidate to price, not a buy or sell call.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "ETN: 4 insiders bought shares in the last 30 days (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price/insider move from data.json (4 insiders bought shares in the last 30 days). F (data.json card): No guidance or backlog on file yet. The morning routine adds guidance from results releases.; Revenue $8.9B last quarter, +28% on a year ago; growth is speeding up; Gross margin 35% (was 38%); Operating margin 15% (was 18%). About $0.8M of buys [F, Form 4 data]: small but several insiders; a mild real sign. Gross margin falling is the thing to watch. Proves it right: the next 10-Q keeps growth, margin and backlog; proves it wrong: backlog or margins fall, or guidance is cut. Candidate to price, not a buy or sell call.",
+  "real": false
+ },
+ {
+  "date": "2026-12-15",
+  "title": "TSM: 31 insiders bought shares in the last 30 days (candidate to price)",
+  "url": "",
+  "colour": "green",
+  "note": "R: price/insider move from data.json (31 insiders bought shares in the last 30 days). No business figures on the TSM card yet. Per the 14 Dec check of the tracker's Form 4 data, most of the '31 insiders' are tiny same-day, same-price filings, which fits an employee share plan, not open-market buying. Treat as noise. Proves it right: the next 10-Q keeps growth, margin and backlog; proves it wrong: backlog or margins fall, or guidance is cut. Candidate to price, not a buy or sell call.",
   "real": false
  }
 ]
