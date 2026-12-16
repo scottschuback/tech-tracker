@@ -286,5 +286,133 @@
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
   "real": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "ORACLE CORP  (ORCL, ORCL-PD)  (CIK 0001341439): 'purchase commitment' in 10-Q",
+  "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+  "colour": "amber",
+  "note": "The source could not be opened in this run: this session's network policy blocks www.sec.gov, www.federalregister.gov and Broadcom's investor site. The 'purchase commitment' passage in the 10-Q for the quarter to 30 Nov 2026 is NOT yet read, so its size and purpose (data-centre leases, chips, cloud capacity) are unknown. F (data.json, from this 10-Q): contracted backlog $638.0B, down from $664.0B at 31 Aug 2026 (about -4% in one quarter) though still +22% on a year ago; revenue $22.1B, +38%; customer prepayments $10.5B, kept out of earnings. The quarter-on-quarter backlog drop is the thing to explain: cancellations, re-scoping, or simply revenue burning down faster than new signings. Possibly real; not settled until the 10-Q is read. Grade line in config/grades.yaml ('Backlog $664B, +46%') is now out of date: PROPOSE updating it once the 10-Q is read.",
+  "real": true
+ },
+ {
+  "date": "2026-12-16",
+  "title": "AVGO: due 2026-12-15 — Q4 FY26 AI revenue $21.7B",
+  "url": "",
+  "colour": "amber",
+  "note": "The source could not be opened in this run: this session's network policy blocks www.sec.gov, www.federalregister.gov and Broadcom's investor site. Broadcom reported Q4 FY26 on 9 Dec 2026 (8-K exhibit: https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm). R: press reports say AI revenue came in above the $21.7B target, but the company figure is not yet read here, so the promise stays open. Next run: read the 8-K exhibit and mark delivered or missed. Noise for the share price until then; no card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives",
+  "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
+  "colour": "amber",
+  "note": "F (notice abstract held in data.json; full notice not opened, site blocked in this run): Commerce opened a Section 232 national-security investigation into battery imports on 3 Nov 2026 and now asks for comments. Scope covers batteries, battery energy storage systems, and the gear that connects them to the grid: inverters, power-conversion systems, capacitors and battery management systems. A Section 232 finding can lead to tariffs or quotas (Section 232 = a US law letting the President restrict imports that threaten national security). This touches the data-centre power layer (backup storage, power conversion), so it is a real issue for costs, but only at comment stage; no tariff yet, no card change. The 'Entity List' match looks like a keyword hit in the boilerplate, not a new listing.",
+  "real": true
+ },
+ {
+  "date": "2026-12-16",
+  "title": "AMAT: share price -46% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R); nothing new in the filings. F (data.json): Filed numbers still strong: revenue $10.4B last quarter, +53%; operating margin 35% (was 25%); inventory days down 152 to 122. Disproved if orders or guidance fall at the next report or customers cut equipment spending; proved if the next 10-Q holds the margin. Noise for now; candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "CRDO: share price -70% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R); nothing new in the filings. F (data.json): Revenue $540M, +102%, but the tracker already says growth is slowing sharply and gross margin fell 68% to 64%. It still owes $102.4M of capacity deposits by 1 May 2027. The price fall may be pricing in that slowdown; disproved if next quarter's growth re-accelerates, proved if revenue stalls or the deposit commitment is renegotiated. Noise for now; candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "EME: share price -26% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R); nothing new in the filings. F (data.json): Backlog $18.6B, +47%; revenue $5.5B, +29%; margins up slightly. Disproved if backlog shrinks or data-centre projects are cancelled in the next filing; otherwise the filings do not support the fall. Noise for now; candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "GOOGL: share price -25% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R); nothing new in the filings. F (data.json): Backlog $567.7B, +260%; revenue $127.6B, +25%; true earnings $33.6B vs reported $26.5B. The tracker flags the backlog jump as needing a check of what was added (often one huge contract). Proved or disproved by how much of that backlog turns into revenue over the next two quarters. Noise for now; candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "KLAC: share price -35% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R); nothing new in the filings. F (data.json): Revenue $4.1B, +29%; operating margin 44% (was 41%). No guidance on file yet. Disproved if wafer-fab equipment spending guidance is cut at the next results. Noise for now; candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "MSFT: share price -23% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R); nothing new in the filings. F (data.json): Backlog $683.0B, +72%; revenue $92.3B, +19%; operating margin 50%; customer prepayments $66.9B (kept out of earnings). Disproved if backlog growth stalls or capital spending is cut; filings do not show either yet. Noise for now; candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "NVDA: share price -48% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R); nothing new in the filings. F (data.json): Revenue $115.8B, +103%; gross margin 75%; $279B supply commitments [F]. The company guided Q3 FY27 to about $108.0B, -7% on the prior quarter, and that promise (due 30 Nov) is still open in the ledger. Proved or disproved by the reported Q3 FY27 number against $108.0B +/-2%. Noise for now; candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "RMBS: share price -30% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R); nothing new in the filings. F (data.json): Revenue $218M, +22%; but inventory days rose 111 to 168 (amber sign). Disproved if inventory keeps building and sales slow next quarter. Noise for now; candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "SNDK: share price -63% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R); nothing new in the filings. F (data.json): Revenue $11.0B, +378%; gross margin 85% (was 30%), driven by flash prices; cyclical, like memory. Inventory days 107 to 166. The price fall likely reflects fear that flash prices have peaked; proved if next quarter's prices or volumes fall, disproved if margins hold. Noise for now; candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "STRL: share price -52% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R); nothing new in the filings. F (data.json): Backlog $4.0B, +57%; revenue $1.6B, +127%; operating margin 20%. Disproved if data-centre site-work backlog drops in the next 10-Q. Noise for now; candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "ORCL: filed backlog up +22% on a year ago",
+  "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+  "colour": "green",
+  "note": "F (data.json and tracker history): backlog $638.0B at 30 Nov 2026, +22% on a year, but DOWN from $664.0B at 31 Aug 2026. The year-on-year rise hides a quarter-on-quarter fall. Proved if new signings resume next quarter; disproved if the drop is cancellations. See the purchase-commitment note above; 10-Q not yet read.",
+  "real": true
+ },
+ {
+  "date": "2026-12-16",
+  "title": "ETN: 4 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4 data in the tracker database): five purchases by four insiders between 17 and 30 Nov 2026, prices falling from about $346 to $306, total about $0.8M; the largest single buy was about $0.5M (Trabacchin, 30 Nov). Small but real open-market buying into a falling price. It does not change the business; gross margin is still down 38% to 35%.",
+  "real": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "TSM: 31 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4 data in the tracker database): this is mostly not open-market buying. 30 of the filings are dated 9 Dec 2026 at one identical price ($70.14) for 30 to 156 shares each, which looks like a company share plan, not personal conviction. Only two look discretionary: a director (Burns) bought about $0.5M on 18 Nov and Lu Lee-Chung about $0.1M on 20 Nov. Noise. PROPOSE (code change, needs Scott): the insider filter should skip plan or award transactions.",
+  "real": false
  }
 ]
