@@ -414,5 +414,141 @@
   "colour": "green",
   "note": "F (Form 4 data in the tracker database): this is mostly not open-market buying. 30 of the filings are dated 9 Dec 2026 at one identical price ($70.14) for 30 to 156 shares each, which looks like a company share plan, not personal conviction. Only two look discretionary: a director (Burns) bought about $0.5M on 18 Nov and Lu Lee-Chung about $0.1M on 20 Nov. Noise. PROPOSE (code change, needs Scott): the insider filter should skip plan or award transactions.",
   "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Broadcom Inc.: Customers taking longer to pay: 36 days a year ago, 51 now",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168&type=10-Q",
+  "colour": "amber",
+  "note": "Source not opened: this session's network policy blocks sec.gov and Broadcom's site, so figures below are from docs/data.json only (F, the 10-K's filed numbers). F: Receivables $19.9B at 1 Nov 2026, up 179% on a year ago, while quarterly revenue rose 97% to $35.4B; days to collect went from 36 to 51. Likely a lot of shipping late in a fast-ramping quarter to a few very large AI customers, but the 10-K text that would explain it is not read. Watch item, not yet a real issue; no card change. Disproved if days fall back toward 40 next quarter.",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Broadcom Inc.  (AVGO)  (CIK 0001730168): 'prepayment' in 10-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "colour": "amber",
+  "note": "Source not opened: this session's network policy blocks sec.gov and Broadcom's site, so figures below are from docs/data.json only (F, the 10-K's filed numbers). F: Customer advances held by Broadcom were $9.7B at 1 Nov 2026; these stay out of earnings. The 10-K passage with 'prepayment' is NOT yet read, so whether it means customers prepaying Broadcom or Broadcom prepaying suppliers (e.g. for wafers or memory) is unknown. Re-read when sec.gov is reachable; no card change until then.",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Broadcom Inc.  (AVGO)  (CIK 0001730168): 'purchase commitment' in 10-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "colour": "amber",
+  "note": "Source not opened: this session's network policy blocks sec.gov and Broadcom's site, so figures below are from docs/data.json only (F, the 10-K's filed numbers). The size of Broadcom's purchase commitments (supply it has locked with TSMC, memory and packaging makers) is NOT yet read. This matters for the supply position: a big jump would show Broadcom securing capacity behind its $186.0B backlog (F). No card change until the figure is read.",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Broadcom Inc.: 10-K (10-K) — auditor's report",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "colour": "green",
+  "note": "The 10-K for the year to 1 Nov 2026 (filed 16 Dec) could not be opened: www.sec.gov is blocked by this session's network settings. So the auditor's opinion, critical audit matters, internal-control opinion and any auditor change are still OUTSTANDING, not settled. F (data.json): full-year revenue $106.5B (up from $63.9B), Q4 revenue $35.4B, operating income $19.4B, net income $15.7B; investment losses of $0.2B mean true earnings ($15.9B) are slightly above reported. Must be read in the next run that can reach sec.gov.",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "AVGO: filed backlog up +459% on a year ago",
+  "url": "",
+  "colour": "green",
+  "note": "F (data.json): backlog $186.0B at 1 Nov 2026, up 459% on a year ago, against full-year revenue of $106.5B. This is real for the business: it says Broadcom's custom-chip customers (Google TPU, OpenAI, Meta per the card) have committed well beyond a year of sales. Proved if the 10-K shows the backlog spread across several customers and mostly due within two years; disproved if most of it is one customer, cancellable, or due far out. 10-K not readable today. Candidate to price.",
+  "real": true
+ },
+ {
+  "date": "2026-12-17",
+  "title": "AMAT: share price -47% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R); nothing new in filings. F (data.json): revenue $10.4B last quarter, +53%; operating margin 35% (was 25%); inventory days 152 to 122. Noise for now. Disproved if orders or guidance fall at the next report; proved if the next 10-Q holds the margin. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "CRDO: share price -70% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move (R). F (data.json): revenue $540M, +102%, but growth is slowing sharply and gross margin fell from 68% to 64%; it still owes $102.4M more capacity deposits by May 2027 (F, promise ledger). The slowdown is real but the business is still growing fast. Disproved if the next quarter shows revenue falling or margin below 60%; proved if growth steadies. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "EME: share price -26% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R). F (data.json): backlog $18.6B, +47%; revenue $5.5B, +29%; operating margin 10%. Noise. Disproved if backlog stops growing in the Q4 10-K; proved if it keeps rising. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "GOOGL: share price -27% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R). F (data.json): revenue $127.6B, +25%; backlog $567.7B, +260%; true earnings $33.6B vs reported $26.5B. Noise. Disproved if the Q4 10-K shows backlog falling or capex cut; proved if cloud backlog keeps converting to revenue. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "KLAC: share price -37% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R). F (data.json): revenue $4.1B, +29%; operating margin 44% (was 41%). Noise. Disproved if the next results guide revenue down; proved if margin holds. No guidance on file; to add from the next results release. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "MSFT: share price -24% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move only (R). F (data.json): revenue $92.3B, +19%; backlog $683.0B, +72%; customer prepayments $66.9B (kept out of earnings). Noise. Disproved if the next 10-Q shows backlog shrinking; proved if Azure growth holds. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "NVDA: share price -50% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move (R). The stored prices fall from $239.24 (6 Oct) to $122.35 (15 Dec) with no split seen in the series, alongside sharp falls across chip names on 20 Nov. F (data.json): revenue $115.8B, +103%; gross margin 75%; $279B supply commitments. No filing changed the business; noise for now. Disproved if the next results (late Feb) guide below the last quarter; proved if Rubin ramps on time. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "RMBS: share price -28% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move (R). F (data.json): revenue $218M, +22%; but inventory days rose from 111 to 168, a mild health warning. Mostly noise. Disproved if inventory keeps building and revenue stalls next quarter. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "SNDK: share price -65% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Likely a DATA ERROR, not a real move. The stored price fell from $776.22 on 18 Nov to $94.39 on 19 Nov, about 8 to 1 in one day, the only jump over 35% in the whole price table. That looks like a stock split the price feed has not adjusted for (R, unverified; filing not readable today). If so, the true drop is far smaller and this mover is false. F (data.json): revenue $11.0B, +378%; gross margin 85%. Scott: the price series may need split adjustment (code not changed).",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "STRL: share price -53% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "green",
+  "note": "Price move (R). F (data.json): revenue $1.6B, +127%; backlog $4.0B, +57%; operating margin 20%. Nothing filed explains a halving; noise unless a filing shows lost data-centre work. Disproved if the Q4 10-K shows backlog falling. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "ETN: 4 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "F (Form 4, per data.json): about $0.8M bought on the open market by 4 insiders. Small in size, but buying by several people is a mild positive. F (data.json): revenue $8.9B, +28%, but gross margin fell 38% to 35%. Proved if margin recovers at the Q4 report. Candidate to price.",
+  "real": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "TSM: 31 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "green",
+  "note": "Treat with caution, possibly a data mix-up. TSMC is a foreign company that does not normally file US Form 4s, so 31 insider buys in 30 days (about $0.7M) is unusual; the Form 4s were not opened (sec.gov blocked). Check which filer CIK they came from before relying on this. No card change.",
+  "real": false
  }
 ]
