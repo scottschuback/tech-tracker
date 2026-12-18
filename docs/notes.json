@@ -286,5 +286,141 @@
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
   "real": false
+ },
+ {
+  "date": "2026-12-18",
+  "title": "SYNOPSYS INC: Inventory building up: 51 days of stock a year ago, 78 now",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=883241&type=10-Q",
+  "colour": "amber",
+  "note": "F (computed from filed numbers in data.json): inventory $573.3m at 31 Oct 2026, up 57% on a year ago; days of stock 51 to 78. Over the same year gross margin rose from 71% to 74% and filed backlog rose 23% to $14.0bn, so this is not yet a sign of weak demand. Synopsys holds inventory mainly for its hardware (emulation and prototyping systems); the 10-K reason for the build was NOT read: sec.gov was blocked in this run's network settings, so the passage could not be opened; re-read on the next run. Card unchanged until the reason is read.",
+  "real": true
+ },
+ {
+  "date": "2026-12-18",
+  "title": "SYNOPSYS INC (SNPS): 'prepayment' in 10-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
+  "colour": "amber",
+  "note": "F: the FY2026 10-K (filed 17 Dec 2026) uses the word 'prepayment'. The passage itself was not read: sec.gov was blocked in this run's network settings, so the passage could not be opened; re-read on the next run. Auditor's report (opinion, critical audit matters, internal controls, auditor change) is also still to be read for this 10-K; it is outstanding, not settled. Real-or-noise undecided; no card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-18",
+  "title": "SNPS: filed backlog up +23% on a year ago",
+  "url": "",
+  "colour": "amber",
+  "note": "F: filed backlog $14.0bn at 31 Oct 2026, up 23% (data.json). R (press, unverified): reports say the company release put it above $3bn higher than the prior quarter. Proves it: the 10-K RPO note showing how much falls due in the next 12 months. Disproves it: most of the rise sitting in long-dated royalty or multi-year deals.",
+  "real": true
+ },
+ {
+  "date": "2026-12-18",
+  "title": "AVGO: filed backlog up +459% on a year ago",
+  "url": "",
+  "colour": "amber",
+  "note": "F (data.json): backlog $186.0bn at 1 Nov 2026, up 459%. A rise that size needs checking before use: confirm the 10-K RPO figure and the year-ago figure are the same measure. Proves it: the FY2026 10-K RPO note and the company's AI order commentary matching. Disproves it: a change in what is counted, or a single very long contract.",
+  "real": true
+ },
+ {
+  "date": "2026-12-18",
+  "title": "ORCL: filed backlog up +22% on a year ago",
+  "url": "",
+  "colour": "amber",
+  "note": "F (data.json): backlog (RPO) $638.0bn at 30 Nov 2026, up 22%. Proves it: RPO turning into cloud revenue and the share due within 12 months rising. Disproves it: RPO concentrated in a few customers whose funding is uncertain, or capex outrunning cash.",
+  "real": true
+ },
+ {
+  "date": "2026-12-18",
+  "title": "TSM: 31 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "amber",
+  "note": "F (Form 4 rows in the tracker database): most of the 31 are tiny same-day buys on 9 Dec 2026 at the same price ($70.14, a few thousand dollars each). That pattern looks like a staff share plan, not insiders choosing to buy; about $0.7m in total. Noise until a filing shows open-market purchases.",
+  "real": false
+ },
+ {
+  "date": "2026-12-18",
+  "title": "ETN: 4 insiders bought shares in the last 30 days",
+  "url": "",
+  "colour": "amber",
+  "note": "F (Form 4 rows): small buys between 17 and 30 Nov 2026 at about $306-346 a share, about $0.8m in total; the largest was 1,650 shares. A mild positive, not a business change. Noise.",
+  "real": false
+ },
+ {
+  "date": "2026-12-18",
+  "title": "AMAT: share price -47% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "amber",
+  "note": "Share price fall, filings unchanged (data.json: 'Nothing in the filings changed the verdict'). This is price, not business: noise until a filing says otherwise. Proves the filings view: the next 10-Q/10-K keeps revenue growth and margins on trend. Disproves it: guidance cut, backlog falling or a customer loss in the next results.",
+  "real": false
+ },
+ {
+  "date": "2026-12-18",
+  "title": "CRDO: share price -70% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "amber",
+  "note": "Share price fall, filings unchanged (data.json: 'Nothing in the filings changed the verdict'). This is price, not business: noise until a filing says otherwise. Proves the filings view: the next 10-Q/10-K keeps revenue growth and margins on trend. Disproves it: guidance cut, backlog falling or a customer loss in the next results.",
+  "real": false
+ },
+ {
+  "date": "2026-12-18",
+  "title": "EME: share price -26% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "amber",
+  "note": "Share price fall, filings unchanged (data.json: 'Nothing in the filings changed the verdict'). This is price, not business: noise until a filing says otherwise. Proves the filings view: the next 10-Q/10-K keeps revenue growth and margins on trend. Disproves it: guidance cut, backlog falling or a customer loss in the next results.",
+  "real": false
+ },
+ {
+  "date": "2026-12-18",
+  "title": "GOOGL: share price -27% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "amber",
+  "note": "Share price fall, filings unchanged (data.json: 'Nothing in the filings changed the verdict'). This is price, not business: noise until a filing says otherwise. Proves the filings view: the next 10-Q/10-K keeps revenue growth and margins on trend. Disproves it: guidance cut, backlog falling or a customer loss in the next results.",
+  "real": false
+ },
+ {
+  "date": "2026-12-18",
+  "title": "KLAC: share price -37% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "amber",
+  "note": "Share price fall, filings unchanged (data.json: 'Nothing in the filings changed the verdict'). This is price, not business: noise until a filing says otherwise. Proves the filings view: the next 10-Q/10-K keeps revenue growth and margins on trend. Disproves it: guidance cut, backlog falling or a customer loss in the next results.",
+  "real": false
+ },
+ {
+  "date": "2026-12-18",
+  "title": "MSFT: share price -24% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "amber",
+  "note": "Share price fall, filings unchanged (data.json: 'Nothing in the filings changed the verdict'). This is price, not business: noise until a filing says otherwise. Proves the filings view: the next 10-Q/10-K keeps revenue growth and margins on trend. Disproves it: guidance cut, backlog falling or a customer loss in the next results.",
+  "real": false
+ },
+ {
+  "date": "2026-12-18",
+  "title": "NVDA: share price -50% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "amber",
+  "note": "Share price fall, filings unchanged (data.json: 'Nothing in the filings changed the verdict'). This is price, not business: noise until a filing says otherwise. Proves the filings view: the next 10-Q/10-K keeps revenue growth and margins on trend. Disproves it: guidance cut, backlog falling or a customer loss in the next results.",
+  "real": false
+ },
+ {
+  "date": "2026-12-18",
+  "title": "RMBS: share price -28% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "amber",
+  "note": "Share price fall, filings unchanged (data.json: 'Nothing in the filings changed the verdict'). This is price, not business: noise until a filing says otherwise. Proves the filings view: the next 10-Q/10-K keeps revenue growth and margins on trend. Disproves it: guidance cut, backlog falling or a customer loss in the next results.",
+  "real": false
+ },
+ {
+  "date": "2026-12-18",
+  "title": "SNDK: share price -65% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "amber",
+  "note": "Share price fall, filings unchanged (data.json: 'Nothing in the filings changed the verdict'). This is price, not business: noise until a filing says otherwise. Proves the filings view: the next 10-Q/10-K keeps revenue growth and margins on trend. Disproves it: guidance cut, backlog falling or a customer loss in the next results.",
+  "real": false
+ },
+ {
+  "date": "2026-12-18",
+  "title": "STRL: share price -53% from its 90-day high while rated Strong",
+  "url": "",
+  "colour": "amber",
+  "note": "Share price fall, filings unchanged (data.json: 'Nothing in the filings changed the verdict'). This is price, not business: noise until a filing says otherwise. Proves the filings view: the next 10-Q/10-K keeps revenue growth and margins on trend. Disproves it: guidance cut, backlog falling or a customer loss in the next results.",
+  "real": false
  }
 ]
