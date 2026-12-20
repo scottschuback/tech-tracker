@@ -534,5 +534,13 @@
   "colour": "amber",
   "note": "F (Form 4 rows in the tracker database): 32 buys by 31 people filed 18 Nov-9 Dec 2026, about $0.74m in total, largest 2,000 shares. Most are tiny same-day buys at one price, which looks like a staff share plan, not insiders choosing to buy. Proves it matters: large open-market purchases by senior officers. Noise.",
   "real": false
+ },
+ {
+  "date": "2026-12-20",
+  "title": "Export Administration Regulations: Combined Space Reform (CSR)",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+  "colour": "red",
+  "note": "F (Federal Register abstract in data.json): an interim final rule from the Commerce export office (BIS), due to be published 21 Dec 2026, which BIS itself calls 'a deregulatory action' to make US space exports easier to sell abroad. R (a search engine's summary of the public-inspection copy, unverified): it merges the October 2024 space export rule and a later proposed space rule, and amends EAR parts 734, 740, 744, 746, 762, 772 and 774. The tracker flagged it only because the text contains 'integrated circuit', probably radiation-hardened chips for spacecraft; I could NOT read the passage because federalregister.gov and bis.gov are blocked by this session's network settings, so re-read it next run. Noise for this tracker as far as the abstract shows: it loosens space rules and does not tighten AI-chip export controls, and it changes no tracker card.",
+  "real": false
  }
 ]
