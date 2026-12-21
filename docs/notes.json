@@ -542,5 +542,85 @@
   "colour": "red",
   "note": "F (Federal Register abstract in data.json): an interim final rule from the Commerce export office (BIS), due to be published 21 Dec 2026, which BIS itself calls 'a deregulatory action' to make US space exports easier to sell abroad. R (a search engine's summary of the public-inspection copy, unverified): it merges the October 2024 space export rule and a later proposed space rule, and amends EAR parts 734, 740, 744, 746, 762, 772 and 774. The tracker flagged it only because the text contains 'integrated circuit', probably radiation-hardened chips for spacecraft; I could NOT read the passage because federalregister.gov and bis.gov are blocked by this session's network settings, so re-read it next run. Noise for this tracker as far as the abstract shows: it loosens space rules and does not tighten AI-chip export controls, and it changes no tracker card.",
   "real": false
+ },
+ {
+  "date": "2026-12-21",
+  "title": "AMAT: share price -39% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
+  "colour": "green",
+  "note": "Share price -39% from its 90-day high; the tracker's verdict is unchanged. F (10-K filed 2026-12-11, figures from data.json): revenue $10.4bn for the quarter to 2026-10-25, +53% on a year ago and +14% on the quarter before; operating profit $3.7bn, +114%; gross margin 48.0% to 50.4%. Proves the filings view: next quarter's revenue keeps growing and gross margin holds. Disproves it: chipmakers cutting equipment spending, or new export limits on China sales. The new 10-K's auditor report has not been read yet; it is outstanding. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-21",
+  "title": "CRDO: share price -64% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
+  "colour": "green",
+  "note": "Share price -64% from its 90-day high; the tracker's verdict is unchanged. F (10-Q filed 2026-12-02, figures from data.json): revenue $540m for the quarter to 2026-10-31, +102% on a year ago and +13% on the quarter before; operating profit $144m, +83%; gross margin 67.5% to 63.9%. The tracker also marks growth as slowing sharply, and operating profit grew more slowly than sales. So part of this is a real business point, not only price. Proves the filings view: gross margin steadies and growth holds next quarter. Disproves it: another margin drop, or a large customer cutting orders. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-21",
+  "title": "EME: share price -20% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000130/",
+  "colour": "green",
+  "note": "Share price -20% from its 90-day high; the tracker's verdict is unchanged. F (10-Q filed 2026-10-29, figures from data.json): revenue $5.5bn for the quarter to 2026-09-30, +29% on a year ago and +8% on the quarter before; operating profit $546m, +35%; gross margin 19.4% to 20.0%; filed backlog $18.6bn, +47%. Proves the filings view: backlog keeps rising and turns into sales at the same margin. Disproves it: backlog falling, or data-centre projects cancelled or delayed. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-21",
+  "title": "GOOGL: share price -20% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/",
+  "colour": "green",
+  "note": "Share price -20% from its 90-day high; the tracker's verdict is unchanged. F (10-Q filed 2026-10-29, figures from data.json): revenue $127.6bn for the quarter to 2026-09-30, +25% on a year ago and +6% on the quarter before; operating profit $40.6bn, +30%; gross margin 59.6% to 59.7%; filed backlog $567.7bn, +260%. The backlog jump needs checking: the tracker warns this is often one very large contract. Proves the filings view: backlog turning into cloud revenue. Disproves it: backlog resting on a few customers whose funding is uncertain. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-21",
+  "title": "KLAC: share price -27% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
+  "colour": "green",
+  "note": "Share price -27% from its 90-day high; the tracker's verdict is unchanged. F (10-Q filed 2026-10-29, figures from data.json): revenue $4.1bn for the quarter to 2026-09-30, +29% on a year ago and +13% on the quarter before; operating profit $1.8bn, +39%. Gross margin and backlog are not captured for this quarter. Proves the filings view: sales growth continues next quarter. Disproves it: chipmakers delaying new factories, or new export limits. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-21",
+  "title": "NVDA: share price -41% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+  "colour": "green",
+  "note": "Share price -41% from its 90-day high; the tracker's verdict is unchanged. F (10-Q filed 2026-12-09, figures from data.json): revenue $115.8bn for the quarter to 2026-10-25, +103% on a year ago and +20% on the quarter before; operating profit $77.5bn, +115%; gross margin 73.4% to 74.8%. This 10-Q followed a late-filing notice (NT 10-Q) on 4 Dec 2026, and the reason for the delay has not been read. Proves the filings view: the next quarter meets guidance and Rubin ships as planned. Disproves it: order cuts, supply slips, or a controls problem behind the late filing. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-21",
+  "title": "SNDK: share price -61% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
+  "colour": "green",
+  "note": "Share price -61% from its 90-day high; the tracker's verdict is unchanged. F (10-Q filed 2026-10-30, figures from data.json): revenue $11.0bn for the quarter to 2026-10-02, +378% on a year ago and +23% on the quarter before; operating profit $8.8bn, +4889%; gross margin 29.8% to 85.0%. Margin this high reflects memory prices, which move in cycles, and stock on hand rose from 107 to 166 days. Proves the filings view: stock sells through and prices hold. Disproves it: falling memory prices, stock write-downs or customers renegotiating contracts. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-21",
+  "title": "STRL: share price -48% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
+  "colour": "green",
+  "note": "Share price -48% from its 90-day high; the tracker's verdict is unchanged. F (10-Q filed 2026-10-29, figures from data.json): revenue $1.6bn for the quarter to 2026-09-30, +127% on a year ago and +34% on the quarter before; operating profit $307m, +145%; gross margin 24.7% to 24.1%; filed backlog $4.0bn, +57%. Proves the filings view: backlog keeps growing and margin holds. Disproves it: data-centre site work being delayed or cancelled. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-21",
+  "title": "ETN: 3 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1551182&type=4",
+  "colour": "green",
+  "note": "F (Form 4 rows in the tracker): the same 3 buys filed 23-30 Nov 2026, about $0.65m in total, already noted; nothing new. Proves it matters: larger buys by the CEO or CFO. Disproves it: no further buying, or insider selling. Noise; no card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-21",
+  "title": "TSM: 30 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179&type=4",
+  "colour": "green",
+  "note": "F (Form 4 rows in the tracker): 31 buys by 30 people, about $0.24m in total, last filed 9 Dec 2026. The total fell from yesterday only because an older buy left the 30-day window. Many small same-day buys look like a staff share plan (our reading, not stated by the company). Proves it matters: large open-market buys by senior officers. Disproves it: a filing confirming a share plan. Noise; no card change.",
+  "real": false
  }
 ]
