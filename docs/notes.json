@@ -1,5 +1,101 @@
 [
  {
+  "date": "2026-12-27",
+  "title": "Not in the tracker feed: chip export bill (S. 6088) still not reported as signed",
+  "url": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm",
+  "colour": "amber",
+  "note": "R: searches on 27 December found no report of a signing. The President said on 24 December he will sign once the bill is sent to him (https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/). R: one report says that without a signature it becomes law after 1 January; another warns it could lapse if Congress has gone when the clock runs out (https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm). The date it was formally presented to him was not found, so the deadline is unconfirmed. Status update only. Real issue if signed: NVDA, AMD, AMAT, KLAC, LRCX and ASML. No card change until it is law. Read through search excerpts.",
+  "real": true
+ },
+ {
+  "date": "2026-12-27",
+  "title": "SYNOPSYS INC: auditor's report in the FY2026 10-K (follow-up to 18 December)",
+  "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
+  "colour": "amber",
+  "note": "F (10-K excerpts): KPMG, the auditor since 1992, says internal controls were effective at 31 October 2026, and the 10-K reports no material change in controls in the last quarter. There is one critical audit matter (the area the auditor found hardest to check): how the terms of software and chip-design licence contracts affect when sales are counted, against total revenue of $9,774.0m. The excerpts say the wording is nearly the same as last year. No auditor change. This names the matter left open on 18 December; the exact wording of the opinion on the accounts was not seen, so that part is still to be read. Noise: a normal matter for a software company. No card change. Read through search excerpts, not the full report.",
+  "real": false
+ },
+ {
+  "date": "2026-12-27",
+  "title": "SYNOPSYS INC: 8-K 5.02, chief accounting officer leaving (follow-up to 15 December)",
+  "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/d240584d8k.htm",
+  "colour": "amber",
+  "note": "F (8-K excerpts): on 9 December Sudhindra Kankanwadi told Synopsys they would step down as Chief Accounting Officer and Deputy CFO, effective 4 January 2027. The finance chief, Shelagh Glaser, takes on the accounting role for now. This answers the open question in the 15 December note: neither the CEO nor the CFO is leaving. F: an August 8-K said the General Counsel, Janet Lee, is also leaving by 31 December 2026 or when a successor is named. Two senior control roles changing together is worth watching, but KPMG found controls effective. Noise for the technology; no card change. No reason for the departure appeared in the excerpts read.",
+  "real": false
+ },
+ {
+  "date": "2026-12-27",
+  "title": "SYNOPSYS INC: inventory build and 'prepayment' in the 10-K (follow-up to 18 December)",
+  "url": "https://news.synopsys.com/2026-12-08-Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026",
+  "colour": "amber",
+  "note": "C (results release, 8 December): inventory was $573.3m against $365.2m a year earlier, and the build used $236.7m of cash. F (10-K excerpts): the stock is mainly parts and finished units for emulation and prototyping hardware, the machines customers use to test chip designs before manufacture. No company reason for the size of the build was found, and the 'prepayment' passage did not appear in the excerpts, so both stay open until sec.gov can be opened. Backlog is up over the same period (data.json), so there is no filed sign of weak demand. Undecided between noise and real; no card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-27",
+  "title": "AMAT: share price -45% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
+  "colour": "green",
+  "note": "R: share price -45% from its 90-day high. Markets have been shut since 24 December, so the price is the same as in yesterday's note. F (10-K filed 2026-12-11, from data.json): revenue $10.4bn for the quarter to 2026-10-25, +53% on a year ago; operating profit $3.7bn, +114%. Same open issue as yesterday: the unsigned export bill covers chipmaking tools. Proves the filings view: growth and gross margin hold and the bill leaves China sales largely intact. Disproves it: new limits on tool sales to China, or chipmakers cutting spending. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-27",
+  "title": "CDNS: share price -22% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/",
+  "colour": "green",
+  "note": "R: share price -22% from its 90-day high. Markets have been shut since 24 December, so the price is the same as in yesterday's note. F (10-Q filed 2026-10-28, from data.json): revenue $1.6bn for the quarter to 2026-09-30, +22% on a year ago; operating profit $429m, +1%. No company news was looked up today. Noise until a filing shows lost sales. Proves the filings view: operating profit grows in line with revenue again. Disproves it: lost China sales, or customers replacing its design software with AI tools. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-27",
+  "title": "CRDO: share price -61% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
+  "colour": "green",
+  "note": "R: share price -61% from its 90-day high. Markets have been shut since 24 December, so the price is the same as in yesterday's note. F (10-Q filed 2026-12-02, from data.json): revenue $540m for the quarter to 2026-10-31, +102% on a year ago; operating profit $144m, +83%. R: one press estimate says a single unnamed customer made up about 85% of its growth over the past year (https://fourweekmba.com/ai-credo-stock-crdo-falls-december-22/); not checked against the 10-Q. No report of a cut order was found. Real risk is that reliance. Proves the filings view: gross margin steadies and more customers share the growth. Disproves it: another margin drop, or a large customer cutting orders. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-27",
+  "title": "KLAC: share price -33% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
+  "colour": "green",
+  "note": "R: share price -33% from its 90-day high. Markets have been shut since 24 December, so the price is the same as in yesterday's note. F (10-Q filed 2026-10-29, from data.json): revenue $4.1bn for the quarter to 2026-09-30, +29% on a year ago; operating profit $1.8bn, +39%. Same cause as AMAT: the unsigned export bill covers chipmaking tools. Proves the filings view: growth continues and the bill leaves China sales largely intact. Disproves it: new limits on tool sales to China, or new factories delayed. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-27",
+  "title": "NVDA: share price -41% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+  "colour": "green",
+  "note": "R: share price -41% from its 90-day high. Markets have been shut since 24 December, so the price is the same as in yesterday's note. F (10-Q filed 2026-12-09, from data.json): revenue $115.8bn for the quarter to 2026-10-25, +103% on a year ago; operating profit $77.5bn, +115%. F (10-Q excerpts): the board began its investigation on 8 November, run by independent directors with outside lawyers, and material weaknesses in controls were identified on 3 December. No newer step was found today. Real issue, not just price. Proves the filings view: the investigation closes without export penalties and the weaknesses are fixed. Disproves it: violations found, a restatement, or lost customers. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-27",
+  "title": "SNDK: share price -63% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
+  "colour": "green",
+  "note": "R: share price -63% from its 90-day high. Markets have been shut since 24 December, so the price is the same as in yesterday's note. F (10-Q filed 2026-10-30, from data.json): revenue $11.0bn for the quarter to 2026-10-02, +378% on a year ago; operating profit $8.8bn, +4889%. R (TrendForce, 19 November, https://www.trendforce.com/presscenter/news/20261119-13314.html): flash memory contract prices are forecast to fall 0-5% in the first quarter of 2027, with every category falling from the second quarter, as Chinese cloud firms cut orders. That is a forecast. Real risk, because price drives this margin; not yet visible in SNDK's filed numbers. Proves the filings view: prices hold and the filed backlog turns into sales. Disproves it: falling prices, stock write-downs, or customers renegotiating. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-27",
+  "title": "STRL: share price -48% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
+  "colour": "green",
+  "note": "R: share price -48% from its 90-day high. Markets have been shut since 24 December, so the price is the same as in yesterday's note. F (10-Q filed 2026-10-29, from data.json): revenue $1.6bn for the quarter to 2026-09-30, +127% on a year ago; operating profit $307m, +145%. No company news was looked up today; the 26 December note on the sector sell-off stands. Noise on the filed numbers. Proves the filings view: backlog keeps growing and margin holds. Disproves it: data-centre site work delayed or cancelled. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-27",
+  "title": "TSM: 30 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179&type=4",
+  "colour": "green",
+  "note": "F (Form 4 rows in the tracker): 32 buys worth about $0.29m in total, the latest filed 23 December; unchanged since yesterday. They look like a staff share plan (our reading, not stated by the company). Proves it matters: larger open-market buys by senior officers. Disproves it: a filing confirming a share plan. Noise; no card change.",
+  "real": false
+ },
+ {
   "date": "2026-12-26",
   "title": "Not in the tracker feed: chip export bill (S. 6088) still unsigned; China now threatens countermeasures on the record",
   "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths",
