@@ -7182,5 +7182,93 @@
   "colour": "green",
   "note": "F: Latest 10-Q (30 Jun 2026) shows operating income $219.3m, up 110% on a year ago, revenue $1,168m, up 90%, and net income $155.8m. Would prove it: next 10-Q keeps revenue growth near this pace. Would disprove it: growth falling sharply; the fall from the high (-46%) is the largest in today's list, so the market may be doubting data-centre building demand, which is press-level (R) until filed. Candidate to price in Scott's own tools; no filing changed the grade. Noise unless the next filing shows otherwise.",
   "real": false
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Not in the tracker feed: President now says he will not sign the chip export bill (S. 6088) but will let it become law",
+  "url": "https://qz.com/trump-sign-ai-chip-export-bill-become-law-122826",
+  "colour": "amber",
+  "note": "R: on 27 December the President posted that he will not sign S. 6088 but will let it become law, reversing his 24 December promise to sign. R: the bill was presented to him on 21 December, and AP and NBC say it becomes law on 1 January if he neither signs nor vetoes it. This settles the unconfirmed deadline in the 27 December note. The enrolled bill text (govinfo excerpts, https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html) gives Commerce 90 days from enactment to list key chipmaking equipment and 150 days to issue countrywide controls on it, including licences for servicing listed factories. Real issue: NVDA and AMD on chips; AMAT, KLAC, LRCX and ASML on tools and on servicing. No card change until it is law. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Not in the tracker feed: US-China trade truce measures reported extended to 10 July 2027 (corrects 25 December note)",
+  "url": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm",
+  "colour": "amber",
+  "note": "R: China's Commerce Ministry is reported to have confirmed on 24 December that agreed truce measures stay in place for six more months, to 10 July 2027. Our 25 December note said the pause on earlier rare earth controls ends on 10 January 2027; that date looks out of date. R: the new chip curbs sit outside the deal, and Beijing still promises countermeasures without naming them. Real issue for rare earth supply to toolmakers, but the near-term cliff looks smaller. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "APPLIED MATERIALS: auditor's critical audit matter in the FY2026 10-K (follow-up to 24 December)",
+  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+  "colour": "amber",
+  "note": "F (10-K excerpts): KPMG names a critical audit matter (an area the auditor found hardest to check): whether it gathered enough evidence over revenue, because there are many revenue streams with separate processes. It is essentially the same matter as last year, and KPMG says it does not alter its opinion on the accounts. This names the item left open on 24 December. Still to be read in full: the wording of the opinions on the accounts and on internal controls, and whether there is any second matter. Noise: a repeat matter. No card change. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2026-12-28",
+  "title": "AMAT: share price -45% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
+  "colour": "green",
+  "note": "R: share price -45% from its 90-day high, on the 24 December close (the latest stored price). F (10-K filed 2026-12-11, from data.json): revenue $10.4bn for the quarter to 2026-10-25, +53% on a year ago; operating profit $3.7bn, +114%. The export bill covers chipmaking tools and their servicing, and is now expected to become law on 1 January (see today's note). R: about -2% before Monday's open; no close found. Proves the filings view: growth and gross margin hold after the new tool rules are written. Disproves it: the rules cut off China tool sales or servicing, or chipmakers cut spending. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "CDNS: share price -22% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/",
+  "colour": "green",
+  "note": "R: share price -22% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-10-28, from data.json): revenue $1.6bn for the quarter to 2026-09-30, +22% on a year ago; operating profit $429m, +1%. No company news was looked up today. Noise until a filing shows lost sales. Proves the filings view: operating profit grows in line with revenue again. Disproves it: lost China sales, or customers replacing its design software with AI tools. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-28",
+  "title": "CRDO: share price -61% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
+  "colour": "green",
+  "note": "R: share price -61% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-12-02, from data.json): revenue $540m for the quarter to 2026-10-31, +102% on a year ago; operating profit $144m, +83%. The filed gross margin fell from 67.5% to 63.9%, and stock on hand rose 164%. Reliance on a few large customers stays the real risk. Proves the filings view: gross margin steadies and more customers share the growth. Disproves it: another margin drop, or a large customer cutting orders. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "KLAC: share price -33% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
+  "colour": "green",
+  "note": "R: share price -33% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-10-29, from data.json): revenue $4.1bn for the quarter to 2026-09-30, +29% on a year ago; operating profit $1.8bn, +39%. Same cause as AMAT: the export bill covers chipmaking tools and is now expected to become law on 1 January. R: about -2% before Monday's open; no close found. Proves the filings view: growth continues after the new tool rules are written. Disproves it: the rules cut off China tool sales or servicing, or new factories are delayed. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "NVDA: share price -41% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+  "colour": "green",
+  "note": "R: share price -41% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-12-09, from data.json): revenue $115.8bn for the quarter to 2026-10-25, +103% on a year ago; operating profit $77.5bn, +115%. The board's export investigation and the control weaknesses remain open; no conclusion was found today. The bill also tightens chip limits. R: between 2% and 3% lower before Monday's open; no close found. Proves the filings view: the investigation closes without export penalties and the weaknesses are fixed. Disproves it: violations found, a restatement, or lost customers. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "SNDK: share price -63% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
+  "colour": "green",
+  "note": "R: share price -63% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-10-30, from data.json): revenue $11.0bn for the quarter to 2026-10-02, +378% on a year ago; operating profit $8.8bn, +4889%. The filed gross margin of 85.0% rests on flash memory prices, which TrendForce forecast on 19 November would fall in 2027 (R, see the 27 December note). R: about -3% before Monday's open; no close found. Proves the filings view: prices hold and the filed backlog turns into sales. Disproves it: falling prices, stock write-downs, or customers renegotiating. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "STRL: share price -48% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
+  "colour": "green",
+  "note": "R: share price -48% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-10-29, from data.json): revenue $1.6bn for the quarter to 2026-09-30, +127% on a year ago; operating profit $307m, +145%. No company news was looked up today. F: backlog $4.0bn, +57% on a year ago. Noise on the filed numbers. Proves the filings view: backlog keeps growing and margin holds. Disproves it: data-centre site work delayed or cancelled. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-28",
+  "title": "TSM: 30 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179&type=4",
+  "colour": "green",
+  "note": "F (Form 4 rows in the tracker): 32 buys worth about $0.29m in total, the latest filed 23 December; unchanged since yesterday. They look like a staff share plan (our reading, not stated by the company). Proves it matters: larger open-market buys by senior officers. Disproves it: a filing confirming a share plan. Noise; no card change.",
+  "real": false
  }
 ]
