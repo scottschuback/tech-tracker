@@ -7374,5 +7374,117 @@
   "colour": "green",
   "note": "F (Form 4 rows in the tracker): 33 buys worth about $0.35m in total. New since yesterday: Yuan Lipen bought 1,000 more shares, filed 28 December, after 1,000 filed 23 December. Most of the rest are tiny same-day, same-price buys that look like a staff share plan (our reading, not stated by the company). Proves it matters: larger open-market buys by senior officers. Disproves it: a filing confirming a share plan. Noise; no card change.",
   "real": false
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Alphabet Inc.: 8-K 1.05 (8-K)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+  "colour": "red",
+  "note": "F: Alphabet reported a cyber incident it judges material. On 24 and 25 December an attacker used a weakness involving an employee credential (a staff login) to enter a separate cloud test environment, and copied code from versions of two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. F: access is blocked, and it sees no sign of tampering, insider help, or access to customer, user or training data. R: the filing gives no loss estimate and does not say whether model weights (the trained numbers that make a model work) were taken (https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html). R: the FBI is investigating, and shares closed 1.6% lower at $285.55 on 29 December. Real issue: stolen code could narrow Google's technical lead, but nothing so far points to its TPU chips, chip supply or cloud backlog. No card change proposed. Proves it serious: an amended 8-K saying weights or other systems were taken, or customers leaving. Disproves it: an amendment limiting the loss to code. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "DMINT, Inc.  (CIK 0001996450): 'liquid cooling' in a S-1/A",
+  "url": "https://www.sec.gov/Archives/edgar/data/1996450/000118518526006261/dmints1a2121626.htm",
+  "colour": "amber",
+  "note": "F: DMINT is a small Bitcoin miner in Selmer, Tennessee, being spun out of The OLB Group and seeking a Nasdaq listing (DMNT). It wants to add AI hosting; the 'liquid cooling' match is a planned hall of about 10 MW, not a product. F: it says it has 'no binding customer contracts for AI or HPC hosting capacity', and that the build costs far more than this offering raises. Not found: the auditor's report and audited revenue. R: one summary tags it 'going concern' (doubt it can keep trading), unconfirmed. Noise: no supply position in the AI chain. Not proposed for the watchlist; no card change. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Elong Power Holding Ltd.  (ELPW)  (CIK 0002015691): 'liquid cooling' in a F-1",
+  "url": "https://www.sec.gov/Archives/edgar/data/2015691/000149315226058548/formf-1.htm",
+  "colour": "amber",
+  "note": "F: Elong Power sells battery storage units that use liquid cooling; that is the match, not chip or server cooling. R: it seeks to sell up to 10,294,685 shares at an assumed $0.7771 each, with warrants (rights to buy more shares) that could add up to 205,893,701 shares (https://kalkine.com/news/announcements/elong-power-files-f-1-for-up-to-10294685-class-a-shares). R: it has disclosed substantial doubt about staying in business, and has done three reverse splits in about a year. Noise: heavy dilution and no supply position in the AI chip chain. Not proposed for the watchlist; no card change. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Z Squared Inc.  (ZSQR)  (CIK 0001759186): 'liquid cooling' in a S-1/A",
+  "url": "https://www.sec.gov/Archives/edgar/data/1759186/000118518526006276/zsquareds1a1122926.htm",
+  "colour": "amber",
+  "note": "F: this is the amended version of the Z Squared S-1 noted on 29 December. It still registers existing holders' shares for resale, up to 2,411,650, and the company gets no money from those sales. No new business facts were found in it. Noise: same view as yesterday. Not proposed for the watchlist; no card change. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2026-12-30",
+  "title": "AMAT: share price -44% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
+  "colour": "green",
+  "note": "R: share price -44% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. The open issue is the chip export bill (S. 6088), reported to become law on 1 January, which covers chipmaking tools and their servicing. Proves the filings view: growth and margin hold once the tool rules are written. Disproves it: lost China sales or servicing, or chipmakers cutting spending. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "CDNS: share price -23% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/",
+  "colour": "green",
+  "note": "R: share price -23% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. F (10-Q filed 2026-10-28, from data.json): operating profit grew 1% on revenue growth of 22%, which stays the point to watch. Proves the filings view: profit grows in line with revenue again. Disproves it: lost China sales or weaker margins. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-30",
+  "title": "CRDO: share price -61% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
+  "colour": "green",
+  "note": "R: share price -61% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. The open issue is dependence on one customer, reported at 51% of last quarter's sales. Proves the filings view: margin steadies and more customers share the growth. Disproves it: another margin drop, or that customer cutting orders. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "KLAC: share price -31% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
+  "colour": "green",
+  "note": "R: share price -31% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. Same open issue as AMAT: the export bill covers chipmaking tools. Proves the filings view: growth continues after the tool rules are written. Disproves it: the rules cut off China sales or servicing. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "NVDA: share price -41% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+  "colour": "green",
+  "note": "R: share price -41% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing, and one search found nothing dated today on its internal export investigation. That and the export bill remain the real issues. Proves the filings view: the investigation closes without large penalties and the control weaknesses are fixed. Disproves it: violations found, a restatement, or lost customers. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "SNDK: share price -63% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
+  "colour": "green",
+  "note": "R: share price -63% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. F (from data.json): gross margin of 85.0% rests on flash memory prices, which can reverse. Proves the filings view: prices hold and the filed backlog of $88.9bn turns into sales. Disproves it: falling prices, stock write-downs, or customers renegotiating. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "STRL: share price -48% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
+  "colour": "green",
+  "note": "R: share price -48% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. F (from data.json): backlog was $4.0bn, +57% on a year ago. Proves the filings view: backlog keeps growing and margin holds. Disproves it: data-centre site work delayed or cancelled. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-30",
+  "title": "TSM: 30 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179&type=4",
+  "colour": "green",
+  "note": "F (Form 4 rows in the tracker): 33 buys worth about $0.35m in total, unchanged from yesterday; no new purchase has been filed since. Most are tiny and look like a staff share plan (our reading, not stated by the company). Proves it matters: larger open-market buys by senior officers. Disproves it: a filing confirming a share plan. Noise; no card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Not in the tracker feed: INTC promise on Crescent Island sampling marked delivered",
+  "url": "https://www.intc.com/news-events/press-releases/detail/1783/intel-accelerates-open-infrastructure-for-the-agentic-ai-era",
+  "colour": "green",
+  "note": "C: an Intel release of 12 October says 'With customer sampling underway' about its GPU D-series, the chip formerly code-named Crescent Island. That proves the promise due 31 December, so the ledger is now marked delivered; earlier notes had only press reports. Real issue: customers now have test chips, but samples are not sales. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Not in the tracker feed: chip export bill (S. 6088) still reported to become law on 1 January",
+  "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+  "colour": "amber",
+  "note": "R: no signing or veto was found today. The President has said he will not sign but will let it become law; one report gives 1 January. Real issue for NVDA, AMD, AMAT, KLAC, LRCX and ASML. No card change until it is law. Read through search excerpts, not full documents.",
+  "real": true
  }
 ]
