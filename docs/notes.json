@@ -81,6 +81,14 @@
  },
  {
   "date": "2027-01-01",
+  "title": "INTC: due 2026-12-31 \u2014 Crescent Island customer sampling",
+  "url": "https://www.intc.com/news-events/press-releases/detail/1783/intel-accelerates-open-infrastructure-for-the-agentic-ai-era",
+  "colour": "amber",
+  "note": "Already delivered. C: Intel's release of 12 October 2026 says 'With customer sampling underway' (read through a search excerpt on 30 December, not reopened today). Sampling means test chips are with customers; it is not sales. The alert fired only because the ledger on the main branch is out of date. No card change.",
+  "real": false
+ },
+ {
+  "date": "2027-01-01",
   "title": "AMAT: share price -46% from its 90-day high while rated Strong",
   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
   "colour": "green",
