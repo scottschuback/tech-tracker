@@ -1,5 +1,581 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "INTEL CORP: 8-K 5.02 (8-K)",
+  "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000199/intc-20261224.htm",
+  "colour": "amber",
+  "note": "F: Intel named Vishnu Gangaswamy Venkatesh as Chief Accounting Officer from 1 February 2027. Venkatesh comes from the same role at Sanmina and is due a one-time share award with a target value of about $5,000,000 to replace pay given up there. F: the CFO, Zinsner, has also held the principal accounting officer role since April 2026, when the last holder resigned it, so this fills a gap (https://www.sec.gov/Archives/edgar/data/0000050863/000005086326000083/intc-20260424.htm). Noise for technology and supply; mildly good for controls. No card change. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2027-01-01",
+  "title": "NVDA: due 2026-12-31 \u2014 Rubin CPX available end of 2026",
+  "url": "https://www.tomshardware.com/tech-industry/gc-2026-press-q-and-a-transcript",
+  "colour": "amber",
+  "note": "Marked missed. C, as reported by Tom's Hardware in its transcript of a GTC 2026 press session: Nvidia vice president Ian Buck said 'we've pulled CPX'. CPX was a chip for handling very long AI prompts; Buck said it is still a good idea and that a Groq-based rack now takes the low-latency work. No sign of availability was found by the due date. Real but limited: a product was swapped, and the main Vera Rubin chips are shipping. It adds one missed promise to the Nvidia record. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2027-01-01",
+  "title": "NVDA: due 2026-12-31 \u2014 Spectrum-X Photonics switches ship",
+  "url": "https://www.fool.com/earnings/call-transcripts/2026/11/18/nvidia-nvda-q3-2027-earnings-call-transcript/",
+  "colour": "amber",
+  "note": "Still open. C: on the Q3 FY27 call the CFO said switches with built-in optics (light instead of copper links) are in volume production, but the excerpt does not say which product line. R: TrendForce said in July that Spectrum-X units had begun shipping to select partners. No Nvidia statement that this line has shipped was found, so it is not marked delivered. Likely done but unproven; the next results call should settle it. No card change. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2027-01-01",
+  "title": "AMD: due 2026-12-31 \u2014 Helios ramps through Q4 into 2027",
+  "url": "https://singjupost.com/amd-advanced-micro-devices-q3-2026-earnings-call-transcript/",
+  "colour": "amber",
+  "note": "Still open. C: on the Q3 call AMD said Helios racks first brought in revenue in Q3 and expected a large step up in Q4. Nothing published yet shows what happened in Q4, so the due date passing is not evidence of a miss. The Q4 report, due in the coming weeks, proves or disproves it; AMD's own guide is about $17B of revenue for the quarter. No card change. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2027-01-01",
+  "title": "INTC: due 2026-12-31 \u2014 Secure an external 14A customer or pause leading-edge",
+  "url": "https://www.roic.ai/quote/INTC/transcripts/2026-year/3-quarter",
+  "colour": "amber",
+  "note": "Still open, and a real issue. C: on the 29 October call the CEO said Intel does not disclose foundry customer details as standard practice, and was encouraged by progress with several possible 14A customers (14A is its next chipmaking process, aimed at 2028 production). No filed or company source found names a committed customer, and none announces a pause. The next annual report's risk section is the place to check. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2027-01-01",
+  "title": "QCOM: due 2026-12-31 \u2014 AI200 commercially available",
+  "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/qualcomm-qcom-q4-2026-earnings-call-transcript/",
+  "colour": "amber",
+  "note": "Still open. C: Qualcomm's 17 November release offers the AI200 for evaluation by select customers through Cirrascale, which is a trial and not general sale. C: on the November call it guided to more than $650 million of data-centre revenue in the December quarter, tied to custom chips for large customers, not to the AI200. Real: the custom-chip business appears to be moving faster than Qualcomm's own AI chip. The next results call is the test. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2027-01-01",
+  "title": "MU: due 2026-12-31 \u2014 FQ1 FY27 revenue $61.5B +/- $1.5B",
+  "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+  "colour": "amber",
+  "note": "Already delivered. F: the 10-Q shows revenue of $63,613m for the quarter to 3 December, above the top of the range. C: the next-quarter guide is $68.0B, plus or minus $1.5B, already in the ledger. R: a report of the release lists $13.655 billion of customer contract deposits in the quarter; that is cash received in advance and is kept out of earnings. The alert fired only because the ledger on the main branch is out of date. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2027-01-01",
+  "title": "VRT: due 2026-12-31 \u2014 UtilityInnovation Group acquisition closes",
+  "url": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Completes-Acquisition-of-UtilityInnovation-Group/default.aspx",
+  "colour": "amber",
+  "note": "Already delivered. C: Vertiv announced completion on 27 October 2026, for about $1.45 billion upfront plus up to $1.15 billion that depends on profit targets. It adds on-site power and grid-connection controls, which matters because grid power is a limit on new data centres. The alert fired only because the ledger on the main branch is out of date. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2027-01-01",
+  "title": "RGTI: due 2026-12-31 \u2014 108-qubit C-DAC system deployed",
+  "url": "https://investors.rigetti.com/news-releases/news-release-details/rigetti-deploys-indias-largest-operational-quantum-computer-108",
+  "colour": "amber",
+  "note": "Already delivered. C: Rigetti said on 29 December that C-DAC accepted the system in Bengaluru, and it expects to book the revenue in Q4. R: press notes that no accuracy figures for this machine were given. Real and positive, but the filed order book is still shrinking and this one sale does not refill it. The alert fired only because the ledger on the main branch is out of date. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2027-01-01",
+  "title": "AMD: due 2026-12-31 \u2014 World Labs acquisition closes",
+  "url": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
+  "colour": "amber",
+  "note": "Already delivered. C: AMD announced completion on 16 November 2026. R: press citing a filing says 14,978,322 shares were issued. The cost is dilution (more shares sharing the same profit). The alert fired only because the ledger on the main branch is out of date. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2027-01-01",
+  "title": "AMAT: share price -46% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
+  "colour": "green",
+  "note": "R: share price -46% from its 90-day high while rated Strong. The tracker's last price is the 30 December close, the same as yesterday's note. F (data.json): revenue $10.4B, +53% on a year ago, operating margin 35%. Real issue: the export law covers chipmaking tools. Proves the filings view: growth and margin hold once the tool rules are written. Disproves it: lost China sales or servicing. No card change.",
+  "real": true
+ },
+ {
+  "date": "2027-01-01",
+  "title": "CDNS: share price -24% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/",
+  "colour": "green",
+  "note": "R: share price -24% from its 90-day high while rated Strong. The tracker's last price is the 30 December close, the same as yesterday's note. F (data.json): revenue $1.6B, +22%, but operating margin 26% against 32% a year ago. Proves the filings view: margin recovers while backlog ($8.2B) grows. Disproves it: margin keeps falling. No card change.",
+  "real": false
+ },
+ {
+  "date": "2027-01-01",
+  "title": "CRDO: share price -63% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
+  "colour": "green",
+  "note": "R: share price -63% from its 90-day high while rated Strong. The tracker's last price is the 30 December close, the same as yesterday's note. F (data.json): revenue $540M, +102%, but growth is slowing sharply and gross margin fell to 64% from 68%. Proves the filings view: margin steadies and sales spread across more customers. Disproves it: another margin drop, or the largest customer cutting orders. No card change.",
+  "real": true
+ },
+ {
+  "date": "2027-01-01",
+  "title": "GOOGL: share price -21% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+  "colour": "green",
+  "note": "R: share price -21% from its 90-day high while rated Strong. The tracker's last price is the 30 December close, the same as yesterday's note. F: the open item is the 8-K on stolen Gemini code. No amended filing appeared in the tracker today. Proves the filings view: an amendment limiting the loss to code. Disproves it: proof that the trained models themselves were taken, or customers leaving. No card change.",
+  "real": true
+ },
+ {
+  "date": "2027-01-01",
+  "title": "KLAC: share price -34% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
+  "colour": "green",
+  "note": "R: share price -34% from its 90-day high while rated Strong. The tracker's last price is the 30 December close, the same as yesterday's note. F (data.json): revenue $4.1B, +29%, operating margin 44%. Same real issue as AMAT: the export law and its tool rules. Proves the filings view: growth continues once the rules are written. Disproves it: the rules cut off China sales or servicing. No card change.",
+  "real": true
+ },
+ {
+  "date": "2027-01-01",
+  "title": "NVDA: share price -43% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+  "colour": "green",
+  "note": "R: share price -43% from its 90-day high while rated Strong. The tracker's last price is the 30 December close, the same as yesterday's note. R: it closed at $134.85 on 31 December, and press blamed a Singapore case over diverted chips. R: Singapore charged the reseller Megaspeed on 28 December over 576 servers; Megaspeed denies wrongdoing, and Nvidia says its visits found no diversion. R: reports of order cancellations were not confirmed. Real issue, alongside the board's own investigation. Proves the filings view: both close without large penalties. Disproves it: violations, a restatement or lost customers. No card change.",
+  "real": true
+ },
+ {
+  "date": "2027-01-01",
+  "title": "SNDK: share price -64% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
+  "colour": "green",
+  "note": "R: share price -64% from its 90-day high while rated Strong. The tracker's last price is the 30 December close, the same as yesterday's note. R: it closed at $83.77 on 31 December. F (data.json): gross margin 85% against 30% a year ago rests on flash memory prices, and stock on hand rose to 166 days from 107. Proves the filings view: prices hold and the $88.9B backlog turns into sales. Disproves it: falling prices, stock write-downs or customers renegotiating. No card change.",
+  "real": true
+ },
+ {
+  "date": "2027-01-01",
+  "title": "STRL: share price -49% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
+  "colour": "green",
+  "note": "R: share price -49% from its 90-day high while rated Strong. The tracker's last price is the 30 December close, the same as yesterday's note. F (data.json): revenue $1.6B, +127%, backlog $4.0B, +57%. No company news was searched for today. Proves the filings view: backlog keeps growing and margin holds. Disproves it: data-centre site work delayed or cancelled. No card change.",
+  "real": false
+ },
+ {
+  "date": "2027-01-01",
+  "title": "TSM: 30 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179&type=4",
+  "colour": "green",
+  "note": "F (Form 4 rows in the tracker): 33 buys worth about $0.35m in total, the latest filed on 28 December; unchanged. They look like a staff share plan (our reading, not stated by the company). Proves it matters: larger open-market buys by senior officers. Disproves it: a filing confirming a share plan. Noise; no card change.",
+  "real": false
+ },
+ {
+  "date": "2027-01-01",
+  "title": "Certain Semiconductor Devices, Products Containing Same, and Components Thereof II; Notice of Institution of Investigation",
+  "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26608/certain-semiconductor-devices-products-containing-same-and-components-thereof-ii-notice-of",
+  "colour": "green",
+  "note": "F: the US International Trade Commission opened a patent case brought by Tower Semiconductor; the Commission's notice names GlobalFoundries companies as respondents (https://www.usitc.gov/secretary/fed_reg_notices/337/337_1535_notice12292026sgl.pdf). This body can ban imports. It answers an earlier case GlobalFoundries brought against Tower. Worth watching, because both make specialist chips; an opened case is not a finding. The tracker coloured this green. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2027-01-01",
+  "title": "Not in the tracker feed: chip export law (S. 6088) reported in force from 1 January",
+  "url": "https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature",
+  "colour": "amber",
+  "note": "R: several outlets say the Export Controls Modernization Act took effect on 1 January without the President's signature; one analysis expects 2 January. No public law number was found, so the exact date is not settled. R: rules on chipmaking tools are due about 150 days later. R: China promised countermeasures but has announced none; Reuters reported it is weighing wider rare earth limits. Real issue for NVDA, AMD, AMAT, KLAC, LRCX and ASML. Next step: confirm the law number, then review those cards. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-31",
+  "title": "SK hynix Inc.: 6-K (FORM 6-K)",
+  "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm",
+  "colour": "green",
+  "note": "F: SK hynix's board decided on 30 December to buy DUV scanners (machines that print chip patterns with deep ultraviolet light) from ASML for about 9.31 trillion won, roughly 5.3% of its total assets at the end of 2025. The scheduled date is 31 December 2028, and the stated aim is to secure equipment for memory production. R: press puts the contract at about EUR 6.53bn, paid in instalments as machines arrive (https://www.vlsi.kr/en/skhynix-asml-duv-scanner-9-3-trillion-en/). Real issue: it backs ASML's order position, and it also means more memory supply later, which matters for memory prices at SKHY, MU and SNDK. Added to the promise ledger. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Notice of Removal of Designated Chinese Military Company",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26493/notice-of-removal-of-designated-chinese-military-company",
+  "colour": "green",
+  "note": "F: the Pentagon removed ChangXin Memory (CXMT), a Chinese maker of DRAM memory chips, from its list of Chinese military companies. The notice says this follows an appeals court ruling of 18 August in a case brought by Hesai, and that the company can be listed again on other grounds. R: Commerce Department export controls still apply, and a federal purchasing limit naming CXMT still starts in December 2027 (https://www.eweek.com/news/cxmt-pentagon-list-procurement-restrictions/). R: press tied falls in Micron shares to the news; MU closed at $698.22 on 30 December against $746.26 on 28 December. Real but limited: a rival for MU and SKHY loses one stigma, not its limits on buying tools. The tracker coloured this green. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Securing the United States Bulk-Power System",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system",
+  "colour": "green",
+  "note": "F: the Energy Department proposes a process to review deals for foreign-made equipment used in the high-voltage power grid, following an executive order of 26 August 2026. R: law firms say it covers items such as large transformers, grid inverters and battery storage, is a case-by-case review and not a ban, and does not settle whether data-centre backup power is included (https://www.hklaw.com/en/insights/publications/2026/12/doe-proposes-rule-to-secure-the-us-bulk-power-system). Real issue if made final: grid equipment is already a limit on new data centres, and reviews could slow imports. It is only a proposal today. The tracker coloured this green. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-31",
+  "title": "AMAT: share price -46% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
+  "colour": "green",
+  "note": "R: share price -46% from its 90-day high, on the 30 December close of $291.13 ($303.99 on 28 December, the price behind the last two notes). R: chip shares fell on 30 December ahead of the export law and after Federal Reserve minutes pointed to higher interest rates (https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/). No new filing. The bill adds licence rules for chipmaking tools and for servicing them in China. Proves the filings view: growth and margin hold once the tool rules are applied. Disproves it: lost China sales or servicing, or chipmakers cutting spending. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-31",
+  "title": "CDNS: share price -24% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/",
+  "colour": "green",
+  "note": "R: share price -24% from its 90-day high, on the 30 December close of $272.15 ($278.42 on 28 December, the price behind the last two notes). No new filing, and no search was made for company news today. F (10-Q filed 2026-10-28, from data.json): operating profit grew 1% on revenue growth of 22%, still the point to watch. Proves the filings view: profit grows in line with revenue again. Disproves it: lost China sales or weaker margins. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-31",
+  "title": "CRDO: share price -63% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
+  "colour": "green",
+  "note": "R: share price -63% from its 90-day high, on the 30 December close of $88.23 ($93.34 on 28 December, the price behind the last two notes). No new filing and no company news found. The open issue is dependence on one customer, reported at 51% of last quarter's sales. Proves the filings view: margin steadies and more customers share the growth. Disproves it: another margin drop, or that customer cutting orders. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-31",
+  "title": "GOOGL: share price -21% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+  "colour": "green",
+  "note": "R: share price -21% from its 90-day high, on the 30 December close of $282.05 ($290.16 on 28 December, the price behind the last two notes). What changed: the 8-K on stolen Gemini 4 code, noted yesterday. No amended filing was found today, and whether model weights (the trained numbers that make a model work) were taken is still not stated. F (10-Q filed 2026-10-29, from data.json): revenue $127.6bn for the quarter to 2026-09-30, +25% on a year ago. Proves the filings view: an amendment limiting the loss to code, with cloud growth intact. Disproves it: weights confirmed stolen, or customers leaving. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-31",
+  "title": "KLAC: share price -34% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
+  "colour": "green",
+  "note": "R: share price -34% from its 90-day high, on the 30 December close of $137.29 ($141.76 on 28 December, the price behind the last two notes). No new filing. Same open issue as AMAT: the export bill covers chipmaking tools and servicing. Proves the filings view: growth continues once the tool rules are applied. Disproves it: the rules cut off China sales or servicing. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-31",
+  "title": "NVDA: share price -43% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+  "colour": "green",
+  "note": "R: share price -43% from its 90-day high, on the 30 December close of $136.67 ($141.85 on 28 December, the price behind the last two notes). No new filing. F (10-Q filed 2026-12-09): the board's independent investigation, begun 8 November, is also reviewing possible breaches of export rules; no conclusion was found today. The export law is the second real issue. Proves the filings view: the investigation closes without large penalties and the control weaknesses are fixed. Disproves it: violations found, a restatement, or lost customers. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-31",
+  "title": "SNDK: share price -64% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
+  "colour": "green",
+  "note": "R: share price -64% from its 90-day high, on the 30 December close of $85.55 ($87.70 on 28 December, the price behind the last two notes). No new filing. R: a search summary of market reports cites worry that memory price rises are slowing. F (from data.json): gross margin of 85.0% rests on flash memory prices, which can reverse. Proves the filings view: prices hold and the filed backlog of $88.9bn turns into sales. Disproves it: falling prices, stock write-downs, or customers renegotiating. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-31",
+  "title": "STRL: share price -49% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
+  "colour": "green",
+  "note": "R: share price -49% from its 90-day high, on the 30 December close of $285.62 ($290.32 on 28 December, the price behind the last two notes). R: a director, B. Andrew Rose, bought 1,000 shares at $296.61 on 23 December, per press reports of the Form 4 (https://kalkine.com/news/announcements/director-andrew-buys-1000-sterling-infrastructure-shares-at-29661). That is small and does not change the business. Proves the filings view: backlog keeps growing and margin holds. Disproves it: data-centre site work delayed or cancelled. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-31",
+  "title": "TSM: 30 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179&type=4",
+  "colour": "green",
+  "note": "F (Form 4 rows in the tracker): 33 buys worth about $0.35m in total, unchanged; the latest was filed on 28 December. Most are tiny and look like a staff share plan (our reading, not stated by the company). Proves it matters: larger open-market buys by senior officers. Disproves it: a filing confirming a share plan. Noise; no card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Not in the tracker feed: chip export bill (S. 6088) due to become law on 1 January",
+  "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+  "colour": "amber",
+  "note": "R: CBS says the bill becomes law on Friday 1 January without the President's signature; another outlet says 2 January. No veto was found. F (final bill text, https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm): it sets licence rules, with refusal as the default, for tools sent to covered Chinese factories, and defines servicing broadly to include remote updates and repairs. R: China has promised countermeasures. Real issue for NVDA, AMD, AMAT, KLAC, LRCX and ASML. Next step: confirm it is law, then review the cards. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Alphabet Inc.: 8-K 1.05 (8-K)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+  "colour": "red",
+  "note": "F: Alphabet reported a cyber incident it judges material. On 24 and 25 December an attacker used a weakness involving an employee credential (a staff login) to enter a separate cloud test environment, and copied code from versions of two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. F: access is blocked, and it sees no sign of tampering, insider help, or access to customer, user or training data. R: the filing gives no loss estimate and does not say whether model weights (the trained numbers that make a model work) were taken (https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html). R: the FBI is investigating, and shares closed 1.6% lower at $285.55 on 29 December. Real issue: stolen code could narrow Google's technical lead, but nothing so far points to its TPU chips, chip supply or cloud backlog. No card change proposed. Proves it serious: an amended 8-K saying weights or other systems were taken, or customers leaving. Disproves it: an amendment limiting the loss to code. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "DMINT, Inc.  (CIK 0001996450): 'liquid cooling' in a S-1/A",
+  "url": "https://www.sec.gov/Archives/edgar/data/1996450/000118518526006261/dmints1a2121626.htm",
+  "colour": "amber",
+  "note": "F: DMINT is a small Bitcoin miner in Selmer, Tennessee, being spun out of The OLB Group and seeking a Nasdaq listing (DMNT). It wants to add AI hosting; the 'liquid cooling' match is a planned hall of about 10 MW, not a product. F: it says it has 'no binding customer contracts for AI or HPC hosting capacity', and that the build costs far more than this offering raises. Not found: the auditor's report and audited revenue. R: one summary tags it 'going concern' (doubt it can keep trading), unconfirmed. Noise: no supply position in the AI chain. Not proposed for the watchlist; no card change. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Elong Power Holding Ltd.  (ELPW)  (CIK 0002015691): 'liquid cooling' in a F-1",
+  "url": "https://www.sec.gov/Archives/edgar/data/2015691/000149315226058548/formf-1.htm",
+  "colour": "amber",
+  "note": "F: Elong Power sells battery storage units that use liquid cooling; that is the match, not chip or server cooling. R: it seeks to sell up to 10,294,685 shares at an assumed $0.7771 each, with warrants (rights to buy more shares) that could add up to 205,893,701 shares (https://kalkine.com/news/announcements/elong-power-files-f-1-for-up-to-10294685-class-a-shares). R: it has disclosed substantial doubt about staying in business, and has done three reverse splits in about a year. Noise: heavy dilution and no supply position in the AI chip chain. Not proposed for the watchlist; no card change. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Z Squared Inc.  (ZSQR)  (CIK 0001759186): 'liquid cooling' in a S-1/A",
+  "url": "https://www.sec.gov/Archives/edgar/data/1759186/000118518526006276/zsquareds1a1122926.htm",
+  "colour": "amber",
+  "note": "F: this is the amended version of the Z Squared S-1 noted on 29 December. It still registers existing holders' shares for resale, up to 2,411,650, and the company gets no money from those sales. No new business facts were found in it. Noise: same view as yesterday. Not proposed for the watchlist; no card change. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2026-12-30",
+  "title": "AMAT: share price -44% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
+  "colour": "green",
+  "note": "R: share price -44% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. The open issue is the chip export bill (S. 6088), reported to become law on 1 January, which covers chipmaking tools and their servicing. Proves the filings view: growth and margin hold once the tool rules are written. Disproves it: lost China sales or servicing, or chipmakers cutting spending. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "CDNS: share price -23% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/",
+  "colour": "green",
+  "note": "R: share price -23% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. F (10-Q filed 2026-10-28, from data.json): operating profit grew 1% on revenue growth of 22%, which stays the point to watch. Proves the filings view: profit grows in line with revenue again. Disproves it: lost China sales or weaker margins. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-30",
+  "title": "CRDO: share price -61% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
+  "colour": "green",
+  "note": "R: share price -61% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. The open issue is dependence on one customer, reported at 51% of last quarter's sales. Proves the filings view: margin steadies and more customers share the growth. Disproves it: another margin drop, or that customer cutting orders. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "KLAC: share price -31% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
+  "colour": "green",
+  "note": "R: share price -31% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. Same open issue as AMAT: the export bill covers chipmaking tools. Proves the filings view: growth continues after the tool rules are written. Disproves it: the rules cut off China sales or servicing. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "NVDA: share price -41% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+  "colour": "green",
+  "note": "R: share price -41% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing, and one search found nothing dated today on its internal export investigation. That and the export bill remain the real issues. Proves the filings view: the investigation closes without large penalties and the control weaknesses are fixed. Disproves it: violations found, a restatement, or lost customers. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "SNDK: share price -63% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
+  "colour": "green",
+  "note": "R: share price -63% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. F (from data.json): gross margin of 85.0% rests on flash memory prices, which can reverse. Proves the filings view: prices hold and the filed backlog of $88.9bn turns into sales. Disproves it: falling prices, stock write-downs, or customers renegotiating. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "STRL: share price -48% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
+  "colour": "green",
+  "note": "R: share price -48% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. F (from data.json): backlog was $4.0bn, +57% on a year ago. Proves the filings view: backlog keeps growing and margin holds. Disproves it: data-centre site work delayed or cancelled. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-30",
+  "title": "TSM: 30 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179&type=4",
+  "colour": "green",
+  "note": "F (Form 4 rows in the tracker): 33 buys worth about $0.35m in total, unchanged from yesterday; no new purchase has been filed since. Most are tiny and look like a staff share plan (our reading, not stated by the company). Proves it matters: larger open-market buys by senior officers. Disproves it: a filing confirming a share plan. Noise; no card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Not in the tracker feed: INTC promise on Crescent Island sampling marked delivered",
+  "url": "https://www.intc.com/news-events/press-releases/detail/1783/intel-accelerates-open-infrastructure-for-the-agentic-ai-era",
+  "colour": "green",
+  "note": "C: an Intel release of 12 October says 'With customer sampling underway' about its GPU D-series, the chip formerly code-named Crescent Island. That proves the promise due 31 December, so the ledger is now marked delivered; earlier notes had only press reports. Real issue: customers now have test chips, but samples are not sales. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Not in the tracker feed: chip export bill (S. 6088) still reported to become law on 1 January",
+  "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+  "colour": "amber",
+  "note": "R: no signing or veto was found today. The President has said he will not sign but will let it become law; one report gives 1 January. Real issue for NVDA, AMD, AMAT, KLAC, LRCX and ASML. No card change until it is law. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Z Squared Inc.  (ZSQR)  (CIK 0001759186): 'liquid cooling' in a S-1",
+  "url": "https://www.sec.gov/Archives/edgar/data/1759186/000118518526006231/zsquareds1122326.htm",
+  "colour": "amber",
+  "note": "F: Z Squared, a former Dogecoin miner now moving into AI data centres, registered existing holders' shares for resale; it gets no money from those sales. The 'liquid cooling' match is a risk warning that AI hosting may need costly refits, not a cooling product. F (10-Q to 2026-09-30, https://www.sec.gov/Archives/edgar/data/1759186/000143774926038081/zsqr20260930_10q.htm): quarterly revenue was $7,646 and the net loss $117.1m, of which $106.9m was a goodwill write-down (paying more for a business than it now looks worth). The 2025 audit report carried a going-concern warning (doubt it could keep trading); management now says that doubt is gone. R: an amended S-1 followed on 29 December. Noise: no supply position in the AI chain. Not proposed for the watchlist; no card change. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2026-12-29",
+  "title": "SK hynix: 6-K, cash for an outside AI and chip fund",
+  "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526508936/d157104d6k.htm",
+  "colour": "green",
+  "note": "F: on 23 December the board approved a cash contribution to an outside AI and semiconductor fund, paid during 2027; the filing says the amount and timing may change. R: the amount is reported as 13.4 trillion won, about $10bn, in quarterly payments (https://kalkine.com/news/announcements/sk-hynix-approves-10-billion-ai-fund-contribution). R: the company says factory spending goes ahead separately. Real for cash use, but no sign of a change in memory supply or technology. What the fund will buy is not decided. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Not in the tracker feed: RIGETTI delivers the 108-qubit C-DAC system in India",
+  "url": "https://investors.rigetti.com/news-releases/news-release-details/rigetti-deploys-indias-largest-operational-quantum-computer-108",
+  "colour": "green",
+  "note": "C (release, 29 December): India's C-DAC has accepted the 108-qubit system installed at its Bengaluru data centre. This proves the promise due 31 December, so the ledger is now marked delivered. C: the order is worth $8.4m, Rigetti expects to book it in Q4 2026, and it repeated its outlook of about $20m revenue for 2026; it warns the amount or timing could still change at the year-end audit. Real issue: a system working at a customer's site is technical proof. It is one order, not yet steady demand. No card change proposed until the Q4 report shows the revenue. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Not in the tracker feed: chip export bill (S. 6088) still on course to become law on 1 January",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+  "colour": "amber",
+  "note": "R: no signing or veto was found today, so yesterday's reading stands: it becomes law on 1 January without a signature. R: chip shares fell again on 29 December, with Micron and Nvidia named as leading the drop; press links it to the bill and to US strikes on Cuba. The share moves are noise; the bill is the real issue for NVDA, AMD, AMAT, KLAC, LRCX and ASML. No card change until it is law. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Company guidance file brought up to date (NVDA, AMD, AVGO, TSM, ASML)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+  "colour": "green",
+  "note": "The tracker was still comparing these five companies with guidance for quarters already reported. That made the Nvidia card say sales were expected to fall 7%. C (release, 17 November): Nvidia expects $130.0bn for Q4 FY27, plus or minus 3%; R: that quarter has an extra week. C (release, 3 November, https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results): AMD expects about $17bn for Q4 2026, plus or minus 3%. AVGO, TSM and ASML use the releases already in the promise ledger. The cards change only when this work reaches the main branch and the daily run repeats. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-29",
+  "title": "AMAT: share price -44% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
+  "colour": "green",
+  "note": "R: share price -44% from its 90-day high, on the 28 December close (+2.2% on the day). F (10-K filed 2026-12-11, from data.json): revenue $10.4bn for the quarter to 2026-10-25, +53% on a year ago; operating profit $3.7bn, +114%. The export bill covers chipmaking tools and their servicing and is expected to become law on 1 January. Proves the filings view: growth and margin hold after the tool rules are written. Disproves it: the rules cut off China sales or servicing, or chipmakers cut spending. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-29",
+  "title": "CDNS: share price -23% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/",
+  "colour": "green",
+  "note": "R: share price -23% from its 90-day high, on the 28 December close (-0.4% on the day). F (10-Q filed 2026-10-28, from data.json): revenue $1.6bn for the quarter to 2026-09-30, +22% on a year ago; operating profit $429m, +1%. Operating profit is barely growing while revenue grows, which is the filed point to watch. No fresh company news was found. Proves the filings view: profit grows in line with revenue again. Disproves it: lost China sales, or customers replacing its design software with AI tools. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-29",
+  "title": "CRDO: share price -61% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
+  "colour": "green",
+  "note": "R: share price -61% from its 90-day high, on the 28 December close (-0.9% on the day). F (10-Q filed 2026-12-02, from data.json): revenue $540m for the quarter to 2026-10-31, +102% on a year ago; operating profit $144m, +83%. R: one customer was 51% of sales in that quarter, up from 16% a year earlier (https://fourweekmba.com/credo-stock-crdo-one-customer-51-percent-of-sales-up-from-16-percent). Gross margin fell from 67.5% to 63.9%. Proves the filings view: margin steadies and more customers share the growth. Disproves it: another margin drop, or that customer cutting orders. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-29",
+  "title": "KLAC: share price -31% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
+  "colour": "green",
+  "note": "R: share price -31% from its 90-day high, on the 28 December close (+2.3% on the day). F (10-Q filed 2026-10-29, from data.json): revenue $4.1bn for the quarter to 2026-09-30, +29% on a year ago; operating profit $1.8bn, +39%. Same cause as AMAT: the export bill covers chipmaking tools. Proves the filings view: growth continues after the tool rules are written. Disproves it: the rules cut off China sales or servicing, or new factories are delayed. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-29",
+  "title": "NVDA: share price -41% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+  "colour": "green",
+  "note": "R: share price -41% from its 90-day high, on the 28 December close (+0.0% on the day). F (10-Q filed 2026-12-09, from data.json): revenue $115.8bn for the quarter to 2026-10-25, +103% on a year ago; operating profit $77.5bn, +115%. The board's export investigation and the control weaknesses remain open; no conclusion was found today. Proves the filings view: the investigation closes without penalties and the weaknesses are fixed. Disproves it: violations found, a restatement, or lost customers. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-29",
+  "title": "SNDK: share price -63% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
+  "colour": "green",
+  "note": "R: share price -63% from its 90-day high, on the 28 December close (+0.3% on the day). F (10-Q filed 2026-10-30, from data.json): revenue $11.0bn for the quarter to 2026-10-02, +378% on a year ago; operating profit $8.8bn, +4889%. Gross margin of 85.0% rests on flash memory prices, which can reverse. Proves the filings view: prices hold and the filed backlog of $88.9bn turns into sales. Disproves it: falling prices, stock write-downs, or customers renegotiating. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-29",
+  "title": "STRL: share price -48% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
+  "colour": "green",
+  "note": "R: share price -48% from its 90-day high, on the 28 December close (-0.9% on the day). F (10-Q filed 2026-10-29, from data.json): revenue $1.6bn for the quarter to 2026-09-30, +127% on a year ago; operating profit $307m, +145%. Backlog was $4.0bn, +57% on a year ago. No fresh company news was found. Proves the filings view: backlog keeps growing and margin holds. Disproves it: data-centre site work delayed or cancelled. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-29",
+  "title": "TSM: 30 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179&type=4",
+  "colour": "green",
+  "note": "F (Form 4 rows in the tracker): 33 buys worth about $0.35m in total. New since yesterday: Yuan Lipen bought 1,000 more shares, filed 28 December, after 1,000 filed 23 December. Most of the rest are tiny same-day, same-price buys that look like a staff share plan (our reading, not stated by the company). Proves it matters: larger open-market buys by senior officers. Disproves it: a filing confirming a share plan. Noise; no card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Not in the tracker feed: President now says he will not sign the chip export bill (S. 6088) but will let it become law",
+  "url": "https://qz.com/trump-sign-ai-chip-export-bill-become-law-122826",
+  "colour": "amber",
+  "note": "R: on 27 December the President posted that he will not sign S. 6088 but will let it become law, reversing his 24 December promise to sign. R: the bill was presented to him on 21 December, and AP and NBC say it becomes law on 1 January if he neither signs nor vetoes it. This settles the unconfirmed deadline in the 27 December note. The enrolled bill text (govinfo excerpts, https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html) gives Commerce 90 days from enactment to list key chipmaking equipment and 150 days to issue countrywide controls on it, including licences for servicing listed factories. Real issue: NVDA and AMD on chips; AMAT, KLAC, LRCX and ASML on tools and on servicing. No card change until it is law. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Not in the tracker feed: US-China trade truce measures reported extended to 10 July 2027 (corrects 25 December note)",
+  "url": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm",
+  "colour": "amber",
+  "note": "R: China's Commerce Ministry is reported to have confirmed on 24 December that agreed truce measures stay in place for six more months, to 10 July 2027. Our 25 December note said the pause on earlier rare earth controls ends on 10 January 2027; that date looks out of date. R: the new chip curbs sit outside the deal, and Beijing still promises countermeasures without naming them. Real issue for rare earth supply to toolmakers, but the near-term cliff looks smaller. No card change. Read through search excerpts, not full documents.",
+  "real": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "APPLIED MATERIALS: auditor's critical audit matter in the FY2026 10-K (follow-up to 24 December)",
+  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+  "colour": "amber",
+  "note": "F (10-K excerpts): KPMG names a critical audit matter (an area the auditor found hardest to check): whether it gathered enough evidence over revenue, because there are many revenue streams with separate processes. It is essentially the same matter as last year, and KPMG says it does not alter its opinion on the accounts. This names the item left open on 24 December. Still to be read in full: the wording of the opinions on the accounts and on internal controls, and whether there is any second matter. Noise: a repeat matter. No card change. Read through search excerpts, not full documents.",
+  "real": false
+ },
+ {
+  "date": "2026-12-28",
+  "title": "AMAT: share price -45% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
+  "colour": "green",
+  "note": "R: share price -45% from its 90-day high, on the 24 December close (the latest stored price). F (10-K filed 2026-12-11, from data.json): revenue $10.4bn for the quarter to 2026-10-25, +53% on a year ago; operating profit $3.7bn, +114%. The export bill covers chipmaking tools and their servicing, and is now expected to become law on 1 January (see today's note). R: about -2% before Monday's open; no close found. Proves the filings view: growth and gross margin hold after the new tool rules are written. Disproves it: the rules cut off China tool sales or servicing, or chipmakers cut spending. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "CDNS: share price -22% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/",
+  "colour": "green",
+  "note": "R: share price -22% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-10-28, from data.json): revenue $1.6bn for the quarter to 2026-09-30, +22% on a year ago; operating profit $429m, +1%. No company news was looked up today. Noise until a filing shows lost sales. Proves the filings view: operating profit grows in line with revenue again. Disproves it: lost China sales, or customers replacing its design software with AI tools. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-28",
+  "title": "CRDO: share price -61% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
+  "colour": "green",
+  "note": "R: share price -61% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-12-02, from data.json): revenue $540m for the quarter to 2026-10-31, +102% on a year ago; operating profit $144m, +83%. The filed gross margin fell from 67.5% to 63.9%, and stock on hand rose 164%. Reliance on a few large customers stays the real risk. Proves the filings view: gross margin steadies and more customers share the growth. Disproves it: another margin drop, or a large customer cutting orders. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "KLAC: share price -33% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
+  "colour": "green",
+  "note": "R: share price -33% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-10-29, from data.json): revenue $4.1bn for the quarter to 2026-09-30, +29% on a year ago; operating profit $1.8bn, +39%. Same cause as AMAT: the export bill covers chipmaking tools and is now expected to become law on 1 January. R: about -2% before Monday's open; no close found. Proves the filings view: growth continues after the new tool rules are written. Disproves it: the rules cut off China tool sales or servicing, or new factories are delayed. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "NVDA: share price -41% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+  "colour": "green",
+  "note": "R: share price -41% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-12-09, from data.json): revenue $115.8bn for the quarter to 2026-10-25, +103% on a year ago; operating profit $77.5bn, +115%. The board's export investigation and the control weaknesses remain open; no conclusion was found today. The bill also tightens chip limits. R: between 2% and 3% lower before Monday's open; no close found. Proves the filings view: the investigation closes without export penalties and the weaknesses are fixed. Disproves it: violations found, a restatement, or lost customers. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "SNDK: share price -63% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
+  "colour": "green",
+  "note": "R: share price -63% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-10-30, from data.json): revenue $11.0bn for the quarter to 2026-10-02, +378% on a year ago; operating profit $8.8bn, +4889%. The filed gross margin of 85.0% rests on flash memory prices, which TrendForce forecast on 19 November would fall in 2027 (R, see the 27 December note). R: about -3% before Monday's open; no close found. Proves the filings view: prices hold and the filed backlog turns into sales. Disproves it: falling prices, stock write-downs, or customers renegotiating. No card change.",
+  "real": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "STRL: share price -48% from its 90-day high while rated Strong",
+  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
+  "colour": "green",
+  "note": "R: share price -48% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-10-29, from data.json): revenue $1.6bn for the quarter to 2026-09-30, +127% on a year ago; operating profit $307m, +145%. No company news was looked up today. F: backlog $4.0bn, +57% on a year ago. Noise on the filed numbers. Proves the filings view: backlog keeps growing and margin holds. Disproves it: data-centre site work delayed or cancelled. No card change.",
+  "real": false
+ },
+ {
+  "date": "2026-12-28",
+  "title": "TSM: 30 insiders bought shares in the last 30 days",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179&type=4",
+  "colour": "green",
+  "note": "F (Form 4 rows in the tracker): 32 buys worth about $0.29m in total, the latest filed 23 December; unchanged since yesterday. They look like a staff share plan (our reading, not stated by the company). Proves it matters: larger open-market buys by senior officers. Disproves it: a filing confirming a share plan. Noise; no card change.",
+  "real": false
+ },
+ {
   "date": "2026-12-27",
   "title": "Not in the tracker feed: chip export bill (S. 6088) still not reported as signed",
   "url": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm",
@@ -865,7 +1441,7 @@
  },
  {
   "date": "2026-12-17",
-  "title": "Broadcom Inc.: 10-K (10-K) — auditor's report",
+  "title": "Broadcom Inc.: 10-K (10-K) \u2014 auditor's report",
   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
   "colour": "green",
   "note": "The 10-K for the year to 1 Nov 2026 (filed 16 Dec) could not be opened: www.sec.gov is blocked by this session's network settings. So the auditor's opinion, critical audit matters, internal-control opinion and any auditor change are still OUTSTANDING, not settled. F (data.json): full-year revenue $106.5B (up from $63.9B), Q4 revenue $35.4B, operating income $19.4B, net income $15.7B; investment losses of $0.2B mean true earnings ($15.9B) are slightly above reported. Must be read in the next run that can reach sec.gov.",
@@ -985,7 +1561,7 @@
  },
  {
   "date": "2026-12-16",
-  "title": "AVGO: due 2026-12-15 — Q4 FY26 AI revenue $21.7B",
+  "title": "AVGO: due 2026-12-15 \u2014 Q4 FY26 AI revenue $21.7B",
   "url": "",
   "colour": "amber",
   "note": "The source could not be opened in this run: this session's network policy blocks www.sec.gov, www.federalregister.gov and Broadcom's investor site. Broadcom reported Q4 FY26 on 9 Dec 2026 (8-K exhibit: https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm). R: press reports say AI revenue came in above the $21.7B target, but the company figure is not yet read here, so the promise stays open. Next run: read the 8-K exhibit and mark delivered or missed. Noise for the share price until then; no card change.",
@@ -2833,7 +3409,7 @@
  },
  {
   "date": "2026-12-01",
-  "title": "NVDA: due 2026-11-30 — Q3 FY27 revenue $108.0B +/-2%",
+  "title": "NVDA: due 2026-11-30 \u2014 Q3 FY27 revenue $108.0B +/-2%",
   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
   "colour": "amber",
   "note": "F: NVIDIA filed 8-Ks on 2026-11-12 and 2026-11-23 under item 5.02 (an officer leaving or being appointed). This run could not open sec.gov or company sites (blocked by the session's network settings), so the source was not read. R: press reports Q3 FY27 revenue of $115.8B, above the $108.0B +/-2% guide, and a CEO change; neither is confirmed from the filing here. Promise left open until the 10-Q or results 8-K is read. The two 5.02 8-Ks may be a real issue (leadership), so read them first.",
@@ -2841,7 +3417,7 @@
  },
  {
   "date": "2026-12-01",
-  "title": "DELL: due 2026-11-30 — Q3 FY27 revenue $49.0B",
+  "title": "DELL: due 2026-11-30 \u2014 Q3 FY27 revenue $49.0B",
   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm",
   "colour": "amber",
   "note": "F: Dell filed a results 8-K (items 2.02, 9.01) on 2026-11-24. This run could not open sec.gov or company sites (blocked by the session's network settings), so the source was not read. The Q3 FY27 revenue figure is therefore unchecked against the $49.0B promise. Left open; mark it once the 8-K or 10-Q is read. Last filed quarter (to 2026-07-31) revenue was $47.0B.",
@@ -3089,7 +3665,7 @@
  },
  {
   "date": "2026-11-30",
-  "title": "SNDK: due 2026-11-15 — FQ1 FY27 revenue $10.30-10.80B",
+  "title": "SNDK: due 2026-11-15 \u2014 FQ1 FY27 revenue $10.30-10.80B",
   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/0001628280-26-068601-index.htm",
   "colour": "amber",
   "note": "F: The filing for the period to 2026-10-02 reports revenue $11,031.0m (tracker figure, checked against the filing text), against the $10.30-10.80B guide (C). Marked delivered in the promise ledger. No card change.",
@@ -3097,7 +3673,7 @@
  },
  {
   "date": "2026-11-30",
-  "title": "SMCI: due 2026-11-15 — Q1 FY27 net sales $14.5-15.5B",
+  "title": "SMCI: due 2026-11-15 \u2014 Q1 FY27 net sales $14.5-15.5B",
   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/0001375365-26-000027-index.htm",
   "colour": "amber",
   "note": "F: The filing for the period to 2026-09-30 reports revenue $19,945.8m (tracker figure, checked against the filing text), against the $14.5-15.5B guide (C). Marked delivered in the promise ledger. No card change.",
@@ -3105,7 +3681,7 @@
  },
  {
   "date": "2026-11-30",
-  "title": "QCOM: due 2026-11-15 — Q4 FY26 revenue $9.7-10.5B",
+  "title": "QCOM: due 2026-11-15 \u2014 Q4 FY26 revenue $9.7-10.5B",
   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/0000804328-26-000128-index.htm",
   "colour": "amber",
   "note": "F: The filing for the period to 2026-09-27 reports revenue $10,322.0m (tracker figure: Q4 worked out as the full year in the 10-K less the first nine months), against the $9.7-10.5B guide (C). Marked delivered in the promise ledger. No card change.",
@@ -3113,7 +3689,7 @@
  },
  {
   "date": "2026-11-30",
-  "title": "TER: due 2026-11-15 — Q3 2026 revenue $1,200-1,300M",
+  "title": "TER: due 2026-11-15 \u2014 Q3 2026 revenue $1,200-1,300M",
   "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526441091/0001193125-26-441091-index.htm",
   "colour": "amber",
   "note": "F: The filing for the period to 2026-09-27 reports revenue $1,306.0m (tracker figure, checked against the filing text), against the $1,200-1,300M guide (C). Marked delivered in the promise ledger. No card change.",
@@ -3121,7 +3697,7 @@
  },
  {
   "date": "2026-11-30",
-  "title": "VRT: due 2026-11-15 — Q3 2026 net sales $3,650-3,850M",
+  "title": "VRT: due 2026-11-15 \u2014 Q3 2026 net sales $3,650-3,850M",
   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/0001628280-26-067893-index.htm",
   "colour": "amber",
   "note": "F: The filing for the period to 2026-09-30 reports revenue $4,312.8m (tracker figure, checked against the filing text), against the $3,650-3,850M guide (C). Marked delivered in the promise ledger. No card change.",
@@ -3153,7 +3729,7 @@
  },
  {
   "date": "2026-11-29",
-  "title": "SNDK: due 2026-11-15 — FQ1 FY27 revenue $10.30-10.80B",
+  "title": "SNDK: due 2026-11-15 \u2014 FQ1 FY27 revenue $10.30-10.80B",
   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
   "colour": "amber",
   "note": "F: The 10-Q for the quarter to 2 Oct 2026 reports revenue $11,031m, above the top of the $10.30-10.80B guide (C). Marked delivered. Growth is mainly NAND price, not volume (see reasons.yaml), so it says more about the memory cycle than about share gains. No card change.",
@@ -3161,7 +3737,7 @@
  },
  {
   "date": "2026-11-29",
-  "title": "SMCI: due 2026-11-15 — Q1 FY27 net sales $14.5-15.5B",
+  "title": "SMCI: due 2026-11-15 \u2014 Q1 FY27 net sales $14.5-15.5B",
   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm",
   "colour": "amber",
   "note": "F: The 10-Q for the quarter to 30 Sep 2026 reports net sales $19,946m, far above the $14.5-15.5B guide (C). Marked delivered. Caution: the same quarter tripped the 'operating cash flow under 70% of profit' check and the IT-controls material weakness is still an open promise, so sales are strong but cash and controls are not yet proven. No card change.",
@@ -3169,7 +3745,7 @@
  },
  {
   "date": "2026-11-29",
-  "title": "QCOM: due 2026-11-15 — Q4 FY26 revenue $9.7-10.5B",
+  "title": "QCOM: due 2026-11-15 \u2014 Q4 FY26 revenue $9.7-10.5B",
   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
   "colour": "amber",
   "note": "F: The FY26 10-K implies Q4 revenue $10,322m (full year less the first nine months, computed by the tracker), inside the $9.7-10.5B guide (C). Marked delivered. Revenue is still down 8% on a year ago and the data-centre (AI200) promise is the one that matters for this tracker. No card change.",
@@ -3177,7 +3753,7 @@
  },
  {
   "date": "2026-11-29",
-  "title": "TER: due 2026-11-15 — Q3 2026 revenue $1,200-1,300M",
+  "title": "TER: due 2026-11-15 \u2014 Q3 2026 revenue $1,200-1,300M",
   "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526441091/ter-20260927.htm",
   "colour": "amber",
   "note": "F: The 10-Q for the quarter to 27 Sep 2026 reports revenue $1,306.0m, just above the $1,200-1,300M guide (C). Marked delivered. Revenue was flat on the prior quarter ($1,329.0m), so AI test demand is holding rather than accelerating. No card change.",
@@ -3185,7 +3761,7 @@
  },
  {
   "date": "2026-11-29",
-  "title": "VRT: due 2026-11-15 — Q3 2026 net sales $3,650-3,850M",
+  "title": "VRT: due 2026-11-15 \u2014 Q3 2026 net sales $3,650-3,850M",
   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/",
   "colour": "amber",
   "note": "F: The 10-Q for the quarter to 30 Sep 2026 reports net sales $4,312.8m, well above the $3,650-3,850M guide (C) and +61% on a year ago. Marked delivered. Strong evidence of data-centre power and cooling demand. No card change.",
@@ -5033,7 +5609,7 @@
  },
  {
   "date": "2026-11-17",
-  "title": "SNDK: due 2026-11-15 — FQ1 FY27 revenue $10.30-10.80B",
+  "title": "SNDK: due 2026-11-15 \u2014 FQ1 FY27 revenue $10.30-10.80B",
   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
   "colour": "amber",
   "note": "Delivered, above the range. F: filed 10-Q (accession 0001628280-26-068601, filed 30 Oct 2026) shows revenue of $11,031m for the quarter to 2 Oct 2026, against company guidance (C) of $10.30-10.80B. Previous quarter was $8,965m. Promise ledger updated. Price is still down sharply from its high (a separate mover), so the share move is noise against filed delivery.",
@@ -5041,7 +5617,7 @@
  },
  {
   "date": "2026-11-17",
-  "title": "SMCI: due 2026-11-15 — Q1 FY27 net sales $14.5-15.5B",
+  "title": "SMCI: due 2026-11-15 \u2014 Q1 FY27 net sales $14.5-15.5B",
   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/",
   "colour": "amber",
   "note": "Delivered, far above the range. F: filed 10-Q (accession 0001375365-26-000027, filed 6 Nov 2026) shows net sales of $19,946m for the quarter to 30 Sep 2026 against guidance (C) of $14.5-15.5B, up from $11,120m the quarter before. Caution (F): operating cash flow was -$434m and money owed by customers reached $9,685m; customer advances of $4,329m stay out of earnings. Real: a big step up in server shipments, but cash has not followed yet.",
@@ -5049,7 +5625,7 @@
  },
  {
   "date": "2026-11-17",
-  "title": "QCOM: due 2026-11-15 — Q4 FY26 revenue $9.7-10.5B",
+  "title": "QCOM: due 2026-11-15 \u2014 Q4 FY26 revenue $9.7-10.5B",
   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/",
   "colour": "amber",
   "note": "Delivered, inside the range. F: FY26 10-K (accession 0000804328-26-000128, filed 4 Nov 2026) gives Q4 revenue of $10,322m (full year minus the three filed quarters) against guidance (C) of $9.7-10.5B. Gross margin 51% vs 55% a year ago. The 10-K's auditor report (opinion, critical audit matters, internal controls, auditor change) still has to be read: sec.gov could not be reached from this morning's routine session, so the passage was NOT read.",
@@ -5057,7 +5633,7 @@
  },
  {
   "date": "2026-11-17",
-  "title": "TER: due 2026-11-15 — Q3 2026 revenue $1,200-1,300M",
+  "title": "TER: due 2026-11-15 \u2014 Q3 2026 revenue $1,200-1,300M",
   "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526441091/",
   "colour": "amber",
   "note": "Delivered, just above the top of the range. F: filed 10-Q (accession 0001193125-26-441091, filed 30 Oct 2026) shows revenue of $1,305.95m for the quarter to 27 Sep 2026 against guidance (C) of $1,200-1,300M; prior quarter $1,328.99m. Promise ledger updated.",
@@ -5065,7 +5641,7 @@
  },
  {
   "date": "2026-11-17",
-  "title": "VRT: due 2026-11-15 — Q3 2026 net sales $3,650-3,850M",
+  "title": "VRT: due 2026-11-15 \u2014 Q3 2026 net sales $3,650-3,850M",
   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/",
   "colour": "amber",
   "note": "Delivered, well above the range. F: filed 10-Q (accession 0001628280-26-067893, filed 28 Oct 2026) shows net sales of $4,312.8m for the quarter to 30 Sep 2026 against guidance (C) of $3,650-3,850M, up from $3,274.3m the quarter before. Real: data-centre power and cooling demand running ahead of the company's own plan.",
@@ -5985,7 +6561,7 @@
  },
  {
   "date": "2026-10-25",
-  "title": "TSM: due 2026-10-20 — Q3 2026 revenue $44.6-45.8B",
+  "title": "TSM: due 2026-10-20 \u2014 Q3 2026 revenue $44.6-45.8B",
   "url": "",
   "colour": "amber",
   "note": "C: the Q3 2026 revenue $44.6-45.8B guide fell due on 20 Oct and the ledger still says open. I could not reach sec.gov from this run, so I could not read the Q3 6-K or release to check the actual figure. Left open, not marked delivered, late or missed. Recheck next run. Noise until proven; no card change.",
@@ -5993,7 +6569,7 @@
  },
  {
   "date": "2026-10-25",
-  "title": "ASML: due 2026-10-20 — Q3 2026 sales EUR 11.0-12.0B",
+  "title": "ASML: due 2026-10-20 \u2014 Q3 2026 sales EUR 11.0-12.0B",
   "url": "",
   "colour": "amber",
   "note": "C: the Q3 2026 sales EUR 11.0-12.0B guide fell due on 20 Oct and the ledger still says open. I could not reach sec.gov from this run, so I could not read the Q3 6-K or release to check the actual figure. Left open, not marked delivered, late or missed. Recheck next run. Noise until proven; no card change.",
@@ -7033,7 +7609,7 @@
  },
  {
   "date": "2026-10-03",
-  "title": "AMD: due 2026-09-30 — Helios racks ship to customers",
+  "title": "AMD: due 2026-09-30 \u2014 Helios racks ship to customers",
   "url": "https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era",
   "colour": "amber",
   "note": "No filed or company source yet proves Helios racks shipped to customers by 30 September. The latest company wording (C, 23 July 2026 release) is that Helios is 'now in production to be deployed by leading AI companies at gigawatt scale'; no AMD release or 8-K since then reports shipment. The only 'September' claim is press (R). Left open, not marked late or missed; recheck at the Q3 report in early November.",
@@ -7182,413 +7758,5 @@
   "colour": "green",
   "note": "F: Latest 10-Q (30 Jun 2026) shows operating income $219.3m, up 110% on a year ago, revenue $1,168m, up 90%, and net income $155.8m. Would prove it: next 10-Q keeps revenue growth near this pace. Would disprove it: growth falling sharply; the fall from the high (-46%) is the largest in today's list, so the market may be doubting data-centre building demand, which is press-level (R) until filed. Candidate to price in Scott's own tools; no filing changed the grade. Noise unless the next filing shows otherwise.",
   "real": false
- },
- {
-  "date": "2026-12-28",
-  "title": "Not in the tracker feed: President now says he will not sign the chip export bill (S. 6088) but will let it become law",
-  "url": "https://qz.com/trump-sign-ai-chip-export-bill-become-law-122826",
-  "colour": "amber",
-  "note": "R: on 27 December the President posted that he will not sign S. 6088 but will let it become law, reversing his 24 December promise to sign. R: the bill was presented to him on 21 December, and AP and NBC say it becomes law on 1 January if he neither signs nor vetoes it. This settles the unconfirmed deadline in the 27 December note. The enrolled bill text (govinfo excerpts, https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html) gives Commerce 90 days from enactment to list key chipmaking equipment and 150 days to issue countrywide controls on it, including licences for servicing listed factories. Real issue: NVDA and AMD on chips; AMAT, KLAC, LRCX and ASML on tools and on servicing. No card change until it is law. Read through search excerpts, not full documents.",
-  "real": true
- },
- {
-  "date": "2026-12-28",
-  "title": "Not in the tracker feed: US-China trade truce measures reported extended to 10 July 2027 (corrects 25 December note)",
-  "url": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm",
-  "colour": "amber",
-  "note": "R: China's Commerce Ministry is reported to have confirmed on 24 December that agreed truce measures stay in place for six more months, to 10 July 2027. Our 25 December note said the pause on earlier rare earth controls ends on 10 January 2027; that date looks out of date. R: the new chip curbs sit outside the deal, and Beijing still promises countermeasures without naming them. Real issue for rare earth supply to toolmakers, but the near-term cliff looks smaller. No card change. Read through search excerpts, not full documents.",
-  "real": true
- },
- {
-  "date": "2026-12-28",
-  "title": "APPLIED MATERIALS: auditor's critical audit matter in the FY2026 10-K (follow-up to 24 December)",
-  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
-  "colour": "amber",
-  "note": "F (10-K excerpts): KPMG names a critical audit matter (an area the auditor found hardest to check): whether it gathered enough evidence over revenue, because there are many revenue streams with separate processes. It is essentially the same matter as last year, and KPMG says it does not alter its opinion on the accounts. This names the item left open on 24 December. Still to be read in full: the wording of the opinions on the accounts and on internal controls, and whether there is any second matter. Noise: a repeat matter. No card change. Read through search excerpts, not full documents.",
-  "real": false
- },
- {
-  "date": "2026-12-28",
-  "title": "AMAT: share price -45% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
-  "colour": "green",
-  "note": "R: share price -45% from its 90-day high, on the 24 December close (the latest stored price). F (10-K filed 2026-12-11, from data.json): revenue $10.4bn for the quarter to 2026-10-25, +53% on a year ago; operating profit $3.7bn, +114%. The export bill covers chipmaking tools and their servicing, and is now expected to become law on 1 January (see today's note). R: about -2% before Monday's open; no close found. Proves the filings view: growth and gross margin hold after the new tool rules are written. Disproves it: the rules cut off China tool sales or servicing, or chipmakers cut spending. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-28",
-  "title": "CDNS: share price -22% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/",
-  "colour": "green",
-  "note": "R: share price -22% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-10-28, from data.json): revenue $1.6bn for the quarter to 2026-09-30, +22% on a year ago; operating profit $429m, +1%. No company news was looked up today. Noise until a filing shows lost sales. Proves the filings view: operating profit grows in line with revenue again. Disproves it: lost China sales, or customers replacing its design software with AI tools. No card change.",
-  "real": false
- },
- {
-  "date": "2026-12-28",
-  "title": "CRDO: share price -61% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
-  "colour": "green",
-  "note": "R: share price -61% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-12-02, from data.json): revenue $540m for the quarter to 2026-10-31, +102% on a year ago; operating profit $144m, +83%. The filed gross margin fell from 67.5% to 63.9%, and stock on hand rose 164%. Reliance on a few large customers stays the real risk. Proves the filings view: gross margin steadies and more customers share the growth. Disproves it: another margin drop, or a large customer cutting orders. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-28",
-  "title": "KLAC: share price -33% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
-  "colour": "green",
-  "note": "R: share price -33% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-10-29, from data.json): revenue $4.1bn for the quarter to 2026-09-30, +29% on a year ago; operating profit $1.8bn, +39%. Same cause as AMAT: the export bill covers chipmaking tools and is now expected to become law on 1 January. R: about -2% before Monday's open; no close found. Proves the filings view: growth continues after the new tool rules are written. Disproves it: the rules cut off China tool sales or servicing, or new factories are delayed. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-28",
-  "title": "NVDA: share price -41% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
-  "colour": "green",
-  "note": "R: share price -41% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-12-09, from data.json): revenue $115.8bn for the quarter to 2026-10-25, +103% on a year ago; operating profit $77.5bn, +115%. The board's export investigation and the control weaknesses remain open; no conclusion was found today. The bill also tightens chip limits. R: between 2% and 3% lower before Monday's open; no close found. Proves the filings view: the investigation closes without export penalties and the weaknesses are fixed. Disproves it: violations found, a restatement, or lost customers. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-28",
-  "title": "SNDK: share price -63% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
-  "colour": "green",
-  "note": "R: share price -63% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-10-30, from data.json): revenue $11.0bn for the quarter to 2026-10-02, +378% on a year ago; operating profit $8.8bn, +4889%. The filed gross margin of 85.0% rests on flash memory prices, which TrendForce forecast on 19 November would fall in 2027 (R, see the 27 December note). R: about -3% before Monday's open; no close found. Proves the filings view: prices hold and the filed backlog turns into sales. Disproves it: falling prices, stock write-downs, or customers renegotiating. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-28",
-  "title": "STRL: share price -48% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
-  "colour": "green",
-  "note": "R: share price -48% from its 90-day high, on the 24 December close (the latest stored price). F (10-Q filed 2026-10-29, from data.json): revenue $1.6bn for the quarter to 2026-09-30, +127% on a year ago; operating profit $307m, +145%. No company news was looked up today. F: backlog $4.0bn, +57% on a year ago. Noise on the filed numbers. Proves the filings view: backlog keeps growing and margin holds. Disproves it: data-centre site work delayed or cancelled. No card change.",
-  "real": false
- },
- {
-  "date": "2026-12-28",
-  "title": "TSM: 30 insiders bought shares in the last 30 days",
-  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179&type=4",
-  "colour": "green",
-  "note": "F (Form 4 rows in the tracker): 32 buys worth about $0.29m in total, the latest filed 23 December; unchanged since yesterday. They look like a staff share plan (our reading, not stated by the company). Proves it matters: larger open-market buys by senior officers. Disproves it: a filing confirming a share plan. Noise; no card change.",
-  "real": false
- },
- {
-  "date": "2026-12-29",
-  "title": "Z Squared Inc.  (ZSQR)  (CIK 0001759186): 'liquid cooling' in a S-1",
-  "url": "https://www.sec.gov/Archives/edgar/data/1759186/000118518526006231/zsquareds1122326.htm",
-  "colour": "amber",
-  "note": "F: Z Squared, a former Dogecoin miner now moving into AI data centres, registered existing holders' shares for resale; it gets no money from those sales. The 'liquid cooling' match is a risk warning that AI hosting may need costly refits, not a cooling product. F (10-Q to 2026-09-30, https://www.sec.gov/Archives/edgar/data/1759186/000143774926038081/zsqr20260930_10q.htm): quarterly revenue was $7,646 and the net loss $117.1m, of which $106.9m was a goodwill write-down (paying more for a business than it now looks worth). The 2025 audit report carried a going-concern warning (doubt it could keep trading); management now says that doubt is gone. R: an amended S-1 followed on 29 December. Noise: no supply position in the AI chain. Not proposed for the watchlist; no card change. Read through search excerpts, not full documents.",
-  "real": false
- },
- {
-  "date": "2026-12-29",
-  "title": "SK hynix: 6-K, cash for an outside AI and chip fund",
-  "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526508936/d157104d6k.htm",
-  "colour": "green",
-  "note": "F: on 23 December the board approved a cash contribution to an outside AI and semiconductor fund, paid during 2027; the filing says the amount and timing may change. R: the amount is reported as 13.4 trillion won, about $10bn, in quarterly payments (https://kalkine.com/news/announcements/sk-hynix-approves-10-billion-ai-fund-contribution). R: the company says factory spending goes ahead separately. Real for cash use, but no sign of a change in memory supply or technology. What the fund will buy is not decided. No card change. Read through search excerpts, not full documents.",
-  "real": true
- },
- {
-  "date": "2026-12-29",
-  "title": "Not in the tracker feed: RIGETTI delivers the 108-qubit C-DAC system in India",
-  "url": "https://investors.rigetti.com/news-releases/news-release-details/rigetti-deploys-indias-largest-operational-quantum-computer-108",
-  "colour": "green",
-  "note": "C (release, 29 December): India's C-DAC has accepted the 108-qubit system installed at its Bengaluru data centre. This proves the promise due 31 December, so the ledger is now marked delivered. C: the order is worth $8.4m, Rigetti expects to book it in Q4 2026, and it repeated its outlook of about $20m revenue for 2026; it warns the amount or timing could still change at the year-end audit. Real issue: a system working at a customer's site is technical proof. It is one order, not yet steady demand. No card change proposed until the Q4 report shows the revenue. Read through search excerpts, not full documents.",
-  "real": true
- },
- {
-  "date": "2026-12-29",
-  "title": "Not in the tracker feed: chip export bill (S. 6088) still on course to become law on 1 January",
-  "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
-  "colour": "amber",
-  "note": "R: no signing or veto was found today, so yesterday's reading stands: it becomes law on 1 January without a signature. R: chip shares fell again on 29 December, with Micron and Nvidia named as leading the drop; press links it to the bill and to US strikes on Cuba. The share moves are noise; the bill is the real issue for NVDA, AMD, AMAT, KLAC, LRCX and ASML. No card change until it is law. Read through search excerpts, not full documents.",
-  "real": true
- },
- {
-  "date": "2026-12-29",
-  "title": "Company guidance file brought up to date (NVDA, AMD, AVGO, TSM, ASML)",
-  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
-  "colour": "green",
-  "note": "The tracker was still comparing these five companies with guidance for quarters already reported. That made the Nvidia card say sales were expected to fall 7%. C (release, 17 November): Nvidia expects $130.0bn for Q4 FY27, plus or minus 3%; R: that quarter has an extra week. C (release, 3 November, https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results): AMD expects about $17bn for Q4 2026, plus or minus 3%. AVGO, TSM and ASML use the releases already in the promise ledger. The cards change only when this work reaches the main branch and the daily run repeats. Read through search excerpts, not full documents.",
-  "real": true
- },
- {
-  "date": "2026-12-29",
-  "title": "AMAT: share price -44% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
-  "colour": "green",
-  "note": "R: share price -44% from its 90-day high, on the 28 December close (+2.2% on the day). F (10-K filed 2026-12-11, from data.json): revenue $10.4bn for the quarter to 2026-10-25, +53% on a year ago; operating profit $3.7bn, +114%. The export bill covers chipmaking tools and their servicing and is expected to become law on 1 January. Proves the filings view: growth and margin hold after the tool rules are written. Disproves it: the rules cut off China sales or servicing, or chipmakers cut spending. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-29",
-  "title": "CDNS: share price -23% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/",
-  "colour": "green",
-  "note": "R: share price -23% from its 90-day high, on the 28 December close (-0.4% on the day). F (10-Q filed 2026-10-28, from data.json): revenue $1.6bn for the quarter to 2026-09-30, +22% on a year ago; operating profit $429m, +1%. Operating profit is barely growing while revenue grows, which is the filed point to watch. No fresh company news was found. Proves the filings view: profit grows in line with revenue again. Disproves it: lost China sales, or customers replacing its design software with AI tools. No card change.",
-  "real": false
- },
- {
-  "date": "2026-12-29",
-  "title": "CRDO: share price -61% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
-  "colour": "green",
-  "note": "R: share price -61% from its 90-day high, on the 28 December close (-0.9% on the day). F (10-Q filed 2026-12-02, from data.json): revenue $540m for the quarter to 2026-10-31, +102% on a year ago; operating profit $144m, +83%. R: one customer was 51% of sales in that quarter, up from 16% a year earlier (https://fourweekmba.com/credo-stock-crdo-one-customer-51-percent-of-sales-up-from-16-percent). Gross margin fell from 67.5% to 63.9%. Proves the filings view: margin steadies and more customers share the growth. Disproves it: another margin drop, or that customer cutting orders. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-29",
-  "title": "KLAC: share price -31% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
-  "colour": "green",
-  "note": "R: share price -31% from its 90-day high, on the 28 December close (+2.3% on the day). F (10-Q filed 2026-10-29, from data.json): revenue $4.1bn for the quarter to 2026-09-30, +29% on a year ago; operating profit $1.8bn, +39%. Same cause as AMAT: the export bill covers chipmaking tools. Proves the filings view: growth continues after the tool rules are written. Disproves it: the rules cut off China sales or servicing, or new factories are delayed. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-29",
-  "title": "NVDA: share price -41% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
-  "colour": "green",
-  "note": "R: share price -41% from its 90-day high, on the 28 December close (+0.0% on the day). F (10-Q filed 2026-12-09, from data.json): revenue $115.8bn for the quarter to 2026-10-25, +103% on a year ago; operating profit $77.5bn, +115%. The board's export investigation and the control weaknesses remain open; no conclusion was found today. Proves the filings view: the investigation closes without penalties and the weaknesses are fixed. Disproves it: violations found, a restatement, or lost customers. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-29",
-  "title": "SNDK: share price -63% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
-  "colour": "green",
-  "note": "R: share price -63% from its 90-day high, on the 28 December close (+0.3% on the day). F (10-Q filed 2026-10-30, from data.json): revenue $11.0bn for the quarter to 2026-10-02, +378% on a year ago; operating profit $8.8bn, +4889%. Gross margin of 85.0% rests on flash memory prices, which can reverse. Proves the filings view: prices hold and the filed backlog of $88.9bn turns into sales. Disproves it: falling prices, stock write-downs, or customers renegotiating. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-29",
-  "title": "STRL: share price -48% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
-  "colour": "green",
-  "note": "R: share price -48% from its 90-day high, on the 28 December close (-0.9% on the day). F (10-Q filed 2026-10-29, from data.json): revenue $1.6bn for the quarter to 2026-09-30, +127% on a year ago; operating profit $307m, +145%. Backlog was $4.0bn, +57% on a year ago. No fresh company news was found. Proves the filings view: backlog keeps growing and margin holds. Disproves it: data-centre site work delayed or cancelled. No card change.",
-  "real": false
- },
- {
-  "date": "2026-12-29",
-  "title": "TSM: 30 insiders bought shares in the last 30 days",
-  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179&type=4",
-  "colour": "green",
-  "note": "F (Form 4 rows in the tracker): 33 buys worth about $0.35m in total. New since yesterday: Yuan Lipen bought 1,000 more shares, filed 28 December, after 1,000 filed 23 December. Most of the rest are tiny same-day, same-price buys that look like a staff share plan (our reading, not stated by the company). Proves it matters: larger open-market buys by senior officers. Disproves it: a filing confirming a share plan. Noise; no card change.",
-  "real": false
- },
- {
-  "date": "2026-12-30",
-  "title": "Alphabet Inc.: 8-K 1.05 (8-K)",
-  "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
-  "colour": "red",
-  "note": "F: Alphabet reported a cyber incident it judges material. On 24 and 25 December an attacker used a weakness involving an employee credential (a staff login) to enter a separate cloud test environment, and copied code from versions of two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. F: access is blocked, and it sees no sign of tampering, insider help, or access to customer, user or training data. R: the filing gives no loss estimate and does not say whether model weights (the trained numbers that make a model work) were taken (https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html). R: the FBI is investigating, and shares closed 1.6% lower at $285.55 on 29 December. Real issue: stolen code could narrow Google's technical lead, but nothing so far points to its TPU chips, chip supply or cloud backlog. No card change proposed. Proves it serious: an amended 8-K saying weights or other systems were taken, or customers leaving. Disproves it: an amendment limiting the loss to code. Read through search excerpts, not full documents.",
-  "real": true
- },
- {
-  "date": "2026-12-30",
-  "title": "DMINT, Inc.  (CIK 0001996450): 'liquid cooling' in a S-1/A",
-  "url": "https://www.sec.gov/Archives/edgar/data/1996450/000118518526006261/dmints1a2121626.htm",
-  "colour": "amber",
-  "note": "F: DMINT is a small Bitcoin miner in Selmer, Tennessee, being spun out of The OLB Group and seeking a Nasdaq listing (DMNT). It wants to add AI hosting; the 'liquid cooling' match is a planned hall of about 10 MW, not a product. F: it says it has 'no binding customer contracts for AI or HPC hosting capacity', and that the build costs far more than this offering raises. Not found: the auditor's report and audited revenue. R: one summary tags it 'going concern' (doubt it can keep trading), unconfirmed. Noise: no supply position in the AI chain. Not proposed for the watchlist; no card change. Read through search excerpts, not full documents.",
-  "real": false
- },
- {
-  "date": "2026-12-30",
-  "title": "Elong Power Holding Ltd.  (ELPW)  (CIK 0002015691): 'liquid cooling' in a F-1",
-  "url": "https://www.sec.gov/Archives/edgar/data/2015691/000149315226058548/formf-1.htm",
-  "colour": "amber",
-  "note": "F: Elong Power sells battery storage units that use liquid cooling; that is the match, not chip or server cooling. R: it seeks to sell up to 10,294,685 shares at an assumed $0.7771 each, with warrants (rights to buy more shares) that could add up to 205,893,701 shares (https://kalkine.com/news/announcements/elong-power-files-f-1-for-up-to-10294685-class-a-shares). R: it has disclosed substantial doubt about staying in business, and has done three reverse splits in about a year. Noise: heavy dilution and no supply position in the AI chip chain. Not proposed for the watchlist; no card change. Read through search excerpts, not full documents.",
-  "real": false
- },
- {
-  "date": "2026-12-30",
-  "title": "Z Squared Inc.  (ZSQR)  (CIK 0001759186): 'liquid cooling' in a S-1/A",
-  "url": "https://www.sec.gov/Archives/edgar/data/1759186/000118518526006276/zsquareds1a1122926.htm",
-  "colour": "amber",
-  "note": "F: this is the amended version of the Z Squared S-1 noted on 29 December. It still registers existing holders' shares for resale, up to 2,411,650, and the company gets no money from those sales. No new business facts were found in it. Noise: same view as yesterday. Not proposed for the watchlist; no card change. Read through search excerpts, not full documents.",
-  "real": false
- },
- {
-  "date": "2026-12-30",
-  "title": "AMAT: share price -44% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
-  "colour": "green",
-  "note": "R: share price -44% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. The open issue is the chip export bill (S. 6088), reported to become law on 1 January, which covers chipmaking tools and their servicing. Proves the filings view: growth and margin hold once the tool rules are written. Disproves it: lost China sales or servicing, or chipmakers cutting spending. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-30",
-  "title": "CDNS: share price -23% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/",
-  "colour": "green",
-  "note": "R: share price -23% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. F (10-Q filed 2026-10-28, from data.json): operating profit grew 1% on revenue growth of 22%, which stays the point to watch. Proves the filings view: profit grows in line with revenue again. Disproves it: lost China sales or weaker margins. No card change.",
-  "real": false
- },
- {
-  "date": "2026-12-30",
-  "title": "CRDO: share price -61% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
-  "colour": "green",
-  "note": "R: share price -61% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. The open issue is dependence on one customer, reported at 51% of last quarter's sales. Proves the filings view: margin steadies and more customers share the growth. Disproves it: another margin drop, or that customer cutting orders. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-30",
-  "title": "KLAC: share price -31% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
-  "colour": "green",
-  "note": "R: share price -31% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. Same open issue as AMAT: the export bill covers chipmaking tools. Proves the filings view: growth continues after the tool rules are written. Disproves it: the rules cut off China sales or servicing. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-30",
-  "title": "NVDA: share price -41% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
-  "colour": "green",
-  "note": "R: share price -41% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing, and one search found nothing dated today on its internal export investigation. That and the export bill remain the real issues. Proves the filings view: the investigation closes without large penalties and the control weaknesses are fixed. Disproves it: violations found, a restatement, or lost customers. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-30",
-  "title": "SNDK: share price -63% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
-  "colour": "green",
-  "note": "R: share price -63% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. F (from data.json): gross margin of 85.0% rests on flash memory prices, which can reverse. Proves the filings view: prices hold and the filed backlog of $88.9bn turns into sales. Disproves it: falling prices, stock write-downs, or customers renegotiating. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-30",
-  "title": "STRL: share price -48% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
-  "colour": "green",
-  "note": "R: share price -48% from its 90-day high. The tracker's latest price is still the 28 December close, the one used in yesterday's note, so there is no new price evidence. No new filing. F (from data.json): backlog was $4.0bn, +57% on a year ago. Proves the filings view: backlog keeps growing and margin holds. Disproves it: data-centre site work delayed or cancelled. No card change.",
-  "real": false
- },
- {
-  "date": "2026-12-30",
-  "title": "TSM: 30 insiders bought shares in the last 30 days",
-  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179&type=4",
-  "colour": "green",
-  "note": "F (Form 4 rows in the tracker): 33 buys worth about $0.35m in total, unchanged from yesterday; no new purchase has been filed since. Most are tiny and look like a staff share plan (our reading, not stated by the company). Proves it matters: larger open-market buys by senior officers. Disproves it: a filing confirming a share plan. Noise; no card change.",
-  "real": false
- },
- {
-  "date": "2026-12-30",
-  "title": "Not in the tracker feed: INTC promise on Crescent Island sampling marked delivered",
-  "url": "https://www.intc.com/news-events/press-releases/detail/1783/intel-accelerates-open-infrastructure-for-the-agentic-ai-era",
-  "colour": "green",
-  "note": "C: an Intel release of 12 October says 'With customer sampling underway' about its GPU D-series, the chip formerly code-named Crescent Island. That proves the promise due 31 December, so the ledger is now marked delivered; earlier notes had only press reports. Real issue: customers now have test chips, but samples are not sales. No card change. Read through search excerpts, not full documents.",
-  "real": true
- },
- {
-  "date": "2026-12-30",
-  "title": "Not in the tracker feed: chip export bill (S. 6088) still reported to become law on 1 January",
-  "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
-  "colour": "amber",
-  "note": "R: no signing or veto was found today. The President has said he will not sign but will let it become law; one report gives 1 January. Real issue for NVDA, AMD, AMAT, KLAC, LRCX and ASML. No card change until it is law. Read through search excerpts, not full documents.",
-  "real": true
- },
- {
-  "date": "2026-12-31",
-  "title": "SK hynix Inc.: 6-K (FORM 6-K)",
-  "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm",
-  "colour": "green",
-  "note": "F: SK hynix's board decided on 30 December to buy DUV scanners (machines that print chip patterns with deep ultraviolet light) from ASML for about 9.31 trillion won, roughly 5.3% of its total assets at the end of 2025. The scheduled date is 31 December 2028, and the stated aim is to secure equipment for memory production. R: press puts the contract at about EUR 6.53bn, paid in instalments as machines arrive (https://www.vlsi.kr/en/skhynix-asml-duv-scanner-9-3-trillion-en/). Real issue: it backs ASML's order position, and it also means more memory supply later, which matters for memory prices at SKHY, MU and SNDK. Added to the promise ledger. No card change. Read through search excerpts, not full documents.",
-  "real": true
- },
- {
-  "date": "2026-12-31",
-  "title": "Notice of Removal of Designated Chinese Military Company",
-  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26493/notice-of-removal-of-designated-chinese-military-company",
-  "colour": "green",
-  "note": "F: the Pentagon removed ChangXin Memory (CXMT), a Chinese maker of DRAM memory chips, from its list of Chinese military companies. The notice says this follows an appeals court ruling of 18 August in a case brought by Hesai, and that the company can be listed again on other grounds. R: Commerce Department export controls still apply, and a federal purchasing limit naming CXMT still starts in December 2027 (https://www.eweek.com/news/cxmt-pentagon-list-procurement-restrictions/). R: press tied falls in Micron shares to the news; MU closed at $698.22 on 30 December against $746.26 on 28 December. Real but limited: a rival for MU and SKHY loses one stigma, not its limits on buying tools. The tracker coloured this green. No card change. Read through search excerpts, not full documents.",
-  "real": true
- },
- {
-  "date": "2026-12-31",
-  "title": "Securing the United States Bulk-Power System",
-  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system",
-  "colour": "green",
-  "note": "F: the Energy Department proposes a process to review deals for foreign-made equipment used in the high-voltage power grid, following an executive order of 26 August 2026. R: law firms say it covers items such as large transformers, grid inverters and battery storage, is a case-by-case review and not a ban, and does not settle whether data-centre backup power is included (https://www.hklaw.com/en/insights/publications/2026/12/doe-proposes-rule-to-secure-the-us-bulk-power-system). Real issue if made final: grid equipment is already a limit on new data centres, and reviews could slow imports. It is only a proposal today. The tracker coloured this green. No card change. Read through search excerpts, not full documents.",
-  "real": true
- },
- {
-  "date": "2026-12-31",
-  "title": "AMAT: share price -46% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
-  "colour": "green",
-  "note": "R: share price -46% from its 90-day high, on the 30 December close of $291.13 ($303.99 on 28 December, the price behind the last two notes). R: chip shares fell on 30 December ahead of the export law and after Federal Reserve minutes pointed to higher interest rates (https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/). No new filing. The bill adds licence rules for chipmaking tools and for servicing them in China. Proves the filings view: growth and margin hold once the tool rules are applied. Disproves it: lost China sales or servicing, or chipmakers cutting spending. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-31",
-  "title": "CDNS: share price -24% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/",
-  "colour": "green",
-  "note": "R: share price -24% from its 90-day high, on the 30 December close of $272.15 ($278.42 on 28 December, the price behind the last two notes). No new filing, and no search was made for company news today. F (10-Q filed 2026-10-28, from data.json): operating profit grew 1% on revenue growth of 22%, still the point to watch. Proves the filings view: profit grows in line with revenue again. Disproves it: lost China sales or weaker margins. No card change.",
-  "real": false
- },
- {
-  "date": "2026-12-31",
-  "title": "CRDO: share price -63% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/",
-  "colour": "green",
-  "note": "R: share price -63% from its 90-day high, on the 30 December close of $88.23 ($93.34 on 28 December, the price behind the last two notes). No new filing and no company news found. The open issue is dependence on one customer, reported at 51% of last quarter's sales. Proves the filings view: margin steadies and more customers share the growth. Disproves it: another margin drop, or that customer cutting orders. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-31",
-  "title": "GOOGL: share price -21% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
-  "colour": "green",
-  "note": "R: share price -21% from its 90-day high, on the 30 December close of $282.05 ($290.16 on 28 December, the price behind the last two notes). What changed: the 8-K on stolen Gemini 4 code, noted yesterday. No amended filing was found today, and whether model weights (the trained numbers that make a model work) were taken is still not stated. F (10-Q filed 2026-10-29, from data.json): revenue $127.6bn for the quarter to 2026-09-30, +25% on a year ago. Proves the filings view: an amendment limiting the loss to code, with cloud growth intact. Disproves it: weights confirmed stolen, or customers leaving. No card change. Read through search excerpts, not full documents.",
-  "real": true
- },
- {
-  "date": "2026-12-31",
-  "title": "KLAC: share price -34% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
-  "colour": "green",
-  "note": "R: share price -34% from its 90-day high, on the 30 December close of $137.29 ($141.76 on 28 December, the price behind the last two notes). No new filing. Same open issue as AMAT: the export bill covers chipmaking tools and servicing. Proves the filings view: growth continues once the tool rules are applied. Disproves it: the rules cut off China sales or servicing. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-31",
-  "title": "NVDA: share price -43% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
-  "colour": "green",
-  "note": "R: share price -43% from its 90-day high, on the 30 December close of $136.67 ($141.85 on 28 December, the price behind the last two notes). No new filing. F (10-Q filed 2026-12-09): the board's independent investigation, begun 8 November, is also reviewing possible breaches of export rules; no conclusion was found today. The export law is the second real issue. Proves the filings view: the investigation closes without large penalties and the control weaknesses are fixed. Disproves it: violations found, a restatement, or lost customers. No card change. Read through search excerpts, not full documents.",
-  "real": true
- },
- {
-  "date": "2026-12-31",
-  "title": "SNDK: share price -64% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
-  "colour": "green",
-  "note": "R: share price -64% from its 90-day high, on the 30 December close of $85.55 ($87.70 on 28 December, the price behind the last two notes). No new filing. R: a search summary of market reports cites worry that memory price rises are slowing. F (from data.json): gross margin of 85.0% rests on flash memory prices, which can reverse. Proves the filings view: prices hold and the filed backlog of $88.9bn turns into sales. Disproves it: falling prices, stock write-downs, or customers renegotiating. No card change.",
-  "real": true
- },
- {
-  "date": "2026-12-31",
-  "title": "STRL: share price -49% from its 90-day high while rated Strong",
-  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/",
-  "colour": "green",
-  "note": "R: share price -49% from its 90-day high, on the 30 December close of $285.62 ($290.32 on 28 December, the price behind the last two notes). R: a director, B. Andrew Rose, bought 1,000 shares at $296.61 on 23 December, per press reports of the Form 4 (https://kalkine.com/news/announcements/director-andrew-buys-1000-sterling-infrastructure-shares-at-29661). That is small and does not change the business. Proves the filings view: backlog keeps growing and margin holds. Disproves it: data-centre site work delayed or cancelled. No card change.",
-  "real": false
- },
- {
-  "date": "2026-12-31",
-  "title": "TSM: 30 insiders bought shares in the last 30 days",
-  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179&type=4",
-  "colour": "green",
-  "note": "F (Form 4 rows in the tracker): 33 buys worth about $0.35m in total, unchanged; the latest was filed on 28 December. Most are tiny and look like a staff share plan (our reading, not stated by the company). Proves it matters: larger open-market buys by senior officers. Disproves it: a filing confirming a share plan. Noise; no card change.",
-  "real": false
- },
- {
-  "date": "2026-12-31",
-  "title": "Not in the tracker feed: chip export bill (S. 6088) due to become law on 1 January",
-  "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
-  "colour": "amber",
-  "note": "R: CBS says the bill becomes law on Friday 1 January without the President's signature; another outlet says 2 January. No veto was found. F (final bill text, https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm): it sets licence rules, with refusal as the default, for tools sent to covered Chinese factories, and defines servicing broadly to include remote updates and repairs. R: China has promised countermeasures. Real issue for NVDA, AMD, AMAT, KLAC, LRCX and ASML. Next step: confirm it is law, then review the cards. Read through search excerpts, not full documents.",
-  "real": true
  }
 ]
